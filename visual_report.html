@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Cleaning & Visualization — Project Report</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f0f2f5; color: #1a1a2e; line-height: 1.7; }
+  .hero { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: white; padding: 60px 40px; text-align: center; }
+  .hero h1 { font-size: 2.8em; margin-bottom: 10px; letter-spacing: -1px; }
+  .hero p { font-size: 1.2em; opacity: 0.85; max-width: 700px; margin: 0 auto; }
+  .hero .badges { margin-top: 20px; }
+  .hero .badge { display: inline-block; background: rgba(255,255,255,0.15); padding: 5px 15px; border-radius: 20px; margin: 4px; font-size: 0.85em; }
+  .container { max-width: 1400px; margin: 0 auto; padding: 30px 20px; }
+  .section { background: white; border-radius: 16px; padding: 35px; margin-bottom: 30px; box-shadow: 0 2px 15px rgba(0,0,0,0.06); }
+  .section h2 { font-size: 1.6em; margin-bottom: 20px; color: #0f3460; border-bottom: 3px solid #e91e63; display: inline-block; padding-bottom: 5px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-bottom: 25px; }
+  .kpi-card { background: linear-gradient(135deg, #f8f9fa, white); border-radius: 12px; padding: 25px; text-align: center; border: 1px solid #e9ecef; transition: transform 0.2s; }
+  .kpi-card:hover { transform: translateY(-3px); box-shadow: 0 5px 20px rgba(0,0,0,0.08); }
+  .kpi-card .value { font-size: 2em; font-weight: 800; color: #0f3460; }
+  .kpi-card .label { font-size: 0.9em; color: #6c757d; margin-top: 5px; }
+  .step-list { counter-reset: steps; list-style: none; padding: 0; }
+  .step-list li { counter-increment: steps; padding: 15px 20px 15px 65px; position: relative; margin-bottom: 10px; background: #f8f9fa; border-radius: 10px; border-left: 4px solid #2196F3; }
+  .step-list li::before { content: counter(steps); position: absolute; left: 15px; top: 12px; background: #2196F3; color: white; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.1em; }
+  .step-list li:nth-child(even) { border-left-color: #4CAF50; }
+  .step-list li:nth-child(even)::before { background: #4CAF50; }
+  .step-list li:nth-child(3n) { border-left-color: #FF9800; }
+  .step-list li:nth-child(3n)::before { background: #FF9800; }
+  .dashboard-img { width: 100%; border-radius: 12px; margin: 15px 0; box-shadow: 0 3px 15px rgba(0,0,0,0.1); cursor: pointer; transition: transform 0.2s; }
+  .dashboard-img:hover { transform: scale(1.01); }
+  .img-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 768px) { .img-grid { grid-template-columns: 1fr; } .hero h1 { font-size: 1.8em; } }
+  .tag { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 0.8em; margin: 2px; font-weight: 600; }
+  .tag-python { background: #306998; color: white; }
+  .tag-pandas { background: #150458; color: white; }
+  .tag-viz { background: #FF6F00; color: white; }
+  .tag-stats { background: #4CAF50; color: white; }
+  .findings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .finding-card { background: #f0f7ff; border-radius: 12px; padding: 20px; border-left: 4px solid #2196F3; }
+  .finding-card h4 { color: #0f3460; margin-bottom: 8px; }
+  .finding-card.important { background: #fff3e0; border-left-color: #FF9800; }
+  .finding-card.success { background: #e8f5e9; border-left-color: #4CAF50; }
+  footer { text-align: center; padding: 30px; color: #6c757d; font-size: 0.9em; }
+  .lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 999; cursor: pointer; }
+  .lightbox img { max-width: 95%; max-height: 95%; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); border-radius: 8px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>📊 Data Cleaning & Visualization</h1>
+  <p>A complete end-to-end data preprocessing, cleaning, and visual analytics project on a messy retail sales dataset</p>
+  <div class="badges">
+    <span class="badge">🐍 Python</span>
+    <span class="badge">🐼 Pandas</span>
+    <span class="badge">📈 Matplotlib</span>
+    <span class="badge">🎨 Seaborn</span>
+    <span class="badge">🧹 Data Cleaning</span>
+    <span class="badge">📊 Visualization</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- KPI Section -->
+  <div class="section">
+    <h2>📋 Project Overview</h2>
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="value">2,050</div>
+        <div class="label">Raw Records</div>
+      </div>
+      <div class="kpi-card">
+        <div class="value">2,000</div>
+        <div class="label">Clean Records</div>
+      </div>
+      <div class="kpi-card">
+        <div class="value">550+</div>
+        <div class="label">Missing Values Fixed</div>
+      </div>
+      <div class="kpi-card">
+        <div class="value">50</div>
+        <div class="label">Duplicates Removed</div>
+      </div>
+      <div class="kpi-card">
+        <div class="value">235</div>
+        <div class="label">Outliers Treated</div>
+      </div>
+      <div class="kpi-card">
+        <div class="value">6</div>
+        <div class="label">New Features Engineered</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cleaning Pipeline -->
+  <div class="section">
+    <h2>🧹 Data Cleaning Pipeline</h2>
+    <ol class="step-list">
+      <li><strong>Duplicate Removal</strong> — Removed 30 exact duplicates + 20 near-duplicates (same Order_ID, different quantity)</li>
+      <li><strong>Data Type Fixes</strong> — Parsed mixed date formats (DD-MM-YYYY & YYYY/MM/DD), stripped % from Discount, converted numeric columns</li>
+      <li><strong>Value Standardization</strong> — Bombay→Mumbai, Bengaluru→Bangalore, CC→Credit Card, DC→Debit Card, upi→UPI</li>
+      <li><strong>Missing Value Imputation</strong> — Customer→"Unknown", City→mode per Category, Price→median per Category, Payment→overall mode, Rating→median per Category</li>
+      <li><strong>Outlier Treatment</strong> — IQR-based Winsorization for Price & Quantity; negative prices → absolute value; zero quantities → 1</li>
+      <li><strong>Feature Engineering</strong> — Total_Sales, Effective_Price, Month, Quarter, Day_of_Week, Is_Weekend</li>
+    </ol>
+    <div style="margin-top: 15px;">
+      <span class="tag tag-pandas">Pandas</span>
+      <span class="tag tag-stats">NumPy</span>
+      <span class="tag tag-python">IQR Method</span>
+      <span class="tag tag-stats">Winsorization</span>
+    </div>
+  </div>
+
+  <!-- Before vs After -->
+  <div class="section">
+    <h2>🔄 Before vs After Cleaning</h2>
+    <div class="img-grid">
+      <img class="dashboard-img" src="01_initial_profile.png" alt="Initial Profile" onclick="openLightbox(this)">
+      <img class="dashboard-img" src="08_before_vs_after.png" alt="Before vs After" onclick="openLightbox(this)">
+    </div>
+  </div>
+
+  <!-- Outlier Analysis -->
+  <div class="section">
+    <h2>🔍 Outlier Detection & Treatment</h2>
+    <div class="img-grid">
+      <img class="dashboard-img" src="02_outliers_before.png" alt="Outliers Before" onclick="openLightbox(this)">
+      <img class="dashboard-img" src="03_outliers_after.png" alt="Outliers After" onclick="openLightbox(this)">
+    </div>
+  </div>
+
+  <!-- Executive Dashboard -->
+  <div class="section">
+    <h2>📊 Executive Sales Dashboard</h2>
+    <img class="dashboard-img" src="04_executive_dashboard.png" alt="Executive Dashboard" onclick="openLightbox(this)">
+  </div>
+
+  <!-- Category Deep Dive -->
+  <div class="section">
+    <h2>📈 Category Performance Deep Dive</h2>
+    <img class="dashboard-img" src="05_category_deep_dive.png" alt="Category Deep Dive" onclick="openLightbox(this)">
+  </div>
+
+  <!-- Statistical Insights -->
+  <div class="section">
+    <h2>🔬 Statistical Insights</h2>
+    <img class="dashboard-img" src="06_statistical_insights.png" alt="Statistical Insights" onclick="openLightbox(this)">
+  </div>
+
+  <!-- Geographic & Payment -->
+  <div class="section">
+    <h2>🗺️ Geographic & Payment Analytics</h2>
+    <img class="dashboard-img" src="07_geo_payment_dashboard.png" alt="Geo & Payment" onclick="openLightbox(this)">
+  </div>
+
+  <!-- Seasonal Trends -->
+  <div class="section">
+    <h2>📅 Seasonal & Trend Analysis</h2>
+    <img class="dashboard-img" src="09_seasonal_trends.png" alt="Seasonal Trends" onclick="openLightbox(this)">
+  </div>
+
+  <!-- Key Findings -->
+  <div class="section">
+    <h2>💡 Key Findings & Insights</h2>
+    <div class="findings-grid">
+      <div class="finding-card">
+        <h4>🏷️ Electronics Dominates</h4>
+        <p>Electronics generates the highest revenue share despite fewer orders, driven by premium pricing (avg ₹15K+ per item).</p>
+      </div>
+      <div class="finding-card">
+        <h4>📍 Mumbai Leads Revenue</h4>
+        <p>Mumbai is the top-performing city by total sales, followed by Delhi and Bangalore — together forming 35%+ of total revenue.</p>
+      </div>
+      <div class="finding-card important">
+        <h4>💰 Discount Impact</h4>
+        <p>Higher discounts (21-30%) correlate with higher average sales but slightly lower ratings — suggesting discounted items may have quality concerns.</p>
+      </div>
+      <div class="finding-card">
+        <h4>💳 UPI Rising</h4>
+        <p>UPI is the most popular payment method, reflecting India's digital payment adoption trend across all categories.</p>
+      </div>
+      <div class="finding-card success">
+        <h4>📅 Seasonal Patterns</h4>
+        <p>Q4 shows the highest revenue, likely driven by festive season (Diwali/Dussehra) and year-end sales.</p>
+      </div>
+      <div class="finding-card">
+        <h4>⭐ Rating Distribution</h4>
+        <p>Books and Groceries receive higher ratings (>3.2 avg), while Electronics and Furniture show wider variance, indicating mixed customer satisfaction.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tools & Tech -->
+  <div class="section">
+    <h2>🛠️ Tools & Technologies</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+      <div style="background:#f8f9fa; padding:15px; border-radius:10px; text-align:center;">
+        <div style="font-size:2em;">🐍</div>
+        <strong>Python 3</strong><br><small>Core language</small>
+      </div>
+      <div style="background:#f8f9fa; padding:15px; border-radius:10px; text-align:center;">
+        <div style="font-size:2em;">🐼</div>
+        <strong>Pandas</strong><br><small>Data manipulation</small>
+      </div>
+      <div style="background:#f8f9fa; padding:15px; border-radius:10px; text-align:center;">
+        <div style="font-size:2em;">🔢</div>
+        <strong>NumPy</strong><br><small>Numerical operations</small>
+      </div>
+      <div style="background:#f8f9fa; padding:15px; border-radius:10px; text-align:center;">
+        <div style="font-size:2em;">📈</div>
+        <strong>Matplotlib</strong><br><small>Visualization</small>
+      </div>
+      <div style="background:#f8f9fa; padding:15px; border-radius:10px; text-align:center;">
+        <div style="font-size:2em;">🎨</div>
+        <strong>Seaborn</strong><br><small>Statistical plots</small>
+      </div>
+      <div style="background:#f8f9fa; padding:15px; border-radius:10px; text-align:center;">
+        <div style="font-size:2em;">📊</div>
+        <strong>OpenPyXL</strong><br><small>Excel export</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- What I Learned -->
+  <div class="section">
+    <h2>📚 Key Learnings</h2>
+    <ul style="padding-left: 20px;">
+      <li><strong>Data profiling</strong> is the essential first step — understand before you clean</li>
+      <li><strong>Duplicates</strong> come in two flavors: exact and near — both must be handled</li>
+      <li><strong>Missing data</strong> strategy depends on the column: categorical → mode/label, numeric → median/group-based</li>
+      <li><strong>Outliers</strong> can be genuine or errors — IQR + domain knowledge helps decide treatment</li>
+      <li><strong>Standardization</strong> is underrated — inconsistent labels silently break analysis</li>
+      <li><strong>Feature engineering</strong> unlocks deeper insights (Total_Sales, time features, weekend flags)</li>
+      <li><strong>Visualization</strong> is storytelling — the right chart makes the insight obvious</li>
+    </ul>
+  </div>
+
+</div>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img" src="">
+</div>
+
+<footer>
+  <p>Data Cleaning & Visualization Project — Built with Python, Pandas, Matplotlib & Seaborn</p>
+  <p>📅 July 2026</p>
+</footer>
+
+<script>
+function openLightbox(img) {
+  document.getElementById('lightbox-img').src = img.src;
+  document.getElementById('lightbox').style.display = 'block';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').style.display = 'none';
+}
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeLightbox(); });
+</script>
+</body>
+</html>

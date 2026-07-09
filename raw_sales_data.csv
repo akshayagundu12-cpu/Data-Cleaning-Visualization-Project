@@ -1,0 +1,2051 @@
+Order_ID,Date,Customer,City,Category,Sub_Category,Product,Price,Quantity,Discount,Payment,Rating
+ORD-11808,20-11-2023,Customer_1809,Mumbai,Sports,Yoga Mats,Yoga Mats Item,,1,0,Credit Card,3.5
+ORD-10694,07-12-2024,Customer_695,Hyderabad,Books,Non-Fiction,Non-Fiction Item,535.47,4,25,Debit Card,3.3
+ORD-10906,2023/02/11,Customer_907,,Groceries,Dairy,Dairy Item,121.72,3,10,Debit Card,4.3
+ORD-10544,15-02-2024,Customer_545,Ahmedabad,Clothing,Pants,Pants Item,1351.2,1,5,Credit Card,4.1
+ORD-11847,23-07-2023,Customer_1848,Pune,Groceries,Vegetables,Vegetables Item,,3,25,upi,1.9
+ORD-11566,02-07-2023,Customer_1567,Lucknow,Furniture,Shelves,Shelves Item,57821.78,1,15,UPI,3.5
+ORD-11572,2024/08/04,Customer_1573,Bengaluru,Books,Children,Children Item,887.23,1,10,UPI,1.1
+ORD-10944,2024/08/23,Customer_945,Ahmedabad,Furniture,Beds,Beds Item,25695.62,1,0,Cash,4.0
+ORD-10818,29-07-2023,Customer_819,Jaipur,Sports,Yoga Mats,Yoga Mats Item,6779.13,2,30,Net Banking,2.6
+ORD-10829,01-11-2024,Customer_830,Bangalore,Electronics,Cameras,Camera Pro,41133.39,6,30,upi,
+ORD-11530,15-04-2023,Customer_1531,Bangalore,Electronics,Cameras,Camera Pro,33671.66,5,30,CC,3.4
+ORD-10978,07-08-2024,Customer_979,,Books,Non-Fiction,Non-Fiction Item,771.09,1,15,Net Banking,3.4
+ORD-11575,24-04-2023,Customer_1576,Bangalore,Electronics,Phones,Phone Pro,43903.85,2,0%,,
+ORD-10785,22-03-2023,Customer_786,Kolkata,Books,Academic,Academic Item,717.98,1,0,Cash,4.6
+ORD-10070,07-10-2023,Customer_71,Hyderabad,Furniture,Beds,Beds Item,15220.61,8,0,Net Banking,4.8
+ORD-11006,29-06-2023,Customer_1007,Chennai,Furniture,Sofas,Sofas Item,47376.96,1,5,Debit Card,5.0
+ORD-10188,01-09-2024,Customer_189,Chennai,Books,Non-Fiction,Non-Fiction Item,380164.85,2,0,UPI,3.1
+ORD-11669,07-04-2024,,Chennai,Clothing,Dresses,Dresses Item,2387.69,1,0,Credit Card,1.8
+ORD-11269,26-09-2024,Customer_1270,Bengaluru,Furniture,Shelves,Shelves Item,35921.69,3,20,Credit Card,4.1
+ORD-11304,31-01-2023,Customer_1305,Mumbai,Clothing,Shirts,Shirts Item,1859.02,3,10,Cash,1.2
+ORD-11320,13-01-2023,Customer_1321,Ahmedabad,Books,Children,Children Item,777.23,2,0,Cash,4.7
+ORD-11111,06-05-2024,Customer_1112,Hyderabad,Furniture,Shelves,Shelves Item,16689.1,4,30,UPI,3.5
+ORD-11940,03-04-2024,Customer_1941,Jaipur,Furniture,Chairs,Chairs Item,10593.86,1,0,Cash,3.6
+ORD-11235,06-02-2024,Customer_1236,Bangalore,Electronics,Cameras,Camera Pro,62691.46,1,0,,5.0
+ORD-10599,13-04-2024,,Delhi,Electronics,Tablets,Tablet Pro,30723.44,1,20,Net Banking,1.3
+ORD-10056,03-04-2023,Customer_57,Chennai,Books,Non-Fiction,Non-Fiction Item,711.73,1,20,UPI,2.4
+ORD-11073,10-10-2023,Customer_1074,Delhi,Books,Academic,Academic Item,566.52,5,0,Debit Card,4.8
+ORD-11263,15-10-2023,Customer_1264,Chennai,Clothing,Dresses,Dresses Item,2853.67,1,15,Debit Card,1.9
+ORD-10765,05-06-2023,Customer_766,Bangalore,Sports,Balls,Balls Item,1747.09,1,0,Cash,2.9
+ORD-10451,30-07-2023,Customer_452,Pune,Groceries,Snacks,Snacks Item,170.24,1,0%,,2.5
+ORD-11875,26-12-2024,Customer_1876,Chennai,Groceries,Fruits,Fruits Item,354.44,1,30,Net Banking,2.1
+ORD-10582,11-04-2023,Customer_583,Mumbai,Groceries,Dairy,Dairy Item,196.09,2,20,Cash,3.2
+ORD-10712,19-12-2024,,Delhi,Groceries,Vegetables,Vegetables Item,418.74,3,25,Cash,1.5
+ORD-11942,16-03-2023,Customer_1943,Mumbai,Electronics,Tablets,Tablet Pro,27778.43,1,25,Net Banking,4.9
+ORD-10383,04-11-2023,Customer_384,Pune,Groceries,Beverages,Beverages Item,187.61,1,15,Net Banking,1.3
+ORD-11923,28-10-2024,Customer_1924,Chennai,Clothing,Shoes,Shoes Item,4303.14,6,15,Cash,2.7
+ORD-10212,17-02-2024,Customer_213,Hyderabad,Sports,Bikes,Bikes Item,12569.77,1,25,Credit Card,3.7
+ORD-10382,2023/11/01,Customer_383,Ahmedabad,Groceries,Fruits,Fruits Item,395.84,1,5,Cash,2.8
+ORD-10486,03-08-2024,,Hyderabad,Electronics,Headphones,Headphone Pro,45072.36,6,5,Debit Card,3.6
+ORD-11718,05-12-2023,Customer_1719,Mumbai,Groceries,Dairy,Dairy Item,309.78,1,30,Net Banking,3.4
+ORD-10534,27-07-2023,Customer_535,Bengaluru,Groceries,Fruits,Fruits Item,130.94,1,25,Cash,4.1
+ORD-11553,19-02-2023,Customer_1554,Kolkata,Furniture,Tables,Tables Item,31137.74,10,20,Debit Card,3.1
+ORD-10124,28-07-2023,Customer_125,Kolkata,Clothing,Dresses,Dresses Item,1602.48,3,25,Credit Card,4.0
+ORD-10874,2023/03/06,Customer_875,Ahmedabad,Furniture,Chairs,Chairs Item,23654.1,4,5,Credit Card,2.9
+ORD-10552,09-01-2023,Customer_553,Bangalore,Books,Children,Children Item,453.05,11,10,Credit Card,3.4
+ORD-10029,03-05-2024,Customer_30,Mumbai,Sports,Bikes,Bikes Item,6544.63,7,10,UPI,2.0
+ORD-11734,21-02-2024,Customer_1735,Bangalore,Books,Fiction,Fiction Item,956.03,9,5,Net Banking,3.5
+ORD-11315,21-02-2023,Customer_1316,Lucknow,Furniture,Chairs,Chairs Item,25034.72,1,0,Credit Card,4.8
+ORD-11418,19-02-2023,Customer_1419,Hyderabad,Electronics,Cameras,Camera Pro,43450.45,1,30,Net Banking,2.2
+ORD-11404,09-10-2024,Customer_1405,Pune,Furniture,Beds,Beds Item,15882.13,3,15,DC,3.9
+ORD-10342,2023/06/02,Customer_343,Jaipur,Clothing,Shirts,Shirts Item,2606.47,1,0,Cash,1.9
+ORD-10307,29-12-2023,Customer_308,Delhi,Sports,Yoga Mats,Yoga Mats Item,8431.65,7,10,Debit Card,1.1
+ORD-11287,31-05-2023,Customer_1288,Mumbai,Furniture,Tables,Tables Item,15909.95,1,5,,1.2
+ORD-10772,11-11-2024,,Delhi,Furniture,Sofas,Sofas Item,18865.89,4,0,Net Banking,4.1
+ORD-11776,16-03-2023,Customer_1777,Mumbai,Sports,Yoga Mats,Yoga Mats Item,5640.33,1,0,Cash,4.3
+ORD-10111,07-02-2023,Customer_112,Pune,Furniture,Tables,Tables Item,,5,0,Cash,1.1
+ORD-11917,17-10-2023,Customer_1918,,Books,Academic,Academic Item,1156.03,1,0,Net Banking,3.6
+ORD-10715,24-12-2023,Customer_716,Hyderabad,Electronics,Phones,Phone Pro,42336.78,1,20,Credit Card,2.9
+ORD-10985,02-01-2024,Customer_986,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,333.12,2,5,Debit Card,3.4
+ORD-11774,17-10-2024,Customer_1775,Hyderabad,Sports,Balls,Balls Item,11639.24,10,0,Cash,4.7
+ORD-11043,17-07-2024,Customer_1044,Delhi,Groceries,Beverages,Beverages Item,230.13,4,15,Net Banking,3.3
+ORD-10100,17-11-2023,Customer_101,Hyderabad,Groceries,Beverages,Beverages Item,324.6,1,25,Debit Card,1.4
+ORD-10590,2024/09/30,Customer_591,Lucknow,Sports,Yoga Mats,Yoga Mats Item,16197.76,19,10,Debit Card,4.7
+ORD-11057,15-01-2024,Customer_1058,Ahmedabad,Clothing,Jackets,Jackets Item,5182.55,3,10,Cash,3.4
+ORD-10289,10-06-2023,Customer_290,Bombay,Furniture,Beds,Beds Item,13712.5,1,15,UPI,4.0
+ORD-10610,2024/07/19,Customer_611,Jaipur,Furniture,Chairs,Chairs Item,26885.63,8,20,Credit Card,1.2
+ORD-11128,2023/01/14,,Mumbai,Furniture,Sofas,Sofas Item,36629.37,7,5,Credit Card,2.5
+ORD-10065,2023/08/09,Customer_66,Pune,Electronics,Cameras,Camera Pro,49292.25,1,5,Cash,2.5
+ORD-11571,15-03-2024,Customer_1572,Ahmedabad,Sports,Bikes,Bikes Item,11146.07,1,0,Credit Card,4.4
+ORD-10974,07-08-2024,Customer_975,Chennai,Furniture,Beds,Beds Item,27140.93,8,5,Debit Card,4.5
+ORD-10305,12-01-2023,Customer_306,Hyderabad,Books,Non-Fiction,Non-Fiction Item,,1,10,UPI,3.0
+ORD-11110,02-11-2023,Customer_1111,Mumbai,Furniture,Beds,Beds Item,17095.3,1,0,Credit Card,4.5
+ORD-11657,01-09-2023,Customer_1658,Chennai,Clothing,Shoes,Shoes Item,2290.29,1,25,Debit Card,3.1
+ORD-10128,23-06-2023,Customer_129,Bangalore,Books,Comics,Comics Item,413.64,0,25,Net Banking,4.0
+ORD-10707,24-06-2024,Customer_708,,Groceries,Snacks,Snacks Item,166.52,1,20,Credit Card,
+ORD-11799,15-07-2024,Customer_1800,Lucknow,Electronics,Tablets,Tablet Pro,49602.29,6,20,Cash,3.7
+ORD-11649,23-04-2024,Customer_1650,,Sports,Gym Equipment,Gym Equipment Item,11871.99,1,20,DC,3.0
+ORD-10420,31-01-2023,Customer_421,Jaipur,Books,Comics,Comics Item,327.15,4,0,Debit Card,1.5
+ORD-11289,20-01-2024,Customer_1290,Bombay,Groceries,Beverages,Beverages Item,165.45,3,5,UPI,4.3
+ORD-10923,06-07-2023,Customer_924,Delhi,Sports,Swimwear,Swimwear Item,15680.19,4,10,Debit Card,1.4
+ORD-10414,2024/09/08,Customer_415,Jaipur,Books,Comics,Comics Item,457.13,3,10,Debit Card,4.6
+ORD-10453,23-06-2024,Customer_454,Ahmedabad,Groceries,Vegetables,Vegetables Item,430.78,1,0,Cash,4.5
+ORD-11532,25-12-2024,Customer_1533,Pune,Furniture,Beds,Beds Item,21157.32,6,10,Debit Card,1.4
+ORD-11356,2024/11/22,Customer_1357,Kolkata,Groceries,Fruits,Fruits Item,237.25,1,0,Debit Card,4.1
+ORD-10393,24-11-2023,Customer_394,Jaipur,Books,Academic,Academic Item,861.07,1,0,Cash,1.4
+ORD-10237,10-10-2024,Customer_238,Chennai,Electronics,Cameras,Camera Pro,78980.05,1,30,upi,2.4
+ORD-10210,25-09-2023,Customer_211,Kolkata,Electronics,Phones,Phone Pro,38796.75,2,30,Credit Card,1.2
+ORD-10211,02-06-2023,,Lucknow,Books,Academic,Academic Item,341.12,1,0,Net Banking,1.5
+ORD-10701,29-10-2023,Customer_702,Kolkata,Books,Comics,Comics Item,293.21,7,15,Credit Card,3.9
+ORD-11851,22-04-2024,Customer_1852,Jaipur,Sports,Gym Equipment,Gym Equipment Item,6697.72,1,0,,3.0
+ORD-11681,24-08-2024,Customer_1682,Bombay,Groceries,Beverages,Beverages Item,436.52,1,0,Debit Card,3.9
+ORD-11974,26-06-2024,,Bangalore,Clothing,Jackets,Jackets Item,1066.28,7,15,Net Banking,1.8
+ORD-11607,07-09-2024,Customer_1608,Bangalore,Electronics,Tablets,Tablet Pro,33024.67,2,25,Credit Card,4.6
+ORD-11053,25-02-2024,Customer_1054,Bangalore,Groceries,Vegetables,Vegetables Item,404.76,1,30,UPI,3.7
+ORD-10532,2023/01/22,Customer_533,Chennai,Books,Comics,Comics Item,616.53,1,0,Debit Card,2.3
+ORD-11541,24-01-2023,Customer_1542,,Clothing,Shoes,Shoes Item,3177.57,2,5,Credit Card,3.4
+ORD-10306,2024/04/30,Customer_307,Mumbai,Groceries,Snacks,Snacks Item,322.3,1,25,Debit Card,3.3
+ORD-11896,15-12-2023,Customer_1897,Pune,Books,Fiction,Fiction Item,424.91,7,0,UPI,3.6
+ORD-11514,04-04-2024,Customer_1515,Hyderabad,Books,Fiction,Fiction Item,1254.48,4,25,Credit Card,4.4
+ORD-10808,2024/01/21,Customer_809,Mumbai,Books,Non-Fiction,Non-Fiction Item,484.77,4,0,UPI,2.7
+ORD-10069,05-03-2024,Customer_70,Jaipur,Clothing,Jackets,Jackets Item,5481.21,1,0,upi,3.9
+ORD-10220,08-12-2024,,Chennai,Clothing,Shirts,Shirts Item,3227.75,3,30,Debit Card,3.1
+ORD-11922,2024/08/28,Customer_1923,Ahmedabad,Clothing,Jackets,Jackets Item,3933.46,1,10,DC,3.3
+ORD-11455,03-03-2023,Customer_1456,Kolkata,Groceries,Dairy,Dairy Item,207.8,3,0%,CC,3.0
+ORD-10471,30-03-2024,,Mumbai,Furniture,Sofas,Sofas Item,111177.67,2,0,Net Banking,2.6
+ORD-10368,2023/08/03,Customer_369,Bengaluru,Groceries,Vegetables,Vegetables Item,293.71,3,20,CC,2.1
+ORD-10239,04-08-2023,,,Furniture,Beds,Beds Item,54933.24,1,20,DC,3.3
+ORD-10231,28-04-2023,Customer_232,Bengaluru,Groceries,Vegetables,Vegetables Item,169.99,1,0,Net Banking,3.3
+ORD-11284,09-12-2024,Customer_1285,Pune,Furniture,Sofas,Sofas Item,73782.39,5,5%,Net Banking,1.8
+ORD-10196,08-05-2024,Customer_197,Delhi,Groceries,Fruits,Fruits Item,154.79,1,10,UPI,2.5
+ORD-10099,20-12-2023,Customer_100,Pune,Groceries,Dairy,Dairy Item,435.68,1,15,DC,4.0
+ORD-11781,16-06-2024,Customer_1782,Mumbai,Clothing,Jackets,Jackets Item,1619.78,5,30,Net Banking,2.8
+ORD-11673,03-08-2023,Customer_1674,Pune,Books,Academic,Academic Item,315.75,1,0,upi,2.6
+ORD-10746,10-09-2023,Customer_747,Kolkata,Electronics,Tablets,Tablet Pro,23453.15,1,5,Debit Card,3.5
+ORD-10366,2023/04/15,Customer_367,Hyderabad,Groceries,Vegetables,Vegetables Item,126.05,1,30,Debit Card,4.2
+ORD-10741,26-10-2024,Customer_742,Jaipur,Clothing,Shirts,Shirts Item,1508.59,2,15,Credit Card,3.2
+ORD-11492,03-02-2024,,Hyderabad,Electronics,Tablets,Tablet Pro,29494.82,1,5,Credit Card,3.6
+ORD-11629,20-02-2023,Customer_1630,Pune,Sports,Balls,Balls Item,3474.06,2,25,Net Banking,2.8
+ORD-11588,16-06-2023,Customer_1589,Jaipur,Groceries,Dairy,Dairy Item,459.65,2,25,Credit Card,4.7
+ORD-11975,27-02-2023,Customer_1976,,Groceries,Beverages,Beverages Item,182.69,2,0,,2.6
+ORD-10251,11-03-2023,Customer_252,Pune,Electronics,Tablets,Tablet Pro,92377.84,1,5,Debit Card,1.7
+ORD-10889,2023/06/29,Customer_890,Chennai,Electronics,Laptops,Laptop Pro,24552.01,1,0,Net Banking,4.6
+ORD-11835,29-10-2023,Customer_1836,Chennai,Groceries,Vegetables,Vegetables Item,53.28,2,25,Net Banking,4.1
+ORD-10514,13-02-2023,Customer_515,Ahmedabad,Sports,Swimwear,Swimwear Item,7818.35,10,0,Cash,2.7
+ORD-11983,25-01-2023,Customer_1984,Bangalore,Clothing,Dresses,Dresses Item,2759.64,2,5,Debit Card,1.0
+ORD-10637,30-06-2023,Customer_638,Jaipur,Furniture,Chairs,Chairs Item,21248.2,3,0,UPI,1.6
+ORD-11103,02-12-2024,Customer_1104,Chennai,Books,Comics,Comics Item,361.08,1,20,Net Banking,1.7
+ORD-11716,30-03-2024,Customer_1717,Pune,Sports,Balls,Balls Item,15074.41,3,25,Cash,3.9
+ORD-10925,09-04-2024,Customer_926,Jaipur,Books,Fiction,Fiction Item,405814.41,1,20,Credit Card,3.1
+ORD-11723,19-12-2023,Customer_1724,Bangalore,Electronics,Tablets,Tablet Pro,34991.46,2,0,Net Banking,1.8
+ORD-11157,04-10-2023,Customer_1158,Kolkata,Sports,Bikes,Bikes Item,14358.25,1,0,UPI,2.3
+ORD-11526,11-01-2024,,Delhi,Electronics,Laptops,Laptop Pro,64814.46,2,5,Net Banking,1.6
+ORD-11461,11-04-2024,Customer_1462,Hyderabad,Electronics,Headphones,Headphone Pro,30414.39,1,25,Debit Card,2.2
+ORD-10538,26-04-2023,Customer_539,Ahmedabad,Furniture,Chairs,Chairs Item,76458.69,3,10,Cash,4.6
+ORD-11036,27-05-2024,Customer_1037,Chennai,Clothing,Jackets,Jackets Item,2247.54,751,5,Debit Card,5.0
+ORD-10792,24-07-2023,Customer_793,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,480.92,4,5,UPI,2.3
+ORD-11909,19-01-2024,Customer_1910,Pune,Furniture,Shelves,Shelves Item,49623.73,7,0%,Net Banking,1.4
+ORD-10836,2024/06/02,Customer_837,Bangalore,Clothing,Dresses,Dresses Item,2196.71,2,0,CC,
+ORD-11068,21-08-2023,Customer_1069,Pune,Clothing,Pants,Pants Item,3630.33,1,0,Cash,4.2
+ORD-10485,12-02-2024,Customer_486,,Groceries,Vegetables,Vegetables Item,156.54,1,0,Credit Card,3.1
+ORD-11991,2024/08/06,Customer_1992,Pune,Books,Comics,Comics Item,620.56,4,0,Credit Card,4.7
+ORD-10495,14-07-2023,Customer_496,Pune,Sports,Swimwear,Swimwear Item,10305.91,1,15,Cash,1.6
+ORD-11362,04-11-2023,Customer_1363,Delhi,Furniture,Beds,Beds Item,32313.39,6,25,UPI,1.2
+ORD-11604,19-03-2023,Customer_1605,Chennai,Furniture,Beds,Beds Item,18002.24,2,15,Net Banking,
+ORD-11432,03-12-2023,,Bombay,Electronics,Phones,Phone Pro,63939.69,1,0,Credit Card,4.8
+ORD-10654,27-07-2024,Customer_655,Jaipur,Clothing,Jackets,Jackets Item,,3,10,Cash,1.5
+ORD-10859,16-06-2023,Customer_860,Bangalore,Electronics,Phones,Phone Pro,54251.68,3,0,UPI,1.4
+ORD-11512,29-10-2023,Customer_1513,Lucknow,Clothing,Shirts,Shirts Item,1776.4,5,0,UPI,2.5
+ORD-11490,10-09-2024,Customer_1491,Bangalore,Groceries,Vegetables,Vegetables Item,160.07,2,15,Debit Card,4.3
+ORD-10624,2023/10/28,Customer_625,Hyderabad,Clothing,Shoes,Shoes Item,1918.57,4,5,UPI,2.3
+ORD-10433,12-04-2023,Customer_434,Lucknow,Electronics,Phones,Phone Pro,47685.18,2,10,DC,3.7
+ORD-10374,18-02-2024,Customer_375,Delhi,Clothing,Shoes,Shoes Item,1417.35,5,20,Debit Card,2.9
+ORD-11054,16-10-2024,Customer_1055,Hyderabad,Furniture,Tables,Tables Item,15312.09,8,0,UPI,1.7
+ORD-10710,25-01-2024,Customer_711,Ahmedabad,Clothing,Pants,Pants Item,1536.27,2,0,Credit Card,1.0
+ORD-10921,31-10-2023,Customer_922,Chennai,Books,Children,Children Item,1159.4,8,0,UPI,3.6
+ORD-10774,09-07-2024,Customer_775,Ahmedabad,Groceries,Vegetables,Vegetables Item,309.95,1,0,DC,3.0
+ORD-11801,15-10-2024,Customer_1802,Lucknow,Groceries,Dairy,Dairy Item,60.56,1,0,Credit Card,5.0
+ORD-11029,02-02-2024,Customer_1030,Delhi,Furniture,Shelves,Shelves Item,34285.49,1,0,Net Banking,3.8
+ORD-11827,28-04-2023,Customer_1828,Pune,Clothing,Shirts,Shirts Item,2484.89,1,0%,Net Banking,4.6
+ORD-11625,10-12-2024,,Pune,Clothing,Pants,Pants Item,3171.79,1,30,,1.1
+ORD-10416,16-03-2024,Customer_417,Delhi,Electronics,Tablets,Tablet Pro,39590.9,1,5,Net Banking,4.5
+ORD-11594,26-12-2024,Customer_1595,Mumbai,Electronics,Headphones,Headphone Pro,78799.98,11,10,,2.5
+ORD-11177,29-08-2023,Customer_1178,Bangalore,Sports,Balls,Balls Item,4650.62,3,5,Cash,1.3
+ORD-11552,21-12-2023,Customer_1553,,Furniture,Chairs,Chairs Item,59132.79,1,10,UPI,1.3
+ORD-11452,02-11-2024,Customer_1453,Pune,Groceries,Snacks,Snacks Item,193.97,1,30,Net Banking,5.0
+ORD-10115,10-04-2024,Customer_116,Ahmedabad,Furniture,Tables,Tables Item,35620.13,4,20,UPI,4.2
+ORD-10324,04-03-2023,Customer_325,Jaipur,Sports,Yoga Mats,Yoga Mats Item,,1,0,Net Banking,1.9
+ORD-10055,24-08-2023,Customer_56,Ahmedabad,Furniture,Sofas,Sofas Item,49982.25,1,5,UPI,4.6
+ORD-10438,12-10-2024,Customer_439,Chennai,Books,Comics,Comics Item,-376738.02,2,10,Cash,3.5
+ORD-10298,07-05-2023,Customer_299,Delhi,Books,Non-Fiction,Non-Fiction Item,614.16,3,25,Credit Card,2.7
+ORD-11709,23-01-2024,Customer_1710,Chennai,Books,Academic,Academic Item,1068.19,3,15,Cash,4.9
+ORD-11403,30-03-2023,,Kolkata,Clothing,Shoes,Shoes Item,2801.75,4,30,Cash,4.1
+ORD-10585,14-03-2024,Customer_586,Kolkata,Electronics,Headphones,Headphone Pro,,947,0,Credit Card,1.3
+ORD-10352,27-09-2024,Customer_353,Kolkata,Groceries,Snacks,Snacks Item,263.76,1,5,Credit Card,2.1
+ORD-11846,2023/07/25,Customer_1847,Ahmedabad,Clothing,Pants,Pants Item,,4,0,Net Banking,1.9
+ORD-10543,30-05-2024,Customer_544,Bangalore,Sports,Balls,Balls Item,8335.21,9,20,Credit Card,4.0
+ORD-10507,2024/07/02,Customer_508,Hyderabad,Books,Non-Fiction,Non-Fiction Item,1026.36,1,10,Credit Card,3.8
+ORD-10554,05-03-2023,Customer_555,Kolkata,Sports,Bikes,Bikes Item,9947.25,1,25,,2.4
+ORD-11739,07-12-2024,Customer_1740,Jaipur,Sports,Bikes,Bikes Item,11094.29,9,0,Credit Card,1.1
+ORD-11290,2023/08/31,Customer_1291,Mumbai,Electronics,Headphones,Headphone Pro,40051.83,3,20,Cash,2.0
+ORD-10235,26-08-2024,Customer_236,Chennai,Furniture,Tables,Tables Item,15938.14,2,25,Debit Card,
+ORD-11617,28-05-2023,Customer_1618,Mumbai,Furniture,Shelves,Shelves Item,38667.74,1,25,Cash,4.1
+ORD-10120,08-06-2023,,Chennai,Furniture,Sofas,Sofas Item,49940.68,1,0,Debit Card,4.6
+ORD-11381,02-08-2023,Customer_1382,Kolkata,Books,Academic,Academic Item,326.41,2,30%,UPI,2.6
+ORD-10367,06-05-2024,Customer_368,Kolkata,Clothing,Shirts,Shirts Item,882.64,3,15,UPI,1.9
+ORD-11004,19-10-2024,Customer_1005,Kolkata,Electronics,Phones,Phone Pro,61288.47,10,0,Debit Card,1.3
+ORD-10247,29-01-2024,Customer_248,Pune,Sports,Gym Equipment,Gym Equipment Item,13134.52,1,30,Net Banking,2.3
+ORD-11493,2024/04/20,Customer_1494,Bangalore,Sports,Swimwear,Swimwear Item,5329.48,2,0,UPI,3.8
+ORD-10561,2023/08/05,Customer_562,Hyderabad,Groceries,Snacks,Snacks Item,299.46,5,30,Cash,3.9
+ORD-10135,2024/01/25,Customer_136,Bengaluru,Groceries,Vegetables,Vegetables Item,233.68,1,15,Cash,4.6
+ORD-11305,17-12-2024,Customer_1306,Mumbai,Furniture,Shelves,Shelves Item,,5,20,,4.8
+ORD-10982,19-12-2024,Customer_983,Chennai,Sports,Bikes,Bikes Item,,2,20,Net Banking,1.6
+ORD-11106,03-08-2024,Customer_1107,Bengaluru,Clothing,Dresses,Dresses Item,4872.17,1,20,Credit Card,1.3
+ORD-10361,27-08-2024,Customer_362,Pune,Groceries,Fruits,Fruits Item,121.4,10,0%,Credit Card,4.9
+ORD-11310,15-05-2023,Customer_1311,Hyderabad,Clothing,Pants,Pants Item,7823.15,6,10,Net Banking,3.3
+ORD-10755,12-02-2023,Customer_756,,Furniture,Shelves,Shelves Item,21612.92,1,5,,4.9
+ORD-11117,10-05-2024,Customer_1118,Pune,Clothing,Pants,Pants Item,3331.43,2,30,Credit Card,5.0
+ORD-11869,16-02-2024,,Pune,Sports,Swimwear,Swimwear Item,6932.51,1,5,Debit Card,4.8
+ORD-10109,2024/07/29,Customer_110,Chennai,Sports,Yoga Mats,Yoga Mats Item,4092.85,8,0,Debit Card,2.5
+ORD-10381,15-05-2024,Customer_382,Delhi,Sports,Gym Equipment,Gym Equipment Item,18701.78,1,15,Debit Card,3.3
+ORD-11511,18-11-2024,Customer_1512,Pune,Sports,Gym Equipment,Gym Equipment Item,7008.24,4,15,Debit Card,4.2
+ORD-11273,2024/10/12,,Lucknow,Groceries,Vegetables,Vegetables Item,342.99,2,0,Cash,2.5
+ORD-11380,17-06-2024,Customer_1381,Lucknow,Sports,Yoga Mats,Yoga Mats Item,7182.05,1,20,upi,3.5
+ORD-11866,06-11-2024,Customer_1867,Chennai,Furniture,Sofas,Sofas Item,30318.84,1,10,CC,3.9
+ORD-10679,13-01-2023,Customer_680,Kolkata,Furniture,Shelves,Shelves Item,46480.63,2,15,UPI,1.5
+ORD-11237,10-02-2023,,Bangalore,Books,Academic,Academic Item,1560.19,1,20%,Cash,3.5
+ORD-11583,08-11-2023,Customer_1584,Mumbai,Clothing,Shirts,Shirts Item,2804.23,1,0,Credit Card,4.9
+ORD-11769,19-04-2024,Customer_1770,Mumbai,Books,Academic,Academic Item,950.92,1,20,CC,2.5
+ORD-11164,09-08-2023,Customer_1165,Mumbai,Books,Academic,Academic Item,240.77,1,0,Cash,1.2
+ORD-10888,03-06-2023,Customer_889,Kolkata,Sports,Gym Equipment,Gym Equipment Item,13807.38,5,20,UPI,1.7
+ORD-11543,25-08-2024,Customer_1544,Kolkata,Sports,Balls,Balls Item,4379.85,784,20,Credit Card,4.7
+ORD-10787,27-02-2023,Customer_788,Bengaluru,Electronics,Cameras,Camera Pro,43960.92,1,0,Cash,3.7
+ORD-11190,09-05-2023,Customer_1191,Hyderabad,Groceries,Vegetables,Vegetables Item,291.0,2,10,UPI,2.6
+ORD-11366,29-12-2023,Customer_1367,Hyderabad,Furniture,Chairs,Chairs Item,16042.86,1,0,Net Banking,1.6
+ORD-11345,05-06-2023,Customer_1346,Pune,Clothing,Shirts,Shirts Item,2375.56,1,0,UPI,3.1
+ORD-11016,18-11-2023,Customer_1017,Delhi,Groceries,Beverages,Beverages Item,319.12,2,25,Cash,4.0
+ORD-11078,22-11-2024,Customer_1079,Mumbai,Books,Academic,Academic Item,605.99,1,15,Cash,4.2
+ORD-10692,10-05-2024,Customer_693,Pune,Furniture,Tables,Tables Item,12870.5,2,0,Credit Card,2.1
+ORD-10233,30-12-2024,Customer_234,Pune,Clothing,Pants,Pants Item,3131.12,1,15,UPI,4.4
+ORD-11091,11-06-2023,Customer_1092,Bengaluru,Clothing,Jackets,Jackets Item,2256.78,4,5,Credit Card,4.4
+ORD-11609,15-07-2023,Customer_1610,Chennai,Groceries,Dairy,Dairy Item,589.85,1,15,Debit Card,2.9
+ORD-10914,2023/07/16,Customer_915,Chennai,Electronics,Tablets,Tablet Pro,73504.62,7,30,Cash,1.0
+ORD-11274,26-02-2023,Customer_1275,Lucknow,Sports,Balls,Balls Item,3481.29,1,5,Debit Card,1.4
+ORD-10480,2024/05/08,Customer_481,Mumbai,Furniture,Tables,Tables Item,17396.33,1,20,Cash,3.9
+ORD-10519,14-02-2024,Customer_520,Lucknow,Clothing,Dresses,Dresses Item,5584.1,1,0,,3.8
+ORD-10290,03-11-2024,Customer_291,Bangalore,Groceries,Snacks,Snacks Item,285.45,4,20,Credit Card,2.6
+ORD-11303,19-11-2024,Customer_1304,Jaipur,Sports,Gym Equipment,Gym Equipment Item,3268.97,1,15,upi,2.5
+ORD-11605,13-05-2023,,Kolkata,Electronics,Cameras,Camera Pro,91787.9,0,0,Credit Card,3.6
+ORD-11208,18-04-2024,Customer_1209,Jaipur,Groceries,Snacks,Snacks Item,439.24,1,0,,1.9
+ORD-10583,02-09-2023,Customer_584,Delhi,Sports,Yoga Mats,Yoga Mats Item,8334.67,2,0,Net Banking,3.4
+ORD-11753,29-12-2024,,Delhi,Electronics,Tablets,Tablet Pro,68052.77,1,0,Cash,1.6
+ORD-10254,12-02-2024,,Hyderabad,Sports,Yoga Mats,Yoga Mats Item,6643.93,1,0,Net Banking,5.0
+ORD-10535,02-01-2023,Customer_536,Hyderabad,Furniture,Tables,Tables Item,11603.61,6,5,Credit Card,4.8
+ORD-10450,02-08-2024,Customer_451,Kolkata,Groceries,Beverages,Beverages Item,577.05,614,10,Net Banking,2.8
+ORD-10049,13-07-2023,Customer_50,Hyderabad,Furniture,Sofas,Sofas Item,20213.66,2,20,,1.9
+ORD-11425,05-05-2024,Customer_1426,Pune,Furniture,Tables,Tables Item,24118.4,1,30,Cash,1.7
+ORD-11491,07-03-2024,Customer_1492,Bangalore,Groceries,Snacks,Snacks Item,213.13,1,0,,1.5
+ORD-11368,01-11-2023,Customer_1369,Jaipur,Clothing,Shoes,Shoes Item,1981.13,3,0,Cash,2.9
+ORD-10757,14-06-2024,Customer_758,Lucknow,Electronics,Headphones,Headphone Pro,101368.38,1,0,,1.8
+ORD-10736,15-06-2024,Customer_737,Ahmedabad,Furniture,Tables,Tables Item,34417.19,1,20,Cash,4.8
+ORD-11138,13-03-2024,Customer_1139,Mumbai,Sports,Balls,Balls Item,3348.14,1,25,Net Banking,4.3
+ORD-11510,28-11-2023,Customer_1511,Jaipur,Clothing,Shoes,Shoes Item,883.82,7,0,Cash,3.3
+ORD-11877,25-03-2024,Customer_1878,Kolkata,Clothing,Jackets,Jackets Item,1911.18,1,25,UPI,1.4
+ORD-10173,10-08-2024,,Pune,Electronics,Laptops,Laptop Pro,39001.59,2,25,Cash,2.3
+ORD-10865,19-07-2024,Customer_866,,Sports,Yoga Mats,Yoga Mats Item,5629.03,2,20,Credit Card,2.4
+ORD-11169,24-08-2024,Customer_1170,Chennai,Clothing,Pants,Pants Item,5142.08,4,0%,Credit Card,
+ORD-10764,06-12-2023,Customer_765,Delhi,Electronics,Phones,Phone Pro,53955.23,2,15,UPI,4.7
+ORD-11764,02-04-2023,Customer_1765,Lucknow,Furniture,Chairs,Chairs Item,15456.04,1,0,Net Banking,2.2
+ORD-11721,17-06-2023,Customer_1722,Ahmedabad,Groceries,Beverages,Beverages Item,85.24,5,25,Net Banking,2.0
+ORD-11370,07-04-2024,Customer_1371,Bombay,Sports,Bikes,Bikes Item,16068.55,1,30,Cash,
+ORD-10745,24-12-2023,Customer_746,Bangalore,Groceries,Fruits,Fruits Item,205.33,2,30,Net Banking,2.4
+ORD-10299,29-05-2023,Customer_300,Bangalore,Clothing,Pants,Pants Item,406158.32,1,20,Credit Card,4.3
+ORD-10023,30-09-2024,Customer_24,Kolkata,Books,Comics,Comics Item,1017.93,1,10,CC,2.3
+ORD-11645,02-12-2023,Customer_1646,Jaipur,Clothing,Jackets,Jackets Item,2661.36,4,10,Net Banking,1.7
+ORD-10986,19-06-2023,Customer_987,Kolkata,Books,Fiction,Fiction Item,313.86,1,10,UPI,4.8
+ORD-10063,04-04-2024,Customer_64,Kolkata,Electronics,Headphones,Headphone Pro,55681.79,1,0,Net Banking,4.0
+ORD-10807,2023/09/17,Customer_808,Ahmedabad,Books,Fiction,Fiction Item,844.17,1,30,Credit Card,2.5
+ORD-10730,13-02-2024,Customer_731,,Sports,Gym Equipment,Gym Equipment Item,4099.95,13,5,Credit Card,2.8
+ORD-10881,11-01-2024,Customer_882,Chennai,Books,Non-Fiction,Non-Fiction Item,1134.57,2,0,Cash,2.1
+ORD-10281,2024/10/19,,,Electronics,Cameras,Camera Pro,17052.42,1,20,Credit Card,4.3
+ORD-10256,15-02-2024,Customer_257,Chennai,Groceries,Dairy,Dairy Item,261.82,1,0,Cash,4.6
+ORD-10354,12-05-2024,Customer_355,Ahmedabad,Books,Comics,Comics Item,316.66,3,30%,Net Banking,3.2
+ORD-10555,21-06-2024,Customer_556,Hyderabad,Furniture,Beds,Beds Item,44449.34,7,0,UPI,1.9
+ORD-10275,22-06-2024,,Ahmedabad,Furniture,Beds,Beds Item,12856.71,2,10,Net Banking,
+ORD-11990,14-09-2024,Customer_1991,Mumbai,Electronics,Phones,Phone Pro,34970.74,1,0,Cash,4.2
+ORD-10351,20-12-2024,Customer_352,Hyderabad,Books,Children,Children Item,672.57,1,15,Debit Card,4.3
+ORD-11701,26-06-2023,Customer_1702,Mumbai,Books,Fiction,Fiction Item,690.01,1,5,CC,
+ORD-11867,26-03-2023,Customer_1868,Pune,Groceries,Vegetables,Vegetables Item,229.71,1,30,Cash,4.6
+ORD-11299,14-07-2024,,Mumbai,Furniture,Beds,Beds Item,24278.68,2,25,UPI,4.9
+ORD-10297,03-04-2023,Customer_298,Lucknow,Books,Academic,Academic Item,595.69,1,0,Credit Card,1.3
+ORD-11732,16-04-2024,Customer_1733,Delhi,Sports,Swimwear,Swimwear Item,13769.37,4,5,Debit Card,3.7
+ORD-11790,04-01-2024,Customer_1791,Jaipur,Electronics,Laptops,Laptop Pro,56517.66,1,0,Net Banking,3.0
+ORD-10869,03-05-2023,Customer_870,Hyderabad,Clothing,Shoes,Shoes Item,1644.75,0,0,,1.7
+ORD-10650,10-03-2023,Customer_651,,Sports,Balls,Balls Item,11570.49,1,5,Net Banking,2.0
+ORD-11951,11-11-2023,Customer_1952,Jaipur,Clothing,Dresses,Dresses Item,2669.29,8,0,UPI,4.6
+ORD-10270,21-06-2023,Customer_271,Chennai,Groceries,Fruits,Fruits Item,349.75,1,0,Net Banking,1.3
+ORD-11693,12-08-2023,Customer_1694,Pune,Sports,Swimwear,Swimwear Item,,3,0,Net Banking,2.8
+ORD-10932,04-02-2024,Customer_933,Pune,Books,Comics,Comics Item,475.52,2,15,,3.5
+ORD-11280,2024/07/05,Customer_1281,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,740.28,677,0,UPI,
+ORD-11223,17-02-2023,Customer_1224,Bengaluru,Clothing,Shoes,Shoes Item,2197.12,2,0,Debit Card,1.6
+ORD-10025,19-08-2023,,Hyderabad,Clothing,Dresses,Dresses Item,5220.95,1,0,Debit Card,3.9
+ORD-11393,03-10-2023,Customer_1394,Chennai,Furniture,Sofas,Sofas Item,35168.72,1,25,Cash,4.5
+ORD-10078,18-10-2023,Customer_79,Chennai,Sports,Bikes,Bikes Item,9088.79,3,0,Net Banking,3.8
+ORD-10857,09-07-2024,Customer_858,Lucknow,Groceries,Dairy,Dairy Item,259.91,7,0,Credit Card,
+ORD-10032,16-11-2024,Customer_33,Delhi,Clothing,Jackets,Jackets Item,4188.16,4,5,Net Banking,1.7
+ORD-10394,24-10-2024,Customer_395,Ahmedabad,Electronics,Cameras,Camera Pro,80725.46,1,0,Debit Card,4.7
+ORD-11550,2023/10/15,Customer_1551,Bengaluru,Clothing,Pants,Pants Item,943.67,4,30,Debit Card,1.1
+ORD-10494,27-08-2023,Customer_495,Hyderabad,Sports,Bikes,Bikes Item,13115.61,7,0,UPI,1.9
+ORD-10611,25-08-2024,Customer_612,Bombay,Clothing,Shirts,Shirts Item,3429.89,1,20%,Debit Card,2.0
+ORD-10163,15-03-2024,Customer_164,Chennai,Electronics,Tablets,Tablet Pro,75960.6,2,0,Net Banking,4.1
+ORD-10203,12-07-2023,Customer_204,Bengaluru,Furniture,Sofas,Sofas Item,25355.04,10,0,Cash,4.5
+ORD-11007,04-08-2023,Customer_1008,Bengaluru,Clothing,Shoes,Shoes Item,2072.19,0,30,Net Banking,2.3
+ORD-11858,22-02-2024,Customer_1859,Kolkata,Electronics,Laptops,Laptop Pro,35113.09,8,5,Net Banking,2.2
+ORD-11285,14-05-2024,Customer_1286,Bombay,Electronics,Headphones,Headphone Pro,24143.05,1,30,Net Banking,4.9
+ORD-11802,28-02-2023,Customer_1803,,Furniture,Shelves,Shelves Item,9482.3,2,30,DC,4.7
+ORD-11159,08-06-2024,Customer_1160,Hyderabad,Books,Comics,Comics Item,654.87,1,5,Debit Card,4.9
+ORD-10824,07-08-2023,Customer_825,Hyderabad,Furniture,Beds,Beds Item,36398.49,1,0,Credit Card,2.1
+ORD-10745,24-12-2023,Customer_746,Bangalore,Groceries,Fruits,Fruits Item,205.33,2,30,Net Banking,2.4
+ORD-10602,31-01-2023,Customer_603,Bangalore,Electronics,Phones,Phone Pro,24341.52,4,0,Debit Card,3.6
+ORD-10482,02-08-2024,Customer_483,Bangalore,Electronics,Headphones,Headphone Pro,53296.35,1,20,Debit Card,1.3
+ORD-10873,24-03-2024,Customer_874,Bengaluru,Furniture,Tables,Tables Item,27392.64,6,5,Credit Card,4.8
+ORD-11407,06-08-2024,Customer_1408,Delhi,Furniture,Sofas,Sofas Item,26617.37,4,5,upi,1.9
+ORD-10218,09-10-2024,Customer_219,Hyderabad,Books,Children,Children Item,1120.63,1,5,Debit Card,4.2
+ORD-11982,29-12-2023,Customer_1983,Jaipur,Books,Children,Children Item,365.37,2,0,Net Banking,2.9
+ORD-11001,01-05-2024,,Kolkata,Clothing,Shirts,Shirts Item,1938.12,5,30,CC,4.5
+ORD-11640,07-02-2024,Customer_1641,Hyderabad,Sports,Swimwear,Swimwear Item,8938.59,2,5,CC,2.6
+ORD-10817,10-11-2023,Customer_818,Hyderabad,Clothing,Dresses,Dresses Item,2442.84,1,30,UPI,4.3
+ORD-11175,09-03-2023,Customer_1176,Bangalore,Electronics,Laptops,Laptop Pro,108248.47,1,25,Debit Card,2.6
+ORD-10059,19-05-2024,Customer_60,Delhi,Electronics,Tablets,Tablet Pro,47684.22,1,5,Credit Card,4.6
+ORD-10321,05-04-2024,Customer_322,Pune,Furniture,Shelves,Shelves Item,52602.85,6,5,UPI,4.9
+ORD-10316,11-12-2024,Customer_317,Hyderabad,Groceries,Beverages,Beverages Item,297.14,1,0,Debit Card,1.1
+ORD-10073,26-08-2024,Customer_74,Pune,Clothing,Jackets,Jackets Item,2555.24,1,0,Net Banking,2.5
+ORD-10162,15-09-2024,Customer_163,Mumbai,Furniture,Shelves,Shelves Item,12073.82,1,0,UPI,3.7
+ORD-10579,12-12-2024,,,Clothing,Pants,Pants Item,4224.31,3,25,CC,1.0
+ORD-10990,26-12-2023,,Delhi,Furniture,Chairs,Chairs Item,6960.3,6,25,Credit Card,3.5
+ORD-10576,18-01-2024,Customer_577,Ahmedabad,Books,Fiction,Fiction Item,896.9,16,0,Credit Card,2.5
+ORD-11628,2023/06/10,Customer_1629,Mumbai,Clothing,Jackets,Jackets Item,4586.92,7,0,Net Banking,4.8
+ORD-10617,16-06-2023,Customer_618,,Sports,Yoga Mats,Yoga Mats Item,13496.99,5,5,Cash,3.9
+ORD-11902,2024/03/04,Customer_1903,Bangalore,Sports,Gym Equipment,Gym Equipment Item,4546.9,4,25,UPI,3.8
+ORD-10045,09-11-2024,Customer_46,Pune,Furniture,Sofas,Sofas Item,37866.36,1,0,Net Banking,3.5
+ORD-11000,18-05-2024,Customer_1001,Ahmedabad,Sports,Swimwear,Swimwear Item,13149.49,1,25,Credit Card,1.7
+ORD-11523,20-11-2023,Customer_1524,Chennai,Groceries,Fruits,Fruits Item,252.39,1,5,Cash,2.8
+ORD-11342,27-04-2024,Customer_1343,Chennai,Groceries,Snacks,Snacks Item,283.82,3,0,Cash,1.2
+ORD-10572,27-11-2023,Customer_573,Pune,Electronics,Laptops,Laptop Pro,22052.69,1,15,DC,4.1
+ORD-10076,31-08-2024,Customer_77,Lucknow,Electronics,Cameras,Camera Pro,25776.1,2,25,Cash,5.0
+ORD-11967,18-05-2023,Customer_1968,Chennai,Furniture,Tables,Tables Item,30044.76,1,20,Cash,1.6
+ORD-11450,23-05-2023,Customer_1451,Chennai,Furniture,Beds,Beds Item,15808.1,2,25,Net Banking,2.4
+ORD-10771,27-04-2023,Customer_772,Bombay,Groceries,Beverages,Beverages Item,336.04,4,0,DC,4.3
+ORD-11424,10-03-2023,Customer_1425,Kolkata,Sports,Gym Equipment,Gym Equipment Item,,1,10,Net Banking,4.4
+ORD-10483,2024/12/15,Customer_484,Bengaluru,Groceries,Fruits,Fruits Item,586.91,1,25,UPI,4.6
+ORD-10948,27-01-2024,Customer_949,Lucknow,Books,Academic,Academic Item,327.54,3,0,Debit Card,1.4
+ORD-10855,2023/01/17,Customer_856,Lucknow,Sports,Bikes,Bikes Item,3980.92,2,0,UPI,4.1
+ORD-10030,23-04-2024,,Bengaluru,Furniture,Tables,Tables Item,54436.97,1,30,Net Banking,
+ORD-11784,11-11-2023,,Kolkata,Electronics,Laptops,Laptop Pro,52681.78,16,0,DC,2.9
+ORD-11551,04-02-2023,Customer_1552,Chennai,Electronics,Cameras,Camera Pro,40674.65,1,5,,2.3
+ORD-10819,04-08-2024,Customer_820,Jaipur,Furniture,Sofas,Sofas Item,15814.41,596,15,Net Banking,3.4
+ORD-11351,25-04-2024,Customer_1352,Hyderabad,Electronics,Tablets,Tablet Pro,10911.4,1,0,Debit Card,1.7
+ORD-10838,28-05-2023,Customer_839,Bengaluru,Books,Comics,Comics Item,,1,0,Debit Card,3.7
+ORD-11326,27-10-2023,Customer_1327,Lucknow,Furniture,Beds,Beds Item,32169.49,2,0,Debit Card,2.4
+ORD-11502,29-07-2024,Customer_1503,Bengaluru,Groceries,Vegetables,Vegetables Item,305.04,6,0,Cash,3.2
+ORD-11775,14-10-2024,Customer_1776,Jaipur,Furniture,Sofas,Sofas Item,14062.4,2,0%,Cash,4.2
+ORD-11606,22-08-2024,Customer_1607,Kolkata,Clothing,Jackets,Jackets Item,2507.17,11,0,Net Banking,2.7
+ORD-11933,21-03-2024,Customer_1934,Pune,Books,Non-Fiction,Non-Fiction Item,580.65,3,0,UPI,1.1
+ORD-11612,27-02-2024,Customer_1613,Ahmedabad,Electronics,Laptops,Laptop Pro,41864.23,1,0,DC,4.5
+ORD-10344,14-08-2023,,Delhi,Clothing,Jackets,Jackets Item,2628.33,1,25,Cash,3.4
+ORD-10044,13-08-2024,Customer_45,Mumbai,Books,Comics,Comics Item,1106.73,1,25,Debit Card,3.9
+ORD-11576,21-03-2024,Customer_1577,Delhi,Books,Academic,Academic Item,1298.35,1,5,Net Banking,4.5
+ORD-10168,29-12-2024,Customer_169,Chennai,Electronics,Laptops,Laptop Pro,68073.54,1,0,Credit Card,2.7
+ORD-10303,08-08-2024,Customer_304,Lucknow,Electronics,Phones,Phone Pro,54691.72,6,25,Credit Card,3.9
+ORD-10350,22-02-2023,Customer_351,,Books,Comics,Comics Item,574.9,1,15,Cash,4.0
+ORD-11676,2024/01/30,,Lucknow,Furniture,Shelves,Shelves Item,33296.4,5,10,,2.4
+ORD-11976,05-01-2024,Customer_1977,Chennai,Furniture,Tables,Tables Item,24545.82,1,0%,UPI,3.7
+ORD-10892,06-05-2023,Customer_893,Pune,Groceries,Fruits,Fruits Item,171.65,4,30,UPI,
+ORD-11972,12-05-2023,Customer_1973,Bangalore,Electronics,Tablets,Tablet Pro,64684.64,10,10,Credit Card,2.9
+ORD-10693,27-07-2023,Customer_694,Kolkata,Sports,Balls,Balls Item,7290.67,1,20,Credit Card,3.1
+ORD-10411,08-03-2024,Customer_412,Mumbai,Clothing,Jackets,Jackets Item,,6,0,Credit Card,2.7
+ORD-10429,15-02-2023,Customer_430,Pune,Groceries,Fruits,Fruits Item,235.69,2,10,Cash,4.7
+ORD-11468,02-12-2024,Customer_1469,Ahmedabad,Furniture,Tables,Tables Item,30455.78,1,0,Credit Card,1.3
+ORD-11401,28-08-2023,Customer_1402,Delhi,Clothing,Pants,Pants Item,1784.45,1,25,Cash,1.8
+ORD-11395,23-01-2024,Customer_1396,Bombay,Furniture,Shelves,Shelves Item,12408.41,8,10,Debit Card,5.0
+ORD-11593,26-06-2023,Customer_1594,Bengaluru,Sports,Bikes,Bikes Item,5658.74,1,20,Credit Card,2.1
+ORD-10353,28-10-2023,Customer_354,Pune,Books,Fiction,Fiction Item,1184.38,2,0,Net Banking,
+ORD-11463,04-09-2024,Customer_1464,Kolkata,Clothing,Shoes,Shoes Item,1812.5,2,20,Credit Card,
+ORD-11102,23-04-2023,Customer_1103,Jaipur,Sports,Yoga Mats,Yoga Mats Item,8470.05,1,0,Credit Card,2.1
+ORD-10530,13-08-2023,Customer_531,Chennai,Electronics,Tablets,Tablet Pro,39794.21,1,10,DC,3.2
+ORD-10185,2024/05/15,Customer_186,Chennai,Furniture,Beds,Beds Item,37972.05,1,30,Credit Card,2.9
+ORD-11271,2023/02/20,Customer_1272,Lucknow,Sports,Balls,Balls Item,14967.33,2,5,upi,4.4
+ORD-11328,31-10-2024,Customer_1329,Jaipur,Clothing,Pants,Pants Item,3309.04,4,25,,3.4
+ORD-11997,25-02-2023,Customer_1998,Pune,Electronics,Phones,Phone Pro,28842.69,1,25,Cash,5.0
+ORD-11233,19-06-2023,Customer_1234,Kolkata,Sports,Gym Equipment,Gym Equipment Item,9867.23,4,30,Cash,2.4
+ORD-10300,11-08-2023,Customer_301,Ahmedabad,Furniture,Tables,Tables Item,35669.66,1,25,Cash,3.4
+ORD-11986,2023/07/18,Customer_1987,Bangalore,Books,Academic,Academic Item,283.31,1,30,Cash,1.9
+ORD-11085,10-02-2024,Customer_1086,Ahmedabad,Sports,Gym Equipment,Gym Equipment Item,4972.56,4,5,Net Banking,1.5
+ORD-11210,07-12-2023,Customer_1211,Chennai,Sports,Balls,Balls Item,9715.79,7,30,Cash,2.7
+ORD-11639,02-03-2024,Customer_1640,Delhi,Furniture,Tables,Tables Item,34372.77,1,0,UPI,3.8
+ORD-11832,22-07-2024,Customer_1833,Kolkata,Clothing,Jackets,Jackets Item,3803.7,3,5,Net Banking,4.3
+ORD-11984,24-03-2023,Customer_1985,Bengaluru,Groceries,Fruits,Fruits Item,,9,20,Net Banking,
+ORD-11726,21-02-2024,Customer_1727,Delhi,Furniture,Sofas,Sofas Item,16759.49,4,15,Credit Card,3.3
+ORD-11423,12-07-2024,Customer_1424,Kolkata,Furniture,Tables,Tables Item,40215.57,6,15,DC,1.7
+ORD-10175,04-10-2023,Customer_176,,Groceries,Snacks,Snacks Item,363.4,1,15,Credit Card,1.6
+ORD-11712,2024/02/27,Customer_1713,Delhi,Books,Comics,Comics Item,,1,15,Credit Card,2.9
+ORD-11934,15-07-2024,Customer_1935,Bangalore,Books,Academic,Academic Item,688.18,2,0,Net Banking,2.4
+ORD-11650,22-07-2023,Customer_1651,Hyderabad,Groceries,Beverages,Beverages Item,282.26,1,25,Credit Card,4.9
+ORD-10123,02-06-2023,Customer_124,Chennai,Furniture,Beds,Beds Item,24362.01,2,0,Cash,2.8
+ORD-11907,2024/12/17,Customer_1908,,Furniture,Sofas,Sofas Item,28136.95,1,25,Debit Card,4.4
+ORD-10427,13-05-2023,Customer_428,Lucknow,Furniture,Beds,Beds Item,73440.13,2,0,,4.5
+ORD-10744,19-01-2024,Customer_745,Ahmedabad,Clothing,Shoes,Shoes Item,2436.32,1,25,DC,4.9
+ORD-10039,19-10-2023,Customer_40,Jaipur,Electronics,Cameras,Camera Pro,49077.55,1,25,Cash,4.9
+ORD-10422,29-10-2024,Customer_423,Jaipur,Sports,Swimwear,Swimwear Item,7897.6,1,20,UPI,4.3
+ORD-11469,2023/01/28,Customer_1470,Kolkata,Furniture,Chairs,Chairs Item,16701.06,7,30,Debit Card,1.8
+ORD-10331,21-09-2023,Customer_332,Bengaluru,Furniture,Sofas,Sofas Item,33258.89,1,10,Credit Card,1.7
+ORD-11598,27-07-2024,Customer_1599,Pune,Books,Comics,Comics Item,1362.59,1,5,Cash,4.0
+ORD-10194,03-10-2023,Customer_195,Pune,Books,Non-Fiction,Non-Fiction Item,622.51,1,0,Net Banking,3.1
+ORD-11730,05-10-2024,Customer_1731,Lucknow,Electronics,Laptops,Laptop Pro,22484.32,2,0,Net Banking,2.1
+ORD-11680,08-01-2024,Customer_1681,Mumbai,Clothing,Shoes,Shoes Item,1809.95,5,0,CC,2.2
+ORD-11756,07-12-2024,Customer_1757,Jaipur,Electronics,Tablets,Tablet Pro,31422.48,3,5,Credit Card,3.1
+ORD-10322,08-05-2024,Customer_323,Delhi,Electronics,Cameras,Camera Pro,32092.59,1,30,Debit Card,4.0
+ORD-11226,04-07-2024,Customer_1227,Mumbai,Clothing,Shirts,Shirts Item,1487.92,3,30,UPI,1.2
+ORD-10266,03-10-2023,Customer_267,Pune,Groceries,Beverages,Beverages Item,200.02,3,0,Debit Card,2.0
+ORD-11979,03-03-2023,Customer_1980,Ahmedabad,Electronics,Headphones,Headphone Pro,41488.34,3,5,Net Banking,
+ORD-11466,18-07-2023,Customer_1467,Delhi,Groceries,Dairy,Dairy Item,241.17,1,5,Net Banking,2.3
+ORD-11359,18-09-2023,Customer_1360,Kolkata,Clothing,Shoes,Shoes Item,2718.71,1,10,Cash,4.9
+ORD-10067,14-08-2024,Customer_68,Lucknow,Groceries,Fruits,Fruits Item,172.91,6,0,Debit Card,3.5
+ORD-10993,06-04-2024,Customer_994,Chennai,Electronics,Cameras,Camera Pro,45561.73,3,5,UPI,1.8
+ORD-11647,2023/12/26,,Hyderabad,Furniture,Beds,Beds Item,14416.4,1,30,CC,4.2
+ORD-11061,31-12-2023,,Bangalore,Furniture,Shelves,Shelves Item,39848.49,9,0,Debit Card,3.1
+ORD-10705,03-03-2023,Customer_706,Lucknow,Electronics,Cameras,Camera Pro,43153.9,2,0,UPI,3.7
+ORD-11524,19-07-2024,Customer_1525,Ahmedabad,Clothing,Pants,Pants Item,2323.86,1,10%,Credit Card,1.2
+ORD-11509,02-07-2023,Customer_1510,Lucknow,Clothing,Dresses,Dresses Item,2893.1,9,0,Cash,2.8
+ORD-11447,29-10-2024,Customer_1448,Kolkata,Electronics,Phones,Phone Pro,37725.93,1,0%,Credit Card,2.7
+ORD-11857,13-02-2023,Customer_1858,Chennai,Books,Children,Children Item,536.44,1,25,CC,2.3
+ORD-10570,27-06-2023,Customer_571,Hyderabad,Clothing,Dresses,Dresses Item,2387.03,4,20,UPI,1.8
+ORD-10926,21-11-2024,Customer_927,Bangalore,Groceries,Dairy,Dairy Item,231.71,4,20,,3.8
+ORD-10670,23-10-2024,Customer_671,Hyderabad,Furniture,Chairs,Chairs Item,16287.16,5,25,Debit Card,2.1
+ORD-11674,12-05-2023,Customer_1675,,Groceries,Vegetables,Vegetables Item,189.74,0,5,Debit Card,2.3
+ORD-11229,15-09-2023,Customer_1230,Pune,Sports,Bikes,Bikes Item,10301.31,6,0,CC,4.6
+ORD-10950,31-08-2023,Customer_951,Bangalore,Sports,Balls,Balls Item,5135.95,1,15,UPI,2.0
+ORD-10464,10-06-2023,Customer_465,Delhi,Furniture,Beds,Beds Item,15908.49,1,30,Debit Card,3.7
+ORD-10432,30-07-2023,Customer_433,Hyderabad,Electronics,Tablets,Tablet Pro,63404.84,1,25,Net Banking,3.1
+ORD-10998,31-01-2024,Customer_999,Lucknow,Books,Children,Children Item,719.15,5,25,Credit Card,4.3
+ORD-11569,28-02-2024,Customer_1570,,Books,Children,Children Item,1008.38,1,10,CC,2.9
+ORD-11618,07-07-2023,Customer_1619,Kolkata,Books,Children,Children Item,288.98,1,30,Debit Card,2.3
+ORD-11804,20-11-2024,Customer_1805,Pune,Books,Children,Children Item,859.55,2,20,UPI,1.8
+ORD-11176,2024/08/30,,Delhi,Furniture,Tables,Tables Item,-32617.56,10,0,Net Banking,3.2
+ORD-10759,03-07-2024,Customer_760,Kolkata,Clothing,Jackets,Jackets Item,5268.67,2,0,DC,4.5
+ORD-11023,10-08-2024,Customer_1024,Chennai,Electronics,Cameras,Camera Pro,28943.1,1,15,Net Banking,2.7
+ORD-11105,23-05-2024,Customer_1106,Chennai,Books,Academic,Academic Item,948.06,2,0,Net Banking,1.6
+ORD-10680,27-03-2023,Customer_681,Hyderabad,Sports,Yoga Mats,Yoga Mats Item,12375.85,6,15,Net Banking,3.3
+ORD-10952,13-03-2023,Customer_953,Bengaluru,Clothing,Jackets,Jackets Item,3726.93,3,15,Credit Card,1.3
+ORD-10261,29-08-2023,Customer_262,Chennai,Electronics,Laptops,Laptop Pro,69208.92,1,5,CC,1.7
+ORD-10567,14-04-2023,,Jaipur,Clothing,Jackets,Jackets Item,6206.93,1,20,Credit Card,3.3
+ORD-11010,23-11-2024,Customer_1011,Delhi,Sports,Yoga Mats,Yoga Mats Item,11901.7,3,0,,1.0
+ORD-10240,08-11-2024,Customer_241,Chennai,Sports,Gym Equipment,Gym Equipment Item,25816.77,1,5,Credit Card,4.5
+ORD-11063,14-08-2024,Customer_1064,Pune,Furniture,Tables,Tables Item,22416.4,1,15,,4.7
+ORD-10849,06-11-2023,Customer_850,Hyderabad,Books,Children,Children Item,838.85,9,0,Cash,5.0
+ORD-10721,06-07-2023,Customer_722,Pune,Electronics,Cameras,Camera Pro,28676.16,5,5%,Net Banking,4.4
+ORD-11476,29-09-2024,Customer_1477,Chennai,Sports,Gym Equipment,Gym Equipment Item,4135.08,3,15,UPI,1.7
+ORD-11113,03-04-2023,Customer_1114,Jaipur,Sports,Gym Equipment,Gym Equipment Item,9557.65,1,25,Net Banking,2.9
+ORD-11689,11-10-2023,Customer_1690,Delhi,Groceries,Dairy,Dairy Item,196.43,1,25,Credit Card,2.9
+ORD-10365,21-06-2023,Customer_366,Lucknow,Electronics,Cameras,Camera Pro,38803.14,1,15,upi,5.0
+ORD-11486,24-07-2023,Customer_1487,Delhi,Electronics,Headphones,Headphone Pro,22271.1,1,25,Debit Card,4.8
+ORD-11270,15-07-2024,Customer_1271,Hyderabad,Books,Children,Children Item,395.29,1,15,Debit Card,1.1
+ORD-10614,2023/08/04,,Delhi,Groceries,Beverages,Beverages Item,115.94,1,0,upi,1.6
+ORD-11702,12-10-2024,Customer_1703,Delhi,Clothing,Shoes,Shoes Item,,8,0,Net Banking,3.4
+ORD-10527,21-05-2024,Customer_528,Lucknow,Books,Academic,Academic Item,171.1,4,0,Net Banking,1.5
+ORD-11611,10-01-2023,Customer_1612,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,7248.08,5,20,Credit Card,2.9
+ORD-10071,24-10-2023,Customer_72,Kolkata,Clothing,Dresses,Dresses Item,3372.98,7,0,Credit Card,2.5
+ORD-11261,23-06-2024,Customer_1262,Kolkata,Groceries,Dairy,Dairy Item,102.69,4,0%,CC,3.7
+ORD-10259,19-10-2023,Customer_260,Kolkata,Sports,Balls,Balls Item,5791.76,4,30,UPI,2.8
+ORD-10051,03-12-2023,Customer_52,Lucknow,Books,Fiction,Fiction Item,791.99,8,15,Cash,1.6
+ORD-10198,03-06-2024,Customer_199,Chennai,Books,Comics,Comics Item,310.59,1,30,Debit Card,1.6
+ORD-10478,08-03-2023,,Jaipur,Furniture,Chairs,Chairs Item,42099.51,1,5,Credit Card,2.6
+ORD-10678,09-10-2023,Customer_679,Chennai,Books,Non-Fiction,Non-Fiction Item,647.28,1,15,Cash,4.3
+ORD-10332,20-09-2024,Customer_333,Delhi,Furniture,Tables,Tables Item,19039.7,4,10,Cash,2.4
+ORD-11653,04-05-2024,Customer_1654,Jaipur,Books,Children,Children Item,362.11,3,0,Debit Card,2.5
+ORD-10619,16-09-2024,Customer_620,Lucknow,Electronics,Tablets,Tablet Pro,33376.85,1,0,UPI,2.9
+ORD-11654,22-06-2024,Customer_1655,Pune,Sports,Yoga Mats,Yoga Mats Item,7259.39,1,5,UPI,4.5
+ORD-10618,30-10-2024,Customer_619,Ahmedabad,Books,Comics,Comics Item,114801.51,2,0,CC,1.3
+ORD-11947,14-03-2023,Customer_1948,Hyderabad,Furniture,Tables,Tables Item,72181.62,1,0,Net Banking,2.9
+ORD-10596,17-08-2023,Customer_597,Bengaluru,Furniture,Tables,Tables Item,27897.57,1,10%,UPI,4.8
+ORD-10938,26-09-2024,Customer_939,Hyderabad,Clothing,Dresses,Dresses Item,3491.38,1,25,Cash,3.4
+ORD-10988,01-12-2023,Customer_989,Ahmedabad,Electronics,Laptops,Laptop Pro,18144.81,2,20,Debit Card,3.8
+ORD-11765,19-09-2023,Customer_1766,Hyderabad,Furniture,Shelves,Shelves Item,68764.94,4,25,,4.7
+ORD-10426,17-02-2024,Customer_427,Ahmedabad,Books,Children,Children Item,532.15,5,30,Net Banking,4.2
+ORD-10591,18-10-2023,Customer_592,Lucknow,Clothing,Dresses,Dresses Item,3632.66,3,0,Net Banking,2.7
+ORD-10479,10-03-2024,Customer_480,Bangalore,Clothing,Pants,Pants Item,8003.04,2,5,Net Banking,3.0
+ORD-11420,03-04-2024,Customer_1421,,Furniture,Sofas,Sofas Item,47203.31,4,25,Cash,4.2
+ORD-11307,16-01-2024,Customer_1308,,Furniture,Tables,Tables Item,27760.92,2,20,,3.3
+ORD-11679,30-05-2024,Customer_1680,Lucknow,Electronics,Tablets,Tablet Pro,33889.32,1,25,Debit Card,3.8
+ORD-11131,05-11-2023,Customer_1132,Mumbai,Groceries,Vegetables,Vegetables Item,497.01,1,0,Cash,1.1
+ORD-10548,09-08-2023,Customer_549,Bangalore,Books,Non-Fiction,Non-Fiction Item,1028.42,2,30,Debit Card,2.5
+ORD-10752,2024/12/07,Customer_753,Bombay,Groceries,Snacks,Snacks Item,447.45,1,20,Cash,4.2
+ORD-10398,18-11-2024,,Kolkata,Groceries,Snacks,Snacks Item,502.39,1,30,Debit Card,3.6
+ORD-10997,01-04-2024,Customer_998,Bengaluru,Electronics,Tablets,Tablet Pro,22997.67,1,10,Cash,1.0
+ORD-10462,06-10-2024,Customer_463,Ahmedabad,Groceries,Beverages,Beverages Item,284.47,1,20,Net Banking,3.4
+ORD-10436,09-03-2024,,Lucknow,Clothing,Shoes,Shoes Item,473402.73,6,0,Cash,1.7
+ORD-10192,05-08-2024,Customer_193,Mumbai,Clothing,Shoes,Shoes Item,1917.98,1,5,DC,
+ORD-11471,2024/10/26,Customer_1472,Mumbai,Electronics,Laptops,Laptop Pro,76939.19,1,0,UPI,4.4
+ORD-11353,29-05-2024,Customer_1354,Bombay,Sports,Yoga Mats,Yoga Mats Item,10597.43,1,0,CC,1.4
+ORD-10292,23-11-2023,Customer_293,Pune,Clothing,Shirts,Shirts Item,1626.81,2,10,Cash,2.9
+ORD-11971,30-07-2023,Customer_1972,Delhi,Books,Non-Fiction,Non-Fiction Item,1308.7,1,15,Credit Card,3.1
+ORD-11538,14-02-2023,Customer_1539,Chennai,Electronics,Headphones,Headphone Pro,27814.58,9,0,Net Banking,
+ORD-10939,31-03-2023,Customer_940,Mumbai,Electronics,Tablets,Tablet Pro,47544.73,3,0,upi,3.7
+ORD-11137,24-07-2023,,Chennai,Sports,Bikes,Bikes Item,15870.84,1,5,UPI,
+ORD-11485,31-12-2023,Customer_1486,Lucknow,Groceries,Snacks,Snacks Item,,4,30,CC,2.4
+ORD-10141,31-08-2024,Customer_142,Delhi,Groceries,Beverages,Beverages Item,212.74,1,5%,Credit Card,4.9
+ORD-11251,07-07-2023,Customer_1252,Bengaluru,Sports,Balls,Balls Item,4637.67,3,20,Cash,2.4
+ORD-10002,08-05-2023,Customer_3,Pune,Furniture,Shelves,Shelves Item,57265.76,1,30,CC,4.9
+ORD-10781,17-11-2023,Customer_782,Jaipur,Groceries,Vegetables,Vegetables Item,177.56,4,30,UPI,4.7
+ORD-10581,2023/04/23,Customer_582,,Furniture,Chairs,Chairs Item,48880.99,2,25,Credit Card,2.9
+ORD-11919,10-09-2024,Customer_1920,Ahmedabad,Groceries,Snacks,Snacks Item,234.6,2,25,Net Banking,
+ORD-11333,08-01-2023,Customer_1334,,Books,Academic,Academic Item,459.75,1,0,Cash,3.7
+ORD-10339,2023/10/08,Customer_340,Bengaluru,Electronics,Phones,Phone Pro,33033.61,5,0,Cash,4.2
+ORD-10812,2024/05/04,Customer_813,Jaipur,Books,Academic,Academic Item,287.4,1,0,Debit Card,3.6
+ORD-10408,27-03-2023,Customer_409,Pune,Furniture,Chairs,Chairs Item,14086.46,13,15,UPI,1.2
+ORD-11220,22-04-2023,Customer_1221,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,7190.89,1,5%,DC,4.5
+ORD-10265,28-07-2024,Customer_266,Pune,Clothing,Jackets,Jackets Item,5004.5,1,5,Cash,3.7
+ORD-10376,20-03-2023,Customer_377,Lucknow,Sports,Gym Equipment,Gym Equipment Item,9020.6,4,25,Cash,4.4
+ORD-11378,2023/10/21,Customer_1379,Bangalore,Electronics,Cameras,Camera Pro,15979.99,3,0,,1.1
+ORD-11037,14-06-2023,Customer_1038,Kolkata,Electronics,Laptops,Laptop Pro,57818.67,5,0,Credit Card,4.4
+ORD-10439,14-12-2024,Customer_440,Jaipur,Furniture,Shelves,Shelves Item,31204.96,6,30,Cash,3.3
+ORD-10271,03-03-2023,Customer_272,Kolkata,Groceries,Fruits,Fruits Item,222.72,1,30,Debit Card,1.1
+ORD-10184,16-07-2024,Customer_185,Jaipur,Furniture,Shelves,Shelves Item,35345.81,1,0,DC,1.8
+ORD-10979,29-03-2023,Customer_980,Chennai,Furniture,Shelves,Shelves Item,35216.75,1,20,Net Banking,3.7
+ORD-10244,16-06-2024,Customer_245,Mumbai,Sports,Gym Equipment,Gym Equipment Item,16856.59,8,5,Cash,4.7
+ORD-10965,16-01-2024,Customer_966,Chennai,Sports,Yoga Mats,Yoga Mats Item,7429.38,522,0,Cash,3.0
+ORD-10607,05-09-2023,Customer_608,Lucknow,Sports,Swimwear,Swimwear Item,5086.34,1,30,Net Banking,3.0
+ORD-10529,04-08-2023,Customer_530,Lucknow,Electronics,Laptops,Laptop Pro,43950.16,11,0,Credit Card,4.2
+ORD-10445,2023/12/15,Customer_446,Mumbai,Furniture,Tables,Tables Item,32106.45,6,30,UPI,2.6
+ORD-10845,13-11-2024,Customer_846,Ahmedabad,Books,Comics,Comics Item,469020.45,4,0,CC,2.8
+ORD-11302,03-12-2024,Customer_1303,Bangalore,Clothing,Pants,Pants Item,1488.69,1,0,Credit Card,4.5
+ORD-11181,17-07-2024,Customer_1182,Bangalore,Electronics,Phones,Phone Pro,14388.16,5,0,UPI,3.4
+ORD-11131,05-11-2023,Customer_1132,Mumbai,Groceries,Vegetables,Vegetables Item,497.01,1,0,Cash,1.1
+ORD-10415,2023/06/27,Customer_416,Hyderabad,Furniture,Tables,Tables Item,452362.44,1,25,DC,2.0
+ORD-10273,27-09-2023,,Lucknow,Furniture,Sofas,Sofas Item,,5,25,UPI,2.4
+ORD-11146,09-09-2023,,Ahmedabad,Electronics,Cameras,Camera Pro,24951.1,1,30,Cash,
+ORD-10250,2023/04/30,Customer_251,Lucknow,Groceries,Dairy,Dairy Item,219.82,1,30,UPI,2.8
+ORD-10413,20-07-2024,Customer_414,Delhi,Sports,Yoga Mats,Yoga Mats Item,3455.45,2,20,UPI,3.5
+ORD-11339,28-10-2023,Customer_1340,Mumbai,Furniture,Shelves,Shelves Item,14472.78,2,20,Debit Card,
+ORD-10310,31-03-2023,Customer_311,Kolkata,Books,Children,Children Item,633.91,1,0,Cash,
+ORD-10961,13-11-2024,Customer_962,Ahmedabad,Electronics,Laptops,Laptop Pro,82930.81,3,15,Net Banking,
+ORD-10584,23-12-2024,Customer_585,Ahmedabad,Books,Comics,Comics Item,1042.92,1,0,UPI,4.3
+ORD-10425,2024/06/16,Customer_426,Hyderabad,Books,Academic,Academic Item,956.1,1,15,Credit Card,3.9
+ORD-11924,05-08-2023,Customer_1925,Chennai,Clothing,Dresses,Dresses Item,2582.6,1,5,UPI,2.6
+ORD-11920,14-08-2024,Customer_1921,Delhi,Furniture,Chairs,Chairs Item,17961.15,5,20%,Net Banking,1.8
+ORD-10782,20-01-2023,Customer_783,Kolkata,Sports,Bikes,Bikes Item,11506.2,1,0,Net Banking,2.9
+ORD-11036,27-05-2024,Customer_1037,Chennai,Clothing,Jackets,Jackets Item,2247.54,754,5,Debit Card,5.0
+ORD-11133,19-08-2023,Customer_1134,Kolkata,Clothing,Shoes,Shoes Item,3006.21,2,25,CC,3.7
+ORD-11055,09-01-2024,Customer_1056,Lucknow,Groceries,Fruits,Fruits Item,545.4,2,5%,DC,
+ORD-11516,03-09-2023,Customer_1517,Jaipur,Groceries,Fruits,Fruits Item,,1,25,,4.0
+ORD-10526,10-01-2024,,Jaipur,Sports,Yoga Mats,Yoga Mats Item,,1,20,Credit Card,2.0
+ORD-10588,31-07-2023,Customer_589,Delhi,Furniture,Sofas,Sofas Item,14691.25,1,20,Debit Card,2.7
+ORD-10674,09-07-2024,Customer_675,,Groceries,Fruits,Fruits Item,387.86,1,10,Debit Card,2.2
+ORD-10182,2024/10/28,,Hyderabad,Furniture,Shelves,Shelves Item,18324.41,6,25,DC,4.7
+ORD-10170,04-05-2023,Customer_171,Lucknow,Groceries,Snacks,Snacks Item,551.07,1,5,UPI,3.5
+ORD-11992,15-01-2023,,Lucknow,Clothing,Pants,Pants Item,3295.52,1,30,,4.1
+ORD-10613,31-10-2024,Customer_614,Hyderabad,Sports,Yoga Mats,Yoga Mats Item,4059.27,1,10,Net Banking,4.9
+ORD-11926,17-01-2023,Customer_1927,Pune,Groceries,Dairy,Dairy Item,187.32,3,10,Net Banking,2.2
+ORD-11692,2024/12/11,Customer_1693,Hyderabad,Electronics,Headphones,Headphone Pro,46762.34,5,25,CC,3.3
+ORD-10887,28-01-2023,Customer_888,Mumbai,Electronics,Phones,Phone Pro,22578.08,1,0,Credit Card,2.2
+ORD-10777,17-04-2024,Customer_778,Kolkata,Furniture,Beds,Beds Item,24187.53,4,25,Cash,4.8
+ORD-10272,24-12-2024,Customer_273,Jaipur,Electronics,Headphones,Headphone Pro,47202.31,1,10,Net Banking,4.6
+ORD-11588,16-06-2023,Customer_1589,Jaipur,Groceries,Dairy,Dairy Item,459.65,1,25,Credit Card,4.7
+ORD-10720,27-09-2023,Customer_721,Delhi,Groceries,Beverages,Beverages Item,428.79,1,20,UPI,4.2
+ORD-10941,19-05-2024,Customer_942,Kolkata,Clothing,Pants,Pants Item,2593.01,1,15,Net Banking,4.8
+ORD-10371,09-07-2023,Customer_372,Jaipur,Groceries,Beverages,Beverages Item,247.42,1,0,Credit Card,2.1
+ORD-10222,2024/09/09,Customer_223,Hyderabad,Sports,Swimwear,Swimwear Item,13856.51,1,10,DC,2.5
+ORD-11350,03-01-2023,,Bangalore,Sports,Yoga Mats,Yoga Mats Item,6534.25,1,15,UPI,1.1
+ORD-11688,22-02-2023,Customer_1689,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,390.55,2,0,Credit Card,2.3
+ORD-10809,16-12-2024,Customer_810,Pune,Furniture,Sofas,Sofas Item,24148.12,5,30,Credit Card,4.4
+ORD-10518,24-04-2023,Customer_519,Hyderabad,Books,Non-Fiction,Non-Fiction Item,561.74,1,0,UPI,
+ORD-10334,2023/12/08,Customer_335,Chennai,Sports,Yoga Mats,Yoga Mats Item,15462.23,3,0,Cash,1.6
+ORD-11655,04-02-2024,,Jaipur,Furniture,Shelves,Shelves Item,16680.02,1,20,Credit Card,4.9
+ORD-11196,07-10-2024,Customer_1197,Pune,Electronics,Phones,Phone Pro,38981.3,2,15,DC,2.2
+ORD-11561,26-10-2024,Customer_1562,Kolkata,Sports,Yoga Mats,Yoga Mats Item,5689.29,1,5,Cash,1.2
+ORD-10630,27-11-2023,Customer_631,,Furniture,Sofas,Sofas Item,21008.3,4,0,UPI,4.9
+ORD-10015,2024/11/18,Customer_16,Chennai,Furniture,Tables,Tables Item,28326.02,1,15,,2.3
+ORD-10706,12-06-2023,Customer_707,Lucknow,Electronics,Cameras,Camera Pro,35061.76,1,25,Credit Card,2.5
+ORD-10976,12-07-2024,Customer_977,Delhi,Groceries,Fruits,Fruits Item,283.8,1,15,Debit Card,4.4
+ORD-11578,21-09-2024,Customer_1579,Pune,Furniture,Sofas,Sofas Item,16161.65,1,10,Cash,1.8
+ORD-11728,03-07-2024,Customer_1729,Pune,Furniture,Chairs,Chairs Item,46197.82,1,10,Debit Card,1.2
+ORD-11815,06-09-2024,Customer_1816,Pune,Groceries,Dairy,Dairy Item,153.41,4,30,Net Banking,3.7
+ORD-10942,08-11-2023,Customer_943,Ahmedabad,Sports,Balls,Balls Item,13334.1,1,0,Credit Card,3.7
+ORD-10465,02-12-2024,,Jaipur,Clothing,Shoes,Shoes Item,2368.47,1,5,UPI,3.1
+ORD-11668,04-08-2024,Customer_1669,Jaipur,Sports,Swimwear,Swimwear Item,3618.72,1,5,Cash,4.8
+ORD-10199,06-12-2023,Customer_200,Kolkata,Groceries,Snacks,Snacks Item,344.52,1,10,UPI,1.6
+ORD-11288,23-03-2023,Customer_1289,Jaipur,Clothing,Pants,Pants Item,2923.04,2,10,Credit Card,1.9
+ORD-11083,30-08-2024,Customer_1084,Jaipur,Books,Comics,Comics Item,472.97,5,0,Credit Card,1.6
+ORD-11161,2023/01/08,,Chennai,Furniture,Tables,Tables Item,35133.52,2,0,upi,1.4
+ORD-10699,11-06-2023,Customer_700,Ahmedabad,Furniture,Tables,Tables Item,26278.53,15,15,Debit Card,1.5
+ORD-11531,09-02-2023,Customer_1532,Hyderabad,Groceries,Vegetables,Vegetables Item,176.69,1,10,CC,2.9
+ORD-10756,07-03-2023,Customer_757,Hyderabad,Groceries,Beverages,Beverages Item,456.55,2,5,,2.5
+ORD-11435,2024/05/25,,,Sports,Balls,Balls Item,5001.25,4,0%,UPI,2.6
+ORD-11449,02-06-2023,Customer_1450,Bangalore,Sports,Yoga Mats,Yoga Mats Item,480890.24,3,5,Debit Card,4.7
+ORD-11389,26-07-2024,Customer_1390,Mumbai,Groceries,Snacks,Snacks Item,505.91,1,25,Debit Card,1.4
+ORD-11265,13-09-2023,,Ahmedabad,Books,Fiction,Fiction Item,1281.67,3,25,Cash,2.3
+ORD-10593,2024/07/12,Customer_594,Bangalore,Books,Academic,Academic Item,836.14,5,20,Cash,2.5
+ORD-10043,2024/12/17,Customer_44,Pune,Books,Comics,Comics Item,726.71,12,30,UPI,2.0
+ORD-10274,18-07-2024,Customer_275,Bangalore,Sports,Bikes,Bikes Item,5344.01,2,10,Net Banking,2.1
+ORD-11536,18-07-2024,Customer_1537,,Clothing,Pants,Pants Item,1982.26,1,5,Credit Card,2.3
+ORD-10101,20-10-2023,Customer_102,Lucknow,Books,Academic,Academic Item,920.64,2,0,Credit Card,2.9
+ORD-10907,2024/09/21,Customer_908,Delhi,Clothing,Dresses,Dresses Item,2216.76,2,0,Credit Card,4.9
+ORD-11831,26-12-2024,Customer_1832,Mumbai,Furniture,Beds,Beds Item,47003.63,9,0,Net Banking,1.2
+ORD-11477,05-12-2024,Customer_1478,Lucknow,Books,Fiction,Fiction Item,676.87,1,20,Net Banking,3.0
+ORD-10107,10-05-2024,Customer_108,Hyderabad,Groceries,Beverages,Beverages Item,192.59,8,10,Debit Card,3.3
+ORD-11204,23-08-2023,Customer_1205,Mumbai,Electronics,Tablets,Tablet Pro,21005.95,1,0,Debit Card,3.2
+ORD-10497,22-12-2024,Customer_498,Pune,Furniture,Sofas,Sofas Item,27909.16,1,15,Credit Card,4.0
+ORD-11351,25-04-2024,Customer_1352,Hyderabad,Electronics,Tablets,Tablet Pro,10911.4,4,0,Debit Card,1.7
+ORD-11864,27-05-2024,Customer_1865,Jaipur,Furniture,Beds,Beds Item,53077.29,1,15%,CC,3.3
+ORD-10786,07-05-2023,Customer_787,Mumbai,Groceries,Fruits,Fruits Item,,2,30,UPI,3.5
+ORD-10879,08-07-2024,Customer_880,Bangalore,Furniture,Sofas,Sofas Item,28719.34,1,25,Credit Card,3.8
+ORD-11785,17-08-2023,Customer_1786,Hyderabad,Groceries,Snacks,Snacks Item,87.79,5,0,Credit Card,2.7
+ORD-11329,09-07-2024,Customer_1330,Jaipur,Groceries,Dairy,Dairy Item,450.94,1,30,Credit Card,4.8
+ORD-11459,24-04-2023,Customer_1460,Mumbai,Clothing,Dresses,Dresses Item,2673.44,3,15,Net Banking,2.4
+ORD-10620,2024/08/16,Customer_621,Kolkata,Sports,Bikes,Bikes Item,9453.91,1,30,Credit Card,2.6
+ORD-10072,12-08-2024,Customer_73,Pune,Electronics,Tablets,Tablet Pro,50805.02,9,20,Net Banking,
+ORD-11807,23-02-2024,,Lucknow,Groceries,Beverages,Beverages Item,355.66,2,0%,Credit Card,3.2
+ORD-11244,21-07-2023,Customer_1245,Lucknow,Furniture,Sofas,Sofas Item,40784.24,1,10,,3.7
+ORD-11341,21-08-2023,Customer_1342,Hyderabad,Books,Non-Fiction,Non-Fiction Item,1042.65,1,10,Debit Card,1.2
+ORD-10862,03-05-2023,Customer_863,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,11025.87,14,15,Credit Card,
+ORD-10481,2023/07/20,,Bangalore,Clothing,Jackets,Jackets Item,6014.17,3,0,Debit Card,5.0
+ORD-11121,04-06-2023,Customer_1122,Pune,Books,Fiction,Fiction Item,215.39,2,15,Cash,3.0
+ORD-10506,18-05-2023,Customer_507,Ahmedabad,Groceries,Vegetables,Vegetables Item,186.17,1,5,Net Banking,2.6
+ORD-10704,05-01-2024,Customer_705,Jaipur,Books,Comics,Comics Item,490.89,1,0,Debit Card,1.2
+ORD-11773,02-08-2024,Customer_1774,Chennai,Electronics,Tablets,Tablet Pro,44747.14,1,10,Net Banking,4.3
+ORD-10479,10-03-2024,Customer_480,Bangalore,Clothing,Pants,Pants Item,8003.04,5,5,Net Banking,3.0
+ORD-11192,2023/09/13,Customer_1193,Mumbai,Clothing,Jackets,Jackets Item,1836.83,3,5,Cash,4.3
+ORD-11360,28-06-2023,Customer_1361,Mumbai,Clothing,Dresses,Dresses Item,3403.08,1,15,Net Banking,3.9
+ORD-11503,2024/09/15,Customer_1504,Chennai,Sports,Yoga Mats,Yoga Mats Item,17373.69,2,0,Cash,1.8
+ORD-10311,07-10-2023,Customer_312,Bangalore,Books,Fiction,Fiction Item,634.37,1,10,Debit Card,3.4
+ORD-11729,18-02-2023,Customer_1730,Pune,Furniture,Shelves,Shelves Item,30156.03,2,0,Cash,4.3
+ORD-10405,24-07-2023,Customer_406,Jaipur,Groceries,Beverages,Beverages Item,276.08,1,20,Cash,1.1
+ORD-10727,11-11-2024,,Jaipur,Groceries,Vegetables,Vegetables Item,383.95,3,20,Cash,3.5
+ORD-11173,01-04-2023,Customer_1174,Ahmedabad,Books,Children,Children Item,1112.87,8,0,CC,1.5
+ORD-10309,10-05-2024,Customer_310,Lucknow,Clothing,Dresses,Dresses Item,4486.78,8,15%,UPI,2.9
+ORD-10226,25-11-2023,Customer_227,Lucknow,Books,Non-Fiction,Non-Fiction Item,703.14,1,0,Credit Card,
+ORD-11741,11-07-2024,Customer_1742,Hyderabad,Furniture,Tables,Tables Item,29994.02,1,15,DC,3.0
+ORD-11259,24-01-2024,Customer_1260,Chennai,Electronics,Phones,Phone Pro,68083.89,1,0,Net Banking,
+ORD-11567,2023/07/22,Customer_1568,Pune,Clothing,Dresses,Dresses Item,3957.54,1,5,Cash,2.9
+ORD-10861,07-08-2024,Customer_862,Kolkata,Clothing,Shirts,Shirts Item,2563.81,1,15,CC,2.2
+ORD-11309,04-09-2024,Customer_1310,Delhi,Books,Comics,Comics Item,374.55,1,30,UPI,3.9
+ORD-10148,15-05-2024,Customer_149,Bangalore,Books,Academic,Academic Item,427.6,10,0,,4.9
+ORD-11412,21-10-2023,Customer_1413,Kolkata,Books,Fiction,Fiction Item,487.5,1,25,Cash,1.4
+ORD-10743,05-01-2023,,Kolkata,Sports,Gym Equipment,Gym Equipment Item,9762.71,1,10,Cash,1.8
+ORD-11013,22-01-2024,Customer_1014,Lucknow,Sports,Balls,Balls Item,7575.26,2,20,Net Banking,1.3
+ORD-11446,18-07-2024,Customer_1447,Ahmedabad,Groceries,Snacks,Snacks Item,386.55,1,0,Debit Card,1.2
+ORD-11918,16-05-2024,Customer_1919,Jaipur,Clothing,Shirts,Shirts Item,3554.42,1,30,UPI,3.2
+ORD-10575,24-06-2024,,Mumbai,Electronics,Cameras,Camera Pro,55451.93,1,0,UPI,1.6
+ORD-10557,21-11-2024,Customer_558,Pune,Groceries,Fruits,Fruits Item,97.27,8,30,UPI,2.0
+ORD-11429,25-11-2024,Customer_1430,Ahmedabad,Furniture,Chairs,Chairs Item,24100.66,1,25,Net Banking,4.4
+ORD-11185,11-05-2023,Customer_1186,Ahmedabad,Clothing,Pants,Pants Item,2935.14,1,0,Cash,4.3
+ORD-11379,19-12-2023,Customer_1380,Kolkata,Sports,Yoga Mats,Yoga Mats Item,,2,15,Debit Card,4.8
+ORD-11340,08-04-2024,Customer_1341,Bengaluru,Furniture,Sofas,Sofas Item,28118.94,9,0,Net Banking,1.2
+ORD-10651,21-03-2023,Customer_652,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,821.49,1,0,Debit Card,2.4
+ORD-10999,18-02-2023,Customer_1000,Mumbai,Groceries,Dairy,Dairy Item,626.4,5,10,Cash,2.9
+ORD-10286,11-12-2024,Customer_287,Delhi,Electronics,Tablets,Tablet Pro,45576.45,2,25,UPI,3.7
+ORD-11644,09-08-2024,Customer_1645,Chennai,Furniture,Chairs,Chairs Item,29856.04,2,20,CC,2.5
+ORD-11242,2024/03/06,Customer_1243,Mumbai,Groceries,Snacks,Snacks Item,161.5,4,5,Cash,2.0
+ORD-10628,17-03-2023,Customer_629,Kolkata,Books,Fiction,Fiction Item,971.95,2,20,Cash,3.0
+ORD-10598,24-06-2023,Customer_599,Lucknow,Books,Non-Fiction,Non-Fiction Item,807.99,1,5,Net Banking,2.9
+ORD-11272,13-02-2024,Customer_1273,Bengaluru,Books,Academic,Academic Item,650.38,2,0,Net Banking,1.3
+ORD-10832,08-07-2024,Customer_833,Pune,Furniture,Shelves,Shelves Item,24691.75,4,25,Net Banking,2.9
+ORD-11677,22-10-2023,,Chennai,Books,Children,Children Item,757.08,3,30,UPI,2.3
+ORD-11626,27-05-2024,Customer_1627,,Sports,Swimwear,Swimwear Item,9263.18,1,30,Credit Card,3.1
+ORD-11067,29-08-2023,Customer_1068,Bangalore,Books,Non-Fiction,Non-Fiction Item,245436.23,3,0,Debit Card,1.8
+ORD-11580,16-08-2024,Customer_1581,Pune,Sports,Balls,Balls Item,4193.48,1,0,Cash,4.0
+ORD-11989,09-10-2023,Customer_1990,Delhi,Furniture,Tables,Tables Item,25110.34,1,30,UPI,1.3
+ORD-10943,20-10-2024,,,Clothing,Pants,Pants Item,2242.34,11,15,UPI,
+ORD-10909,29-05-2023,Customer_910,Lucknow,Sports,Yoga Mats,Yoga Mats Item,5462.94,1,20,UPI,4.2
+ORD-11234,28-12-2024,Customer_1235,,Groceries,Snacks,Snacks Item,142.92,1,20,Debit Card,5.0
+ORD-11448,26-08-2024,Customer_1449,Hyderabad,Electronics,Laptops,Laptop Pro,28051.33,1,0%,Credit Card,
+ORD-10609,13-05-2023,,Chennai,Sports,Bikes,Bikes Item,11824.47,1,0,Credit Card,3.7
+ORD-11890,15-11-2023,,Bangalore,Furniture,Beds,Beds Item,13954.82,1,10,Debit Card,2.3
+ORD-11112,25-05-2023,,Pune,Electronics,Cameras,Camera Pro,29157.8,1,0,Debit Card,2.4
+ORD-11488,2023/04/28,Customer_1489,Pune,Books,Non-Fiction,Non-Fiction Item,1128.56,1,5,Debit Card,2.3
+ORD-11041,14-01-2024,,Kolkata,Clothing,Jackets,Jackets Item,277967.07,1,0,Net Banking,
+ORD-10493,12-11-2024,Customer_494,Bangalore,Books,Fiction,Fiction Item,308.24,4,25,Net Banking,2.4
+ORD-11352,2024/06/13,Customer_1353,Jaipur,Furniture,Shelves,Shelves Item,55879.31,1,15,Net Banking,2.6
+ORD-10277,25-07-2024,Customer_278,Pune,Clothing,Shoes,Shoes Item,6189.09,4,15,Credit Card,1.6
+ORD-11963,05-04-2024,Customer_1964,Lucknow,Groceries,Fruits,Fruits Item,262.54,5,20,Net Banking,2.6
+ORD-10358,30-04-2023,Customer_359,Chennai,Books,Children,Children Item,499.96,1,20,CC,3.8
+ORD-11298,28-06-2024,Customer_1299,Pune,Books,Children,Children Item,877.62,1,10,Cash,1.5
+ORD-10236,10-05-2024,Customer_237,Kolkata,Sports,Balls,Balls Item,11739.41,3,5%,Credit Card,3.2
+ORD-10551,27-11-2024,Customer_552,Bangalore,Furniture,Shelves,Shelves Item,34336.59,1,15,Cash,4.9
+ORD-11916,06-01-2024,Customer_1917,Pune,Groceries,Beverages,Beverages Item,260.41,11,0,Net Banking,1.4
+ORD-10936,17-01-2023,Customer_937,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,12641.42,8,25,UPI,
+ORD-10208,06-04-2023,Customer_209,Kolkata,Sports,Yoga Mats,Yoga Mats Item,3368.2,1,0,UPI,3.4
+ORD-11421,10-05-2024,Customer_1422,Delhi,Books,Non-Fiction,Non-Fiction Item,333.22,8,0,Cash,2.3
+ORD-11599,11-06-2023,Customer_1600,Chennai,Electronics,Tablets,Tablet Pro,18655.59,1,15,Net Banking,1.2
+ORD-10058,2024/10/15,Customer_59,Kolkata,Sports,Bikes,Bikes Item,8614.05,3,5,Credit Card,1.3
+ORD-10631,18-08-2023,Customer_632,Bengaluru,Furniture,Beds,Beds Item,46169.5,1,10,UPI,3.1
+ORD-11623,25-08-2023,Customer_1624,Bangalore,Furniture,Beds,Beds Item,20155.76,1,0,,1.1
+ORD-11908,04-10-2023,Customer_1909,Jaipur,Furniture,Chairs,Chairs Item,51093.31,6,0,Credit Card,4.6
+ORD-11616,09-04-2024,Customer_1617,Pune,Furniture,Sofas,Sofas Item,20941.01,1,10,Credit Card,1.5
+ORD-10363,2023/05/03,Customer_364,Chennai,Clothing,Shirts,Shirts Item,3200.05,1,0,Cash,2.3
+ORD-10505,17-02-2023,Customer_506,Lucknow,Clothing,Dresses,Dresses Item,2522.16,6,30,UPI,4.2
+ORD-11953,07-09-2023,Customer_1954,Pune,Sports,Gym Equipment,Gym Equipment Item,9947.94,2,30%,UPI,3.1
+ORD-11151,03-10-2024,Customer_1152,Kolkata,Books,Fiction,Fiction Item,549.12,2,15,Net Banking,2.2
+ORD-11830,23-06-2024,,,Electronics,Headphones,Headphone Pro,132364.88,3,30,Debit Card,1.1
+ORD-11358,10-11-2024,Customer_1359,Ahmedabad,Electronics,Phones,Phone Pro,41017.04,1,0,CC,2.6
+ORD-11445,31-10-2023,Customer_1446,Bombay,Furniture,Beds,Beds Item,,3,5,Net Banking,
+ORD-11090,16-09-2024,Customer_1091,Hyderabad,Electronics,Cameras,Camera Pro,95660.17,2,10,Credit Card,3.7
+ORD-11782,07-10-2023,Customer_1783,Lucknow,Sports,Balls,Balls Item,12665.81,1,0,UPI,2.4
+ORD-10118,02-02-2023,Customer_119,Chennai,Electronics,Headphones,Headphone Pro,35964.62,4,0,Cash,4.0
+ORD-11601,2023/11/01,Customer_1602,Kolkata,Furniture,Sofas,Sofas Item,10105.62,1,0,upi,1.2
+ORD-11686,10-09-2023,Customer_1687,Ahmedabad,Electronics,Phones,Phone Pro,106223.74,2,25,Net Banking,1.2
+ORD-10522,22-02-2024,Customer_523,Lucknow,Electronics,Headphones,Headphone Pro,49891.24,1,5,UPI,3.5
+ORD-10513,15-12-2024,Customer_514,Delhi,Sports,Swimwear,Swimwear Item,6524.31,1,0,Cash,1.5
+ORD-10081,04-04-2024,Customer_82,Hyderabad,Sports,Yoga Mats,Yoga Mats Item,9826.09,2,5,Net Banking,3.0
+ORD-11314,26-01-2023,Customer_1315,Kolkata,Groceries,Snacks,Snacks Item,-250.56,1,20,Net Banking,3.4
+ORD-11216,10-07-2024,Customer_1217,Kolkata,Clothing,Shoes,Shoes Item,4264.54,1,10,Credit Card,4.6
+ORD-10380,09-11-2023,,Delhi,Books,Fiction,Fiction Item,445.66,1,0,UPI,3.0
+ORD-11658,03-02-2024,Customer_1659,Bombay,Sports,Balls,Balls Item,4338.49,4,0,Credit Card,1.2
+ORD-11731,22-06-2024,Customer_1732,Chennai,Sports,Swimwear,Swimwear Item,3902.37,1,30,Debit Card,3.9
+ORD-10084,23-12-2024,Customer_85,,Furniture,Tables,Tables Item,17666.74,2,0,Cash,1.1
+ORD-11720,12-12-2024,,Hyderabad,Electronics,Headphones,Headphone Pro,16457.76,1,30%,UPI,3.7
+ORD-11009,29-08-2023,Customer_1010,Lucknow,Groceries,Fruits,Fruits Item,143.43,1,15,UPI,2.9
+ORD-10329,11-01-2023,Customer_330,Mumbai,Groceries,Beverages,Beverages Item,233.62,2,0,CC,1.7
+ORD-10006,12-01-2023,Customer_7,Delhi,Groceries,Beverages,Beverages Item,,1,10,Net Banking,2.5
+ORD-11770,22-05-2023,Customer_1771,Delhi,Groceries,Dairy,Dairy Item,157.26,5,15,Cash,1.9
+ORD-10788,02-03-2024,Customer_789,Pune,Electronics,Cameras,Camera Pro,60035.59,5,30,Debit Card,4.2
+ORD-11711,24-06-2023,Customer_1712,Mumbai,Electronics,Tablets,Tablet Pro,61241.03,5,25,Cash,3.8
+ORD-11344,16-12-2024,Customer_1345,Mumbai,Furniture,Beds,Beds Item,,1,10,Net Banking,1.5
+ORD-10451,30-07-2023,Customer_452,Pune,Groceries,Snacks,Snacks Item,170.24,1,0%,,2.5
+ORD-10490,10-10-2024,Customer_491,Kolkata,Groceries,Fruits,Fruits Item,182.76,2,15,Credit Card,4.8
+ORD-11519,07-02-2023,Customer_1520,Chennai,Books,Fiction,Fiction Item,432.41,1,0,Cash,4.0
+ORD-10287,2023/02/14,Customer_288,Chennai,Books,Children,Children Item,1021.57,1,0,DC,4.7
+ORD-10949,10-07-2023,Customer_950,Mumbai,Books,Children,Children Item,882.36,1,0,UPI,4.5
+ORD-11613,10-02-2024,Customer_1614,Chennai,Clothing,Pants,Pants Item,,3,10,CC,4.3
+ORD-11402,24-11-2024,Customer_1403,Ahmedabad,Groceries,Vegetables,Vegetables Item,264.46,8,0,CC,2.2
+ORD-11228,29-09-2024,Customer_1229,Delhi,Furniture,Sofas,Sofas Item,16203.44,3,0,Net Banking,2.0
+ORD-11560,2024/11/10,Customer_1561,Delhi,Groceries,Vegetables,Vegetables Item,249.92,5,30,UPI,2.0
+ORD-10834,26-10-2024,Customer_835,Chennai,Books,Non-Fiction,Non-Fiction Item,631.56,9,5,Cash,1.3
+ORD-11744,09-01-2024,Customer_1745,Chennai,Groceries,Beverages,Beverages Item,193.64,3,30,Credit Card,3.4
+ORD-10964,16-08-2023,,,Books,Fiction,Fiction Item,515.01,1,5,Credit Card,3.0
+ORD-10966,28-01-2023,Customer_967,Pune,Electronics,Laptops,Laptop Pro,31337.48,3,5,Net Banking,2.0
+ORD-11637,09-02-2023,Customer_1638,Kolkata,Clothing,Dresses,Dresses Item,1045.91,4,25,Cash,4.8
+ORD-11116,12-02-2024,Customer_1117,Lucknow,Electronics,Headphones,Headphone Pro,29605.01,2,0,Cash,2.7
+ORD-11691,02-06-2024,Customer_1692,Kolkata,Furniture,Sofas,Sofas Item,37189.74,4,30,Cash,4.1
+ORD-10327,29-06-2024,Customer_328,Hyderabad,Groceries,Snacks,Snacks Item,292.3,1,20%,Cash,
+ORD-10442,25-08-2024,Customer_443,Bengaluru,Clothing,Shirts,Shirts Item,3082.92,22,0,Credit Card,1.2
+ORD-10806,19-07-2024,Customer_807,Jaipur,Groceries,Dairy,Dairy Item,,1,20,Debit Card,2.8
+ORD-11107,13-02-2023,Customer_1108,Bangalore,Furniture,Tables,Tables Item,20115.65,2,15,Net Banking,4.4
+ORD-10963,29-03-2024,Customer_964,,Sports,Gym Equipment,Gym Equipment Item,5180.08,5,20,Cash,2.2
+ORD-10916,20-01-2024,Customer_917,Lucknow,Electronics,Phones,Phone Pro,16498.32,1,10,Credit Card,2.4
+ORD-10177,12-07-2023,Customer_178,,Clothing,Shoes,Shoes Item,,6,10,Net Banking,2.9
+ORD-10767,14-01-2024,Customer_768,Delhi,Groceries,Fruits,Fruits Item,417.57,1,0,Debit Card,2.4
+ORD-10733,27-11-2023,Customer_734,Mumbai,Clothing,Pants,Pants Item,2630.92,1,5,Credit Card,1.2
+ORD-10086,11-07-2024,,Lucknow,Electronics,Cameras,Camera Pro,56515.02,1,30,,1.1
+ORD-11444,17-07-2024,Customer_1445,Ahmedabad,Clothing,Pants,Pants Item,4069.69,2,0,Net Banking,2.3
+ORD-11949,15-03-2024,Customer_1950,,Electronics,Laptops,Laptop Pro,18023.54,1,15,Cash,1.7
+ORD-10457,06-04-2024,Customer_458,Jaipur,Groceries,Snacks,Snacks Item,880.56,5,20,Cash,
+ORD-11876,30-03-2024,Customer_1877,Pune,Groceries,Fruits,Fruits Item,510.87,2,15,Net Banking,1.3
+ORD-10054,29-01-2024,Customer_55,Jaipur,Groceries,Vegetables,Vegetables Item,,942,5%,Credit Card,2.0
+ORD-11540,27-06-2024,Customer_1541,Lucknow,Sports,Bikes,Bikes Item,5607.11,1,25,Net Banking,3.1
+ORD-10643,21-01-2024,Customer_644,Chennai,Sports,Bikes,Bikes Item,12441.2,2,0,Cash,3.1
+ORD-10677,07-09-2023,Customer_678,Mumbai,Sports,Swimwear,Swimwear Item,17875.93,0,25,upi,2.0
+ORD-10221,26-01-2024,Customer_222,,Books,Fiction,Fiction Item,506.37,1,15,Cash,4.5
+ORD-10113,2024/06/11,Customer_114,Kolkata,Furniture,Beds,Beds Item,39761.44,2,20,Credit Card,4.5
+ORD-11961,02-09-2023,Customer_1962,Pune,Sports,Yoga Mats,Yoga Mats Item,6635.88,1,0,DC,2.3
+ORD-11258,22-04-2024,Customer_1259,Lucknow,Books,Fiction,Fiction Item,271.36,7,20,,2.6
+ORD-11034,03-10-2024,Customer_1035,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,9051.89,1,5,Credit Card,3.7
+ORD-10174,05-05-2024,Customer_175,Mumbai,Furniture,Shelves,Shelves Item,252999.23,1,10,Credit Card,1.5
+ORD-11052,13-07-2023,Customer_1053,Hyderabad,Groceries,Beverages,Beverages Item,355.47,2,20,Net Banking,1.2
+ORD-10589,13-11-2023,Customer_590,Hyderabad,Furniture,Sofas,Sofas Item,23600.47,1,30,Credit Card,1.9
+ORD-11860,03-07-2023,Customer_1861,Jaipur,Electronics,Phones,Phone Pro,51134.98,2,0,Cash,2.4
+ORD-10018,15-06-2023,Customer_19,Jaipur,Clothing,Dresses,Dresses Item,3116.16,1,20%,Net Banking,4.9
+ORD-10423,24-01-2023,Customer_424,Bombay,Groceries,Vegetables,Vegetables Item,136.89,1,10,Net Banking,2.0
+ORD-11375,02-03-2023,Customer_1376,Delhi,Sports,Bikes,Bikes Item,4434.7,3,25%,UPI,3.4
+ORD-10285,28-03-2024,,Ahmedabad,Groceries,Beverages,Beverages Item,159.41,3,25,Debit Card,4.3
+ORD-11622,22-01-2023,Customer_1623,Kolkata,Clothing,Dresses,Dresses Item,3045.71,1,10,Debit Card,1.7
+ORD-10428,01-05-2023,Customer_429,Kolkata,Sports,Balls,Balls Item,6676.72,1,15,upi,1.2
+ORD-11548,29-10-2024,Customer_1549,Delhi,Groceries,Fruits,Fruits Item,680.21,1,25,Net Banking,2.1
+ORD-10780,01-12-2024,Customer_781,Ahmedabad,Groceries,Dairy,Dairy Item,116.38,1,0,Cash,2.1
+ORD-10669,03-09-2024,Customer_670,Pune,Groceries,Snacks,Snacks Item,228.36,1,0%,Net Banking,
+ORD-10031,07-03-2024,,Chennai,Furniture,Sofas,Sofas Item,20064.69,1,25%,Credit Card,1.6
+ORD-11935,26-04-2023,,Chennai,Groceries,Beverages,Beverages Item,859.83,1,10,Credit Card,1.8
+ORD-10722,2024/12/11,Customer_723,Lucknow,Sports,Balls,Balls Item,7106.39,1,15,Debit Card,3.3
+ORD-11170,20-11-2023,Customer_1171,Delhi,Furniture,Sofas,Sofas Item,12163.3,5,0,DC,1.9
+ORD-10214,27-04-2023,Customer_215,Delhi,Books,Academic,Academic Item,181.62,1,0,Debit Card,4.7
+ORD-11428,25-05-2023,Customer_1429,Hyderabad,Clothing,Dresses,Dresses Item,5014.11,5,10,UPI,3.8
+ORD-11343,04-01-2023,Customer_1344,Kolkata,Electronics,Headphones,Headphone Pro,20553.14,8,0,Credit Card,4.4
+ORD-10326,07-06-2023,Customer_327,Jaipur,Clothing,Shoes,Shoes Item,2604.44,1,20,Cash,3.7
+ORD-10560,2024/12/19,Customer_561,Ahmedabad,Books,Comics,Comics Item,574.9,4,0,Credit Card,2.8
+ORD-11826,2023/10/15,Customer_1827,Mumbai,Books,Fiction,Fiction Item,834.17,1,25,Net Banking,4.1
+ORD-10700,05-04-2024,Customer_701,,Groceries,Dairy,Dairy Item,182.45,1,20,Cash,2.6
+ORD-11893,21-08-2024,Customer_1894,Pune,Groceries,Dairy,Dairy Item,-421.83,3,25,UPI,3.6
+ORD-11419,05-12-2023,Customer_1420,Hyderabad,Electronics,Laptops,Laptop Pro,121224.22,4,0,Net Banking,4.4
+ORD-10341,04-10-2024,,Chennai,Sports,Gym Equipment,Gym Equipment Item,20764.62,1,20,UPI,2.0
+ORD-10629,30-08-2024,Customer_630,Kolkata,Electronics,Cameras,Camera Pro,38569.34,1,20,Cash,3.6
+ORD-10147,20-06-2023,Customer_148,Jaipur,Clothing,Shoes,Shoes Item,1768.99,1,0,UPI,2.4
+ORD-11475,27-04-2023,Customer_1476,Pune,Electronics,Headphones,Headphone Pro,44586.14,0,10,,2.6
+ORD-10360,09-08-2023,Customer_361,Jaipur,Sports,Gym Equipment,Gym Equipment Item,13813.85,1,25,Cash,4.5
+ORD-10083,24-12-2023,Customer_84,Mumbai,Clothing,Jackets,Jackets Item,4675.53,6,0%,Cash,2.4
+ORD-10048,29-02-2024,Customer_49,Kolkata,Electronics,Tablets,Tablet Pro,42148.62,3,10,Net Banking,1.1
+ORD-10468,02-06-2024,,Mumbai,Groceries,Vegetables,Vegetables Item,290.8,1,0,Cash,3.5
+ORD-10155,26-03-2023,Customer_156,Kolkata,Groceries,Dairy,Dairy Item,290722.68,2,0%,Debit Card,2.5
+ORD-11910,07-01-2024,Customer_1911,Ahmedabad,Electronics,Tablets,Tablet Pro,92133.88,4,20,Credit Card,3.4
+ORD-11058,09-08-2024,Customer_1059,Kolkata,Sports,Gym Equipment,Gym Equipment Item,10070.28,1,10,Net Banking,3.7
+ORD-11230,15-07-2023,Customer_1231,Bengaluru,Groceries,Fruits,Fruits Item,157.52,1,0%,Credit Card,
+ORD-10009,16-11-2023,Customer_10,Pune,Books,Non-Fiction,Non-Fiction Item,,862,25,UPI,1.7
+ORD-11232,2023/07/04,Customer_1233,,Electronics,Cameras,Camera Pro,65404.26,1,30,UPI,1.6
+ORD-11670,09-01-2024,Customer_1671,,Electronics,Laptops,Laptop Pro,73308.78,2,0,,1.5
+ORD-10500,13-03-2024,Customer_501,Bangalore,Clothing,Jackets,Jackets Item,1788.84,1,0,Credit Card,4.7
+ORD-11809,26-02-2023,Customer_1810,Pune,Groceries,Beverages,Beverages Item,162.42,1,10,Credit Card,4.1
+ORD-10179,26-10-2024,Customer_180,Kolkata,Books,Academic,Academic Item,804.14,1,30,DC,2.1
+ORD-11134,28-04-2024,Customer_1135,Hyderabad,Electronics,Phones,Phone Pro,61926.84,8,25,Debit Card,4.5
+ORD-11800,11-11-2024,Customer_1801,Jaipur,Books,Non-Fiction,Non-Fiction Item,445.03,1,15,Net Banking,3.5
+ORD-11694,18-08-2023,Customer_1695,Delhi,Electronics,Laptops,Laptop Pro,30832.24,3,20,Debit Card,1.3
+ORD-10915,20-03-2024,,,Books,Children,Children Item,712.21,3,20,Cash,1.2
+ORD-11355,15-08-2024,Customer_1356,Hyderabad,Clothing,Jackets,Jackets Item,2027.7,1,0,DC,4.7
+ORD-11659,03-10-2024,Customer_1660,Lucknow,Books,Children,Children Item,994.72,1,0,,2.5
+ORD-10528,30-05-2024,Customer_529,Lucknow,Sports,Bikes,Bikes Item,3628.04,1,10,UPI,2.0
+ORD-10346,2024/06/18,Customer_347,Jaipur,Electronics,Headphones,Headphone Pro,56391.71,1,25,Debit Card,4.5
+ORD-11422,26-07-2023,,Hyderabad,Books,Children,Children Item,1045.74,3,20,Debit Card,2.0
+ORD-10701,29-10-2023,Customer_702,Kolkata,Books,Comics,Comics Item,293.21,7,15,Credit Card,3.9
+ORD-11033,2023/08/10,Customer_1034,Chennai,Books,Children,Children Item,836.11,1,5,,2.7
+ORD-11746,07-10-2024,Customer_1747,,Clothing,Jackets,Jackets Item,895.58,12,10,Net Banking,2.2
+ORD-11386,18-06-2023,Customer_1387,,Furniture,Tables,Tables Item,13777.9,1,0,Net Banking,1.8
+ORD-10601,22-10-2024,Customer_602,Jaipur,Furniture,Chairs,Chairs Item,63068.56,4,25,Cash,1.6
+ORD-11797,17-05-2024,Customer_1798,Hyderabad,Electronics,Cameras,Camera Pro,58984.48,1,0,,1.9
+ORD-10243,2023/12/25,Customer_244,Ahmedabad,Furniture,Beds,Beds Item,29079.65,0,0,Net Banking,3.4
+ORD-11813,15-05-2023,Customer_1814,Mumbai,Clothing,Jackets,Jackets Item,2697.55,1,0,DC,3.3
+ORD-10802,17-10-2024,Customer_803,Jaipur,Electronics,Laptops,Laptop Pro,64979.71,10,5,Debit Card,4.0
+ORD-11198,27-02-2023,Customer_1199,Hyderabad,Furniture,Shelves,Shelves Item,24800.58,3,0,,2.4
+ORD-11901,08-06-2023,Customer_1902,Mumbai,Furniture,Tables,Tables Item,14851.08,1,5,UPI,2.5
+ORD-10312,21-02-2023,Customer_313,,Sports,Bikes,Bikes Item,6115.95,1,25,Credit Card,3.8
+ORD-10435,03-10-2023,Customer_436,Lucknow,Clothing,Shirts,Shirts Item,1575.55,10,0,Net Banking,1.4
+ORD-11948,20-07-2023,Customer_1949,Hyderabad,Groceries,Fruits,Fruits Item,236.92,1,15,Credit Card,3.3
+ORD-10973,16-10-2024,Customer_974,Hyderabad,Sports,Bikes,Bikes Item,9991.96,9,5,Credit Card,2.3
+ORD-10308,30-03-2023,Customer_309,Jaipur,Groceries,Snacks,Snacks Item,151.43,7,15,Debit Card,4.9
+ORD-10430,02-04-2023,Customer_431,Ahmedabad,Books,Comics,Comics Item,901.51,1,20%,Net Banking,3.0
+ORD-10660,11-08-2023,Customer_661,Kolkata,Clothing,Shirts,Shirts Item,3426.41,6,0,Cash,4.1
+ORD-10370,01-06-2024,Customer_371,Ahmedabad,Sports,Balls,Balls Item,10519.69,871,0,CC,3.6
+ORD-10566,24-09-2023,Customer_567,Mumbai,Clothing,Jackets,Jackets Item,3092.49,2,0,UPI,3.0
+ORD-11022,14-02-2023,,Kolkata,Furniture,Chairs,Chairs Item,17018.14,1,25,Debit Card,
+ORD-10181,02-04-2024,Customer_182,Mumbai,Books,Comics,Comics Item,,2,5,UPI,3.8
+ORD-10905,13-04-2023,Customer_906,Bangalore,Books,Non-Fiction,Non-Fiction Item,515.02,1,10,Debit Card,1.1
+ORD-10621,07-06-2024,Customer_622,Delhi,Furniture,Chairs,Chairs Item,40856.42,3,5,Debit Card,3.2
+ORD-11557,08-07-2024,Customer_1558,Bangalore,Groceries,Beverages,Beverages Item,356.86,4,5,Net Banking,1.2
+ORD-11222,01-06-2024,Customer_1223,Lucknow,Furniture,Chairs,Chairs Item,6077.55,1,10,Cash,2.6
+ORD-10994,25-02-2023,Customer_995,Delhi,Groceries,Dairy,Dairy Item,399.38,1,15,Cash,
+ORD-10813,03-10-2024,Customer_814,Pune,Clothing,Pants,Pants Item,3988.86,4,5,UPI,2.3
+ORD-11457,04-11-2023,Customer_1458,Kolkata,Clothing,Shirts,Shirts Item,2620.64,4,0,Credit Card,2.0
+ORD-11888,19-04-2024,Customer_1889,Lucknow,Electronics,Tablets,Tablet Pro,43156.97,1,0,Debit Card,4.3
+ORD-11998,2023/10/13,Customer_1999,Ahmedabad,Electronics,Laptops,Laptop Pro,67243.26,2,0,Debit Card,4.6
+ORD-11225,19-02-2024,Customer_1226,Ahmedabad,Electronics,Laptops,Laptop Pro,46897.7,1,30,Net Banking,2.1
+ORD-10296,25-07-2024,Customer_297,Pune,Furniture,Chairs,Chairs Item,93516.59,1,0,Net Banking,4.1
+ORD-10940,23-12-2023,Customer_941,Pune,Sports,Swimwear,Swimwear Item,6776.45,2,0,Debit Card,2.0
+ORD-10461,09-11-2023,Customer_462,Mumbai,Sports,Balls,Balls Item,6604.89,1,15,Cash,2.2
+ORD-11334,08-11-2024,Customer_1335,Chennai,Sports,Bikes,Bikes Item,7187.86,1,25,Net Banking,1.7
+ORD-11206,10-09-2023,Customer_1207,Lucknow,Groceries,Snacks,Snacks Item,223.69,4,15,UPI,4.6
+ORD-10377,19-11-2023,,Pune,Furniture,Beds,Beds Item,32670.52,4,25,Cash,3.5
+ORD-10798,21-10-2023,Customer_799,Kolkata,Books,Fiction,Fiction Item,712.68,1,15,Credit Card,4.6
+ORD-11132,30-08-2023,Customer_1133,Hyderabad,Electronics,Tablets,Tablet Pro,41982.49,8,25,UPI,2.1
+ORD-10105,06-10-2024,Customer_106,Ahmedabad,Clothing,Shoes,Shoes Item,1292.56,3,0,Cash,1.7
+ORD-10126,2023/11/12,Customer_127,Chennai,Sports,Yoga Mats,Yoga Mats Item,7553.6,1,30,UPI,3.2
+ORD-11999,05-10-2024,Customer_2000,Ahmedabad,Electronics,Headphones,Headphone Pro,32708.87,7,20,DC,1.0
+ORD-11160,10-07-2023,Customer_1161,Lucknow,Furniture,Chairs,Chairs Item,55495.04,1,20,Debit Card,
+ORD-11323,27-06-2024,Customer_1324,Ahmedabad,Electronics,Tablets,Tablet Pro,32780.65,1,15,DC,1.2
+ORD-10355,25-09-2024,Customer_356,Bengaluru,Furniture,Tables,Tables Item,37758.98,4,10,Net Banking,1.4
+ORD-11656,19-09-2024,Customer_1657,Hyderabad,Sports,Swimwear,Swimwear Item,11110.67,10,10,upi,2.8
+ORD-10682,23-02-2024,Customer_683,Kolkata,Furniture,Shelves,Shelves Item,18747.47,4,20,Debit Card,3.4
+ORD-11973,02-12-2024,Customer_1974,Kolkata,Furniture,Chairs,Chairs Item,83132.29,1,10,Net Banking,3.2
+ORD-11268,22-08-2024,Customer_1269,Delhi,Furniture,Sofas,Sofas Item,29189.8,1,15,Debit Card,2.6
+ORD-11187,13-11-2023,Customer_1188,Jaipur,Books,Non-Fiction,Non-Fiction Item,479.66,2,10,DC,1.9
+ORD-10209,02-03-2024,Customer_210,Ahmedabad,Clothing,Shirts,Shirts Item,2714.48,1,25,Cash,
+ORD-10922,15-04-2023,Customer_923,Pune,Books,Comics,Comics Item,1092.75,1,30,Cash,2.7
+ORD-10140,23-05-2023,Customer_141,Chennai,Furniture,Beds,Beds Item,36714.38,1,10,Debit Card,4.9
+ORD-11473,02-02-2023,Customer_1474,Lucknow,Clothing,Pants,Pants Item,2349.56,4,0,Debit Card,4.7
+ORD-11823,01-06-2023,Customer_1824,Kolkata,Clothing,Shirts,Shirts Item,3448.74,4,10,DC,3.5
+ORD-11087,09-01-2023,,Ahmedabad,Clothing,Shirts,Shirts Item,10186.63,1,0,Cash,3.0
+ORD-11613,10-02-2024,Customer_1614,Chennai,Clothing,Pants,Pants Item,,1,10,CC,4.3
+ORD-11125,25-01-2024,,Chennai,Sports,Gym Equipment,Gym Equipment Item,8961.19,1,30,,2.5
+ORD-10886,17-05-2024,Customer_887,Hyderabad,Electronics,Headphones,Headphone Pro,56320.75,4,5,Debit Card,4.4
+ORD-10930,03-11-2024,Customer_931,Bangalore,Clothing,Shoes,Shoes Item,2939.36,2,25,Credit Card,1.3
+ORD-10711,04-01-2024,Customer_712,Jaipur,Electronics,Cameras,Camera Pro,81194.1,3,30,,4.7
+ORD-11987,14-12-2024,Customer_1988,Lucknow,Clothing,Dresses,Dresses Item,3986.76,10,20,Cash,1.5
+ORD-10903,14-05-2023,Customer_904,,Electronics,Tablets,Tablet Pro,59195.44,8,20,Net Banking,
+ORD-11894,14-10-2024,Customer_1895,Jaipur,Clothing,Jackets,Jackets Item,1730.42,1,10,Cash,4.4
+ORD-11050,16-06-2023,Customer_1051,Bangalore,Furniture,Beds,Beds Item,33382.39,7,0,Net Banking,4.7
+ORD-10010,01-09-2023,Customer_11,Chennai,Electronics,Cameras,Camera Pro,29697.33,3,5,Cash,2.8
+ORD-11737,17-04-2023,Customer_1738,Delhi,Electronics,Tablets,Tablet Pro,76194.16,3,25,Cash,4.3
+ORD-11812,12-11-2024,Customer_1813,Mumbai,Groceries,Fruits,Fruits Item,169.46,12,25,DC,3.7
+ORD-10282,2023/02/25,Customer_283,Chennai,Books,Academic,Academic Item,630.79,1,0,Net Banking,2.1
+ORD-10810,2023/05/21,Customer_811,Delhi,Sports,Balls,Balls Item,10373.47,1,0,Credit Card,4.5
+ORD-11120,28-09-2024,Customer_1121,Bangalore,Clothing,Shirts,Shirts Item,2843.93,2,25,Cash,4.6
+ORD-10291,22-05-2023,Customer_292,Chennai,Books,Non-Fiction,Non-Fiction Item,428.4,1,0,Net Banking,2.4
+ORD-10754,22-07-2024,Customer_755,,Clothing,Shirts,Shirts Item,3615.92,8,0,Debit Card,1.6
+ORD-10626,23-02-2024,Customer_627,Pune,Electronics,Phones,Phone Pro,148315.54,6,0,Net Banking,4.5
+ORD-10984,22-09-2023,Customer_985,Pune,Furniture,Tables,Tables Item,18234.34,1,0,Cash,1.9
+ORD-10900,20-04-2023,Customer_901,Kolkata,Electronics,Cameras,Camera Pro,60998.34,1,0,Cash,
+ORD-10129,10-01-2023,Customer_130,Hyderabad,Electronics,Laptops,Laptop Pro,34147.3,782,25,Net Banking,1.4
+ORD-11322,09-08-2024,Customer_1323,Chennai,Furniture,Tables,Tables Item,18552.96,1,15,CC,3.6
+ORD-10843,12-11-2023,Customer_844,Hyderabad,Groceries,Fruits,Fruits Item,739.11,2,25,Cash,2.0
+ORD-10323,19-09-2024,Customer_324,Mumbai,Sports,Yoga Mats,Yoga Mats Item,15718.53,1,30,UPI,1.4
+ORD-11118,2023/07/14,Customer_1119,Bangalore,Electronics,Phones,Phone Pro,30822.73,5,0,Net Banking,1.7
+ORD-11084,18-09-2024,Customer_1085,Pune,Sports,Yoga Mats,Yoga Mats Item,7481.47,1,10,UPI,3.3
+ORD-11005,04-03-2023,Customer_1006,Chennai,Books,Children,Children Item,203.22,3,25,UPI,1.3
+ORD-11913,28-07-2024,Customer_1914,,Electronics,Phones,Phone Pro,45179.97,1,0,Net Banking,1.1
+ORD-10904,2023/05/12,Customer_905,Pune,Electronics,Phones,Phone Pro,23231.89,4,0,Credit Card,3.9
+ORD-11474,25-01-2024,Customer_1475,Ahmedabad,Furniture,Tables,Tables Item,23949.06,1,25,CC,2.2
+ORD-10695,20-04-2024,Customer_696,Delhi,Sports,Bikes,Bikes Item,5217.77,2,0,Net Banking,2.2
+ORD-10215,12-07-2023,Customer_216,Delhi,Sports,Balls,Balls Item,5102.35,5,5,Cash,4.9
+ORD-11965,14-10-2023,Customer_1966,Delhi,Books,Fiction,Fiction Item,319.65,4,10,CC,3.0
+ORD-11124,10-10-2023,Customer_1125,Delhi,Groceries,Snacks,Snacks Item,195.54,2,5,Net Banking,2.1
+ORD-11292,25-08-2023,Customer_1293,,Sports,Yoga Mats,Yoga Mats Item,16828.4,1,0,Net Banking,3.6
+ORD-10158,11-09-2023,Customer_159,Chennai,Groceries,Vegetables,Vegetables Item,260.68,4,5,Credit Card,4.8
+ORD-11911,30-01-2024,Customer_1912,Kolkata,Groceries,Fruits,Fruits Item,302.87,1,15%,UPI,4.2
+ORD-11453,15-03-2024,Customer_1454,Bengaluru,Groceries,Beverages,Beverages Item,306.51,1,25,Cash,1.2
+ORD-10931,13-05-2023,Customer_932,Kolkata,Books,Non-Fiction,Non-Fiction Item,357419.78,1,5,Net Banking,4.8
+ORD-10841,19-02-2024,Customer_842,Mumbai,Groceries,Snacks,Snacks Item,328.28,3,10,Net Banking,1.2
+ORD-10634,22-11-2023,Customer_635,Hyderabad,Electronics,Cameras,Camera Pro,41483.85,1,0,Net Banking,3.8
+ORD-10516,14-05-2024,Customer_517,Mumbai,Furniture,Shelves,Shelves Item,16255.46,3,0,UPI,
+ORD-11464,27-06-2023,Customer_1465,Hyderabad,Clothing,Shirts,Shirts Item,1060.76,6,5,UPI,4.6
+ORD-11559,19-02-2024,Customer_1560,Hyderabad,Electronics,Headphones,Headphone Pro,44288.11,5,0,upi,1.5
+ORD-10597,05-05-2023,Customer_598,Chennai,Furniture,Chairs,Chairs Item,10738.95,1,25,Cash,2.7
+ORD-10195,09-03-2024,Customer_196,Pune,Books,Comics,Comics Item,1309.92,2,25,UPI,4.0
+ORD-11683,27-11-2024,Customer_1684,Hyderabad,Electronics,Phones,Phone Pro,22522.85,1,30,Cash,4.0
+ORD-11249,2024/12/13,,Bangalore,Furniture,Beds,Beds Item,37971.81,1,0,Net Banking,1.2
+ORD-10410,31-03-2023,Customer_411,Bangalore,Furniture,Sofas,Sofas Item,,2,0,DC,4.5
+ORD-10096,08-05-2023,Customer_97,Lucknow,Sports,Gym Equipment,Gym Equipment Item,18372.87,3,10,Debit Card,2.1
+ORD-10440,14-12-2024,Customer_441,Mumbai,Furniture,Tables,Tables Item,45189.26,1,25,,3.6
+ORD-10987,08-03-2023,Customer_988,Lucknow,Books,Academic,Academic Item,260281.85,2,10,Debit Card,3.2
+ORD-10156,2024/12/11,Customer_157,Bengaluru,Electronics,Headphones,Headphone Pro,37868.0,1,0,Cash,2.1
+ORD-10419,01-06-2024,Customer_420,Bangalore,Groceries,Dairy,Dairy Item,108.94,10,10,Credit Card,2.0
+ORD-11850,12-06-2023,Customer_1851,Chennai,Sports,Bikes,Bikes Item,4206.45,3,25,UPI,4.0
+ORD-10477,29-02-2024,Customer_478,Chennai,Electronics,Cameras,Camera Pro,49317.35,1,5,Credit Card,3.6
+ORD-11904,12-07-2023,,Ahmedabad,Clothing,Dresses,Dresses Item,3029.75,1,5,Debit Card,4.9
+ORD-10668,13-04-2023,Customer_669,Jaipur,Clothing,Dresses,Dresses Item,3425.04,4,20,Net Banking,4.2
+ORD-11719,01-07-2024,Customer_1720,Chennai,Groceries,Fruits,Fruits Item,170.46,6,20,Cash,4.6
+ORD-11921,11-06-2024,Customer_1922,Jaipur,Sports,Balls,Balls Item,3899.48,5,5,UPI,3.3
+ORD-11331,01-06-2024,Customer_1332,Chennai,Sports,Balls,Balls Item,,2,30,,1.7
+ORD-10447,14-04-2023,Customer_448,Kolkata,Sports,Swimwear,Swimwear Item,4113.79,4,25,Credit Card,
+ORD-10553,2023/07/24,Customer_554,Pune,Furniture,Beds,Beds Item,41347.69,2,0,UPI,4.0
+ORD-10178,23-01-2023,Customer_179,Bangalore,Groceries,Fruits,Fruits Item,158.83,1,0,Net Banking,1.2
+ORD-10390,01-07-2024,,Hyderabad,Groceries,Fruits,Fruits Item,229.77,1,20,Cash,1.3
+ORD-10578,15-11-2024,Customer_579,Delhi,Furniture,Beds,Beds Item,29091.29,1,30,Net Banking,2.7
+ORD-11040,10-07-2024,Customer_1041,Jaipur,Sports,Swimwear,Swimwear Item,11095.53,5,0,upi,5.0
+ORD-11749,31-03-2023,Customer_1750,Delhi,Sports,Swimwear,Swimwear Item,9343.19,6,10,Debit Card,1.4
+ORD-11318,25-06-2024,,Pune,Clothing,Pants,Pants Item,3388.12,1,20%,Net Banking,4.8
+ORD-11684,01-01-2024,Customer_1685,,Sports,Swimwear,Swimwear Item,3312.18,1,25,Net Banking,2.3
+ORD-10937,18-06-2023,Customer_938,Mumbai,Sports,Bikes,Bikes Item,8704.99,1,30,Debit Card,4.8
+ORD-10820,11-10-2023,Customer_821,,Sports,Swimwear,Swimwear Item,7527.16,9,20,Net Banking,3.1
+ORD-11872,03-01-2024,Customer_1873,Jaipur,Clothing,Shoes,Shoes Item,4091.64,1,25,Cash,1.5
+ORD-11027,20-02-2024,Customer_1028,,Books,Comics,Comics Item,1046.33,3,0,Net Banking,2.1
+ORD-11075,15-03-2023,Customer_1076,Delhi,Books,Comics,Comics Item,430.29,1,15,Net Banking,2.9
+ORD-10664,12-06-2023,Customer_665,Pune,Groceries,Fruits,Fruits Item,452.24,2,15,Cash,2.5
+ORD-10142,25-07-2024,Customer_143,Ahmedabad,Sports,Swimwear,Swimwear Item,8501.09,1,5,Net Banking,3.2
+ORD-11555,24-09-2023,Customer_1556,Hyderabad,Clothing,Jackets,Jackets Item,,1,15,Net Banking,1.4
+ORD-11465,2024/01/11,Customer_1466,Mumbai,Furniture,Sofas,Sofas Item,14067.6,2,30,Debit Card,2.3
+ORD-10864,08-12-2023,Customer_865,Kolkata,Electronics,Tablets,Tablet Pro,81546.86,7,0,Credit Card,4.8
+ORD-10421,30-10-2023,Customer_422,Pune,Books,Children,Children Item,1116.74,10,30,Cash,2.8
+ORD-10636,04-11-2023,Customer_637,Hyderabad,Books,Non-Fiction,Non-Fiction Item,528.67,1,25,UPI,4.6
+ORD-11442,05-05-2024,Customer_1443,Delhi,Furniture,Beds,Beds Item,19050.23,5,25,Net Banking,3.6
+ORD-10799,2023/06/01,Customer_800,Jaipur,Groceries,Dairy,Dairy Item,286.42,1,20,Net Banking,4.9
+ORD-11094,25-07-2023,Customer_1095,Bangalore,Clothing,Pants,Pants Item,2586.0,4,0,Net Banking,3.0
+ORD-10615,22-05-2024,Customer_616,Mumbai,Sports,Bikes,Bikes Item,13606.1,1,20,Cash,2.0
+ORD-10294,16-01-2023,Customer_295,Chennai,Electronics,Headphones,Headphone Pro,26106.84,1,5,Cash,2.0
+ORD-10962,11-11-2023,Customer_963,Bangalore,Groceries,Snacks,Snacks Item,704.11,8,0,DC,1.3
+ORD-10968,18-05-2024,Customer_969,Chennai,Sports,Yoga Mats,Yoga Mats Item,11283.42,5,20,,3.7
+ORD-11952,18-04-2023,Customer_1953,Mumbai,Clothing,Pants,Pants Item,3819.27,10,30,Net Banking,4.6
+ORD-10088,14-11-2023,Customer_89,,Electronics,Tablets,Tablet Pro,41409.75,4,30,Cash,1.9
+ORD-10041,01-08-2023,Customer_42,Hyderabad,Books,Fiction,Fiction Item,616.77,2,0,UPI,
+ORD-11849,01-02-2024,Customer_1850,Jaipur,Furniture,Tables,Tables Item,31506.62,2,0,,1.5
+ORD-11985,24-08-2024,Customer_1986,Kolkata,Books,Comics,Comics Item,309.71,1,30,Debit Card,3.9
+ORD-10131,2024/10/31,Customer_132,Mumbai,Groceries,Fruits,Fruits Item,201.79,3,20,Credit Card,
+ORD-11467,25-11-2023,Customer_1468,Mumbai,Electronics,Phones,Phone Pro,34056.75,1,0,Cash,4.1
+ORD-10409,01-07-2024,Customer_410,Mumbai,Electronics,Headphones,Headphone Pro,19282.33,6,20,Credit Card,3.3
+ORD-11347,09-03-2024,Customer_1348,Lucknow,Clothing,Jackets,Jackets Item,1394.13,8,20,,1.6
+ORD-11903,17-07-2024,Customer_1904,Jaipur,Groceries,Snacks,Snacks Item,215.73,1,20,CC,2.5
+ORD-11376,15-06-2023,Customer_1377,Lucknow,Furniture,Chairs,Chairs Item,14914.09,1,0,Net Banking,2.7
+ORD-11537,25-12-2023,Customer_1538,Delhi,Clothing,Shoes,Shoes Item,1952.02,2,15,,4.4
+ORD-10164,22-08-2023,Customer_165,,Books,Fiction,Fiction Item,1127.1,2,0,,3.2
+ORD-10724,28-05-2023,Customer_725,Jaipur,Furniture,Tables,Tables Item,43570.03,1,5,Debit Card,1.7
+ORD-10290,03-11-2024,Customer_291,Bangalore,Groceries,Snacks,Snacks Item,285.45,1,20,Credit Card,2.6
+ORD-11441,30-05-2024,Customer_1442,Chennai,Furniture,Shelves,Shelves Item,24653.73,1,0,Debit Card,2.7
+ORD-11574,09-06-2024,Customer_1575,Chennai,Books,Academic,Academic Item,432.13,3,30,CC,4.7
+ORD-11946,22-05-2024,Customer_1947,Jaipur,Books,Fiction,Fiction Item,218.19,8,0,UPI,3.7
+ORD-11047,13-08-2023,Customer_1048,Bangalore,Books,Non-Fiction,Non-Fiction Item,1078.41,5,25%,DC,3.3
+ORD-11394,23-03-2023,Customer_1395,Jaipur,Electronics,Tablets,Tablet Pro,126874.16,3,10%,Debit Card,3.7
+ORD-10778,20-03-2024,Customer_779,,Groceries,Fruits,Fruits Item,100.87,1,0,Debit Card,3.0
+ORD-10839,09-03-2023,Customer_840,Bangalore,Clothing,Shirts,Shirts Item,4686.26,1,10,CC,2.4
+ORD-10348,17-01-2023,Customer_349,Jaipur,Books,Fiction,Fiction Item,941.99,3,0,UPI,
+ORD-11996,04-04-2024,Customer_1997,Chennai,Books,Academic,Academic Item,442.12,4,25,Credit Card,1.7
+ORD-10571,24-07-2023,Customer_572,Ahmedabad,Furniture,Beds,Beds Item,16993.59,2,15,UPI,3.9
+ORD-10917,13-01-2024,,Hyderabad,Clothing,Shirts,Shirts Item,3250.75,2,10,UPI,2.3
+ORD-11165,07-08-2024,Customer_1166,Kolkata,Clothing,Shirts,Shirts Item,1723.52,3,20,,2.8
+ORD-11936,28-12-2024,Customer_1937,,Electronics,Laptops,Laptop Pro,37863.03,1,25,Credit Card,1.2
+ORD-11506,26-03-2024,Customer_1507,Delhi,Groceries,Beverages,Beverages Item,418.09,1,0,Credit Card,2.0
+ORD-11630,2024/02/01,Customer_1631,Jaipur,Electronics,Tablets,Tablet Pro,45295.38,1,0,UPI,2.1
+ORD-11740,31-08-2024,Customer_1741,Kolkata,Electronics,Cameras,Camera Pro,22067.7,3,0,,1.7
+ORD-11892,24-12-2024,Customer_1893,Lucknow,Clothing,Jackets,Jackets Item,1884.89,1,0,UPI,1.6
+ORD-10136,03-09-2024,,Ahmedabad,Sports,Gym Equipment,Gym Equipment Item,7528.08,1,20,UPI,2.9
+ORD-10458,22-08-2023,Customer_459,Delhi,Electronics,Tablets,Tablet Pro,58606.21,1,0,Credit Card,4.7
+ORD-10375,10-04-2024,Customer_376,Delhi,Groceries,Vegetables,Vegetables Item,535.16,10,10,Credit Card,
+ORD-11374,2024/05/28,Customer_1375,Kolkata,Clothing,Dresses,Dresses Item,4113.47,2,30,upi,4.2
+ORD-10333,05-02-2024,Customer_334,Ahmedabad,Books,Comics,Comics Item,473.43,1,30,Credit Card,4.9
+ORD-11338,08-02-2023,Customer_1339,Ahmedabad,Sports,Gym Equipment,Gym Equipment Item,7671.85,1,25,Cash,1.3
+ORD-11189,28-03-2024,Customer_1190,Lucknow,Furniture,Shelves,Shelves Item,26240.33,6,10,UPI,4.7
+ORD-11974,26-06-2024,,Bangalore,Clothing,Jackets,Jackets Item,1066.28,7,15,Net Banking,1.8
+ORD-11805,03-02-2024,Customer_1806,,Books,Comics,Comics Item,1402.35,1,30,Debit Card,2.0
+ORD-11494,28-09-2024,Customer_1495,Jaipur,Clothing,Pants,Pants Item,467952.65,1,20,Debit Card,2.9
+ORD-10816,25-04-2024,Customer_817,Kolkata,Sports,Balls,Balls Item,5789.76,1,25,Credit Card,3.1
+ORD-11144,21-05-2023,Customer_1145,Chennai,Books,Fiction,Fiction Item,789.25,7,30,Net Banking,4.3
+ORD-10605,2023/03/15,Customer_606,Kolkata,Sports,Swimwear,Swimwear Item,6864.14,7,30,Debit Card,2.0
+ORD-11905,21-04-2023,Customer_1906,Lucknow,Clothing,Pants,Pants Item,1755.57,4,0,Debit Card,2.6
+ORD-11018,30-09-2023,Customer_1019,Bangalore,Books,Comics,Comics Item,724.9,7,30,CC,4.0
+ORD-11652,27-11-2024,Customer_1653,Mumbai,Electronics,Headphones,Headphone Pro,44529.12,6,5,Debit Card,3.3
+ORD-10910,2023/08/17,Customer_911,Chennai,Electronics,Laptops,Laptop Pro,13663.18,1,20,Debit Card,4.5
+ORD-11278,04-08-2023,Customer_1279,Jaipur,Furniture,Tables,Tables Item,14219.09,638,5,Credit Card,3.7
+ORD-11981,24-07-2024,Customer_1982,Ahmedabad,Clothing,Jackets,Jackets Item,2755.55,2,0,UPI,1.5
+ORD-11766,10-01-2023,Customer_1767,Hyderabad,Furniture,Chairs,Chairs Item,31286.99,1,0,CC,1.3
+ORD-10328,18-03-2024,Customer_329,Ahmedabad,Books,Comics,Comics Item,1022.4,8,15,UPI,2.9
+ORD-11080,23-01-2024,Customer_1081,Chennai,Groceries,Snacks,Snacks Item,203.79,1,25,,2.4
+ORD-10318,06-08-2024,Customer_319,Chennai,Groceries,Dairy,Dairy Item,270.92,8,15%,Cash,4.2
+ORD-11568,20-12-2023,,Delhi,Clothing,Pants,Pants Item,1768.04,1,0,Debit Card,4.7
+ORD-11391,03-01-2024,Customer_1392,Bengaluru,Books,Comics,Comics Item,327.34,1,30,Net Banking,4.2
+ORD-11777,07-11-2023,Customer_1778,Bangalore,Furniture,Sofas,Sofas Item,22387.56,1,25,UPI,1.4
+ORD-10167,07-01-2023,Customer_168,Pune,Clothing,Pants,Pants Item,5253.4,1,5,Credit Card,
+ORD-10012,29-10-2024,Customer_13,Lucknow,Electronics,Phones,Phone Pro,60500.33,1,0,Credit Card,3.1
+ORD-11978,29-10-2024,Customer_1979,Chennai,Sports,Yoga Mats,Yoga Mats Item,,8,0,,4.1
+ORD-10171,09-06-2024,Customer_172,Mumbai,Groceries,Snacks,Snacks Item,269.81,5,10,upi,4.8
+ORD-10649,18-06-2023,Customer_650,Lucknow,Groceries,Vegetables,Vegetables Item,,1,0,Cash,1.7
+ORD-11089,20-05-2023,Customer_1090,Delhi,Groceries,Fruits,Fruits Item,171.43,0,25,Debit Card,2.7
+ORD-10260,15-06-2023,Customer_261,Kolkata,Electronics,Phones,Phone Pro,10653.53,1,15,Debit Card,3.2
+ORD-11313,11-03-2023,Customer_1314,Pune,Sports,Yoga Mats,Yoga Mats Item,7902.82,1,0,Net Banking,2.2
+ORD-10937,18-06-2023,Customer_938,Mumbai,Sports,Bikes,Bikes Item,8704.99,2,30,Debit Card,4.8
+ORD-10901,04-01-2023,Customer_902,Ahmedabad,Books,Academic,Academic Item,459.03,1,20,DC,4.9
+ORD-10672,08-03-2024,Customer_673,Mumbai,Books,Academic,Academic Item,750.99,1,20,UPI,2.0
+ORD-10258,06-10-2024,Customer_259,Delhi,Groceries,Snacks,Snacks Item,255.78,2,15,Cash,1.3
+ORD-11544,06-12-2023,Customer_1545,Pune,Sports,Bikes,Bikes Item,9789.09,1,0,DC,3.7
+ORD-10844,26-03-2023,Customer_845,Mumbai,Electronics,Phones,Phone Pro,110297.3,1,30,DC,2.1
+ORD-10867,29-11-2024,,Lucknow,Clothing,Pants,Pants Item,3934.85,3,20,DC,2.0
+ORD-11255,28-07-2023,Customer_1256,Hyderabad,Furniture,Sofas,Sofas Item,67613.39,1,0,,3.7
+ORD-10138,26-03-2024,Customer_139,Kolkata,Furniture,Sofas,Sofas Item,30552.78,4,0,Cash,3.3
+ORD-10893,25-06-2024,Customer_894,Delhi,Furniture,Tables,Tables Item,33762.6,9,10,Cash,1.2
+ORD-11885,2023/07/29,Customer_1886,,Electronics,Tablets,Tablet Pro,64443.11,1,0,Credit Card,2.2
+ORD-10549,2024/09/13,Customer_550,,Clothing,Shoes,Shoes Item,1815.14,1,25,Debit Card,1.5
+ORD-10319,16-10-2023,Customer_320,Mumbai,Groceries,Fruits,Fruits Item,442.93,18,20,Debit Card,2.4
+ORD-11565,20-01-2023,Customer_1566,,Furniture,Chairs,Chairs Item,22832.76,10,15,Cash,4.5
+ORD-11841,2023/02/03,Customer_1842,Chennai,Furniture,Beds,Beds Item,31991.91,1,15,Net Banking,3.2
+ORD-11853,06-10-2023,Customer_1854,Jaipur,Furniture,Sofas,Sofas Item,26253.18,5,0,Credit Card,3.0
+ORD-10558,10-08-2023,Customer_559,Kolkata,Sports,Bikes,Bikes Item,,6,5,,3.6
+ORD-10139,2023/10/15,Customer_140,Pune,Groceries,Snacks,Snacks Item,171.93,9,0,upi,2.5
+ORD-11779,08-08-2024,Customer_1780,Ahmedabad,Furniture,Beds,Beds Item,64609.95,5,20,,2.1
+ORD-10531,29-11-2023,Customer_532,Chennai,Furniture,Tables,Tables Item,34734.81,1,20,DC,4.4
+ORD-10224,18-02-2024,Customer_225,Delhi,Sports,Swimwear,Swimwear Item,7670.31,1,5,UPI,4.6
+ORD-10723,2024/02/04,Customer_724,Lucknow,Furniture,Sofas,Sofas Item,38997.62,1,25,Cash,
+ORD-11760,27-09-2024,Customer_1761,Delhi,Electronics,Laptops,Laptop Pro,51510.83,3,20,Net Banking,4.9
+ORD-10325,15-01-2023,Customer_326,Delhi,Groceries,Dairy,Dairy Item,164.24,1,0%,Net Banking,1.1
+ORD-11293,07-10-2024,Customer_1294,Ahmedabad,Groceries,Dairy,Dairy Item,346.44,1,0,Debit Card,1.8
+ORD-10714,18-02-2024,,,Clothing,Dresses,Dresses Item,1495.85,1,15,,2.7
+ORD-10846,22-06-2024,Customer_847,Delhi,Groceries,Beverages,Beverages Item,86.03,1,10,Net Banking,1.7
+ORD-10193,01-04-2024,Customer_194,Bengaluru,Furniture,Shelves,Shelves Item,15139.73,2,30,Cash,3.7
+ORD-10573,18-10-2023,Customer_574,Ahmedabad,Electronics,Headphones,Headphone Pro,50082.8,2,30,Debit Card,1.0
+ORD-10946,01-10-2024,Customer_947,Delhi,Electronics,Tablets,Tablet Pro,32233.11,3,20,Credit Card,1.0
+ORD-10503,03-07-2024,Customer_504,Lucknow,Furniture,Shelves,Shelves Item,8860.93,7,0,Cash,3.0
+ORD-11202,02-04-2023,Customer_1203,Kolkata,Groceries,Vegetables,Vegetables Item,,3,0,Credit Card,1.5
+ORD-11193,23-09-2023,Customer_1194,Mumbai,Furniture,Beds,Beds Item,64529.82,1,0,UPI,4.3
+ORD-11833,04-01-2023,Customer_1834,Delhi,Groceries,Vegetables,Vegetables Item,274.95,1,20,Credit Card,3.2
+ORD-10003,16-06-2023,Customer_4,Kolkata,Furniture,Sofas,Sofas Item,38160.99,5,5,UPI,1.8
+ORD-11179,19-06-2024,Customer_1180,Delhi,Electronics,Phones,Phone Pro,36164.24,3,0,UPI,1.3
+ORD-10467,05-10-2024,Customer_468,Lucknow,Clothing,Dresses,Dresses Item,3109.46,9,0,UPI,2.9
+ORD-10005,20-08-2024,Customer_6,Pune,Sports,Bikes,Bikes Item,6021.18,1,5,UPI,2.2
+ORD-11818,28-05-2024,Customer_1819,Mumbai,Sports,Yoga Mats,Yoga Mats Item,15857.87,3,0,Cash,1.8
+ORD-10547,06-12-2023,Customer_548,Pune,Clothing,Shirts,Shirts Item,3796.34,1,0,,4.9
+ORD-10228,2024/11/20,Customer_229,Delhi,Electronics,Headphones,Headphone Pro,47495.0,2,0,Net Banking,3.1
+ORD-10542,05-08-2024,Customer_543,Pune,Electronics,Phones,Phone Pro,33405.33,1,0,Debit Card,1.0
+ORD-10242,01-05-2023,Customer_243,Delhi,Sports,Swimwear,Swimwear Item,9666.37,3,0,,1.6
+ORD-10898,2024/06/22,,Jaipur,Sports,Bikes,Bikes Item,6474.13,7,30,Credit Card,3.8
+ORD-11163,22-05-2024,Customer_1164,Chennai,Groceries,Fruits,Fruits Item,139.74,5,0,Debit Card,4.9
+ORD-11221,02-03-2023,Customer_1222,Bangalore,Sports,Bikes,Bikes Item,4854.12,1,20,Cash,1.8
+ORD-11114,13-08-2023,,Pune,Electronics,Phones,Phone Pro,,1,20,Cash,
+ORD-10842,2024/03/05,Customer_843,Ahmedabad,Books,Academic,Academic Item,411.65,1,10,UPI,4.8
+ORD-11454,12-06-2023,Customer_1455,Pune,Groceries,Vegetables,Vegetables Item,486.43,1,30,Net Banking,2.8
+ORD-11602,25-06-2023,Customer_1603,Pune,Electronics,Tablets,Tablet Pro,64733.07,1,25,Net Banking,3.4
+ORD-10378,2024/12/02,Customer_379,Lucknow,Furniture,Shelves,Shelves Item,28684.51,4,25,Net Banking,2.9
+ORD-10661,01-08-2024,Customer_662,Kolkata,Groceries,Vegetables,Vegetables Item,284.43,4,5,Cash,3.7
+ORD-11240,11-01-2023,Customer_1241,Mumbai,Books,Comics,Comics Item,685.63,5,15,Net Banking,3.2
+ORD-10314,06-02-2024,Customer_315,,Groceries,Dairy,Dairy Item,236.81,2,15,UPI,4.2
+ORD-10691,08-01-2024,Customer_692,Lucknow,Electronics,Tablets,Tablet Pro,39364.25,10,20,Net Banking,2.3
+ORD-11542,17-06-2024,Customer_1543,Ahmedabad,Electronics,Tablets,Tablet Pro,32877.18,2,5,UPI,4.9
+ORD-10424,06-01-2023,Customer_425,Jaipur,Groceries,Beverages,Beverages Item,550.63,1,5,UPI,1.7
+ORD-10594,24-05-2023,Customer_595,Ahmedabad,Furniture,Chairs,Chairs Item,66712.32,1,5,upi,2.4
+ORD-10241,02-09-2024,Customer_242,Ahmedabad,Groceries,Snacks,Snacks Item,277.35,8,5,,3.3
+ORD-10622,28-09-2024,,Mumbai,Furniture,Sofas,Sofas Item,26271.73,4,15,Debit Card,
+ORD-11200,11-01-2024,,Kolkata,Books,Children,Children Item,585.81,4,30,Cash,2.1
+ORD-11481,2024/06/06,Customer_1482,Jaipur,Furniture,Shelves,Shelves Item,10607.31,9,5,Credit Card,
+ORD-10227,24-10-2024,Customer_228,Delhi,Books,Academic,Academic Item,918.91,2,0,Debit Card,2.3
+ORD-11742,18-02-2024,Customer_1743,Jaipur,Clothing,Dresses,Dresses Item,3270.39,2,0,Credit Card,4.6
+ORD-11828,15-11-2023,Customer_1829,Bangalore,Furniture,Tables,Tables Item,19181.02,4,15,Cash,4.4
+ORD-11964,09-02-2023,Customer_1965,,Electronics,Phones,Phone Pro,33911.5,1,0,DC,4.7
+ORD-10066,18-03-2024,Customer_67,Delhi,Electronics,Phones,Phone Pro,25703.29,10,0,UPI,2.6
+ORD-10024,21-10-2023,Customer_25,Hyderabad,Electronics,Tablets,Tablet Pro,60198.01,6,15,Cash,2.9
+ORD-10144,12-06-2024,Customer_145,Bengaluru,Clothing,Pants,Pants Item,5474.67,1,0,Net Banking,3.5
+ORD-10536,20-03-2023,Customer_537,Ahmedabad,Groceries,Dairy,Dairy Item,186.07,3,0,UPI,2.8
+ORD-10811,04-11-2023,Customer_812,Bangalore,Clothing,Pants,Pants Item,1499.52,1,0,,3.7
+ORD-11317,30-11-2024,Customer_1318,Mumbai,Clothing,Dresses,Dresses Item,5579.6,1,0,UPI,3.5
+ORD-10085,13-04-2024,Customer_86,,Books,Children,Children Item,555.21,1,25,Credit Card,3.2
+ORD-11364,01-11-2023,Customer_1365,Delhi,Sports,Balls,Balls Item,14409.79,1,25,UPI,3.1
+ORD-11817,08-07-2024,Customer_1818,Delhi,Furniture,Chairs,Chairs Item,29481.26,1,25%,Net Banking,5.0
+ORD-11417,06-04-2023,,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,5029.5,1,15,Debit Card,
+ORD-11852,20-06-2024,Customer_1853,Kolkata,Electronics,Phones,Phone Pro,55377.32,2,25,Net Banking,2.6
+ORD-11865,06-02-2023,Customer_1866,Jaipur,Electronics,Headphones,Headphone Pro,32513.62,1,5,Net Banking,4.0
+ORD-11406,01-08-2023,Customer_1407,Bengaluru,Clothing,Shirts,Shirts Item,985.55,1,20,UPI,3.6
+ORD-11915,18-05-2023,Customer_1916,Pune,Sports,Bikes,Bikes Item,2540.91,5,0,Net Banking,1.9
+ORD-10362,20-05-2024,,,Sports,Yoga Mats,Yoga Mats Item,5747.05,4,5,Cash,1.1
+ORD-11651,01-01-2024,Customer_1652,Kolkata,Groceries,Fruits,Fruits Item,779.61,2,20,Net Banking,4.5
+ORD-11182,27-06-2024,Customer_1183,Kolkata,Clothing,Shirts,Shirts Item,1334.72,1,0,Net Banking,2.4
+ORD-11026,12-07-2024,Customer_1027,Pune,Furniture,Sofas,Sofas Item,33565.29,4,20,Credit Card,2.1
+ORD-11030,16-12-2024,Customer_1031,Delhi,Groceries,Dairy,Dairy Item,327.76,1,0,Debit Card,3.6
+ORD-11247,16-08-2023,Customer_1248,Jaipur,Electronics,Tablets,Tablet Pro,97736.57,4,30,Net Banking,1.9
+ORD-11387,11-05-2023,,Lucknow,Clothing,Shirts,Shirts Item,3058.85,1,0,Credit Card,2.2
+ORD-11100,04-10-2024,Customer_1101,Hyderabad,Furniture,Tables,Tables Item,78845.22,1,0,Cash,3.2
+ORD-10665,29-04-2024,Customer_666,Hyderabad,Books,Academic,Academic Item,588.49,11,15,UPI,1.4
+ORD-10364,18-08-2024,Customer_365,Mumbai,Groceries,Vegetables,Vegetables Item,568.75,3,15,Debit Card,2.8
+ORD-10077,31-05-2024,Customer_78,Bangalore,Groceries,Fruits,Fruits Item,280.77,1,5,Credit Card,3.1
+ORD-10027,15-07-2024,Customer_28,Jaipur,Sports,Bikes,Bikes Item,16398.12,2,25,Debit Card,2.7
+ORD-11472,16-07-2024,,Bengaluru,Electronics,Laptops,Laptop Pro,-45603.11,1,0,Cash,3.0
+ORD-10525,12-04-2023,Customer_526,Delhi,Clothing,Jackets,Jackets Item,2368.31,5,15,Net Banking,3.9
+ORD-11882,28-07-2023,Customer_1883,,Books,Non-Fiction,Non-Fiction Item,1128.38,1,20,Cash,1.3
+ORD-10055,24-08-2023,Customer_56,Ahmedabad,Furniture,Sofas,Sofas Item,49982.25,1,5,UPI,4.6
+ORD-10638,29-07-2024,Customer_639,Kolkata,Furniture,Chairs,Chairs Item,72919.71,1,15,UPI,4.5
+ORD-10302,04-01-2024,Customer_303,Bombay,Books,Children,Children Item,602.17,1,10,Credit Card,3.2
+ORD-10718,09-10-2024,,Bombay,Electronics,Headphones,Headphone Pro,65111.74,3,0,Debit Card,2.7
+ORD-10624,2023/10/28,Customer_625,Hyderabad,Clothing,Shoes,Shoes Item,1918.57,1,5,UPI,2.3
+ORD-10007,16-10-2024,Customer_8,Lucknow,Books,Comics,Comics Item,229662.42,1,5,Net Banking,4.1
+ORD-10803,17-01-2023,Customer_804,Bombay,Clothing,Shirts,Shirts Item,4916.64,9,0,UPI,3.8
+ORD-11049,2024/04/25,Customer_1050,Chennai,Books,Fiction,Fiction Item,632.51,3,0,Cash,2.6
+ORD-10336,2023/02/07,Customer_337,,Furniture,Chairs,Chairs Item,28776.47,2,15,Credit Card,3.3
+ORD-10047,17-04-2024,Customer_48,Delhi,Clothing,Shirts,Shirts Item,7923.14,1,25,Debit Card,1.7
+ORD-11518,18-12-2023,Customer_1519,Hyderabad,Groceries,Dairy,Dairy Item,348.5,2,15,Net Banking,1.8
+ORD-10106,23-12-2024,Customer_107,Bangalore,Furniture,Chairs,Chairs Item,28720.94,1,5,Net Banking,3.3
+ORD-10349,30-01-2024,Customer_350,Kolkata,Books,Fiction,Fiction Item,805.44,2,0,Net Banking,4.0
+ORD-11079,29-04-2023,Customer_1080,Ahmedabad,Groceries,Vegetables,Vegetables Item,330.43,1,20,Credit Card,2.2
+ORD-10238,07-01-2023,Customer_239,Lucknow,Furniture,Shelves,Shelves Item,10683.88,1,25,Debit Card,4.8
+ORD-10213,14-10-2024,Customer_214,Chennai,Sports,Swimwear,Swimwear Item,5695.65,4,30,Net Banking,3.4
+ORD-11283,2023/09/02,Customer_1284,Lucknow,Clothing,Shirts,Shirts Item,3175.26,2,30,UPI,1.7
+ORD-11211,28-05-2023,Customer_1212,Jaipur,Books,Non-Fiction,Non-Fiction Item,522.56,1,5,Credit Card,1.2
+ORD-10793,26-05-2024,Customer_794,Pune,Groceries,Vegetables,Vegetables Item,280.58,1,25,UPI,3.0
+ORD-11096,2023/02/27,Customer_1097,Delhi,Groceries,Vegetables,Vegetables Item,418.39,1,5,Debit Card,2.3
+ORD-11361,2023/04/05,Customer_1362,Kolkata,Groceries,Snacks,Snacks Item,199.11,1,20,Debit Card,3.3
+ORD-11914,20-02-2023,Customer_1915,Mumbai,Electronics,Headphones,Headphone Pro,69383.56,2,0%,Debit Card,
+ORD-11621,2023/12/16,,Pune,Clothing,Dresses,Dresses Item,3089.63,1,0,UPI,3.8
+ORD-11861,30-08-2023,Customer_1862,Mumbai,Sports,Balls,Balls Item,2867.56,1,0,Cash,4.9
+ORD-10523,07-11-2024,Customer_524,Kolkata,Electronics,Phones,Phone Pro,72726.04,2,10,Debit Card,2.7
+ORD-10232,2023/04/13,Customer_233,Chennai,Books,Non-Fiction,Non-Fiction Item,794.13,1,0,Net Banking,4.3
+ORD-10644,08-04-2024,Customer_645,Hyderabad,Books,Fiction,Fiction Item,835.11,1,0,Net Banking,3.9
+ORD-11546,03-10-2023,Customer_1547,Chennai,Clothing,Jackets,Jackets Item,12814.64,1,15,Net Banking,3.1
+ORD-10533,29-01-2024,Customer_534,Bombay,Electronics,Headphones,Headphone Pro,25147.09,4,0,,2.9
+ORD-11547,17-12-2024,Customer_1548,Ahmedabad,Clothing,Shoes,Shoes Item,1511.06,1,10,Cash,4.2
+ORD-10603,18-09-2024,Customer_604,Chennai,Electronics,Phones,Phone Pro,46631.31,9,0,Credit Card,1.3
+ORD-11239,25-06-2024,Customer_1240,Bangalore,Furniture,Chairs,Chairs Item,10156.27,5,25,Cash,1.8
+ORD-11074,2023/10/21,Customer_1075,Pune,Electronics,Cameras,Camera Pro,36177.83,1,25,Debit Card,1.8
+ORD-11336,11-05-2023,Customer_1337,Delhi,Electronics,Tablets,Tablet Pro,37620.5,2,25,Net Banking,2.9
+ORD-10060,03-02-2023,Customer_61,Kolkata,Furniture,Sofas,Sofas Item,30103.24,1,25,Debit Card,1.6
+ORD-11943,30-08-2024,Customer_1944,Bangalore,Books,Non-Fiction,Non-Fiction Item,582.3,2,20,Cash,3.8
+ORD-10092,11-01-2024,Customer_93,Pune,Clothing,Shoes,Shoes Item,962.7,4,10,UPI,2.1
+ORD-10666,17-06-2023,Customer_667,Lucknow,Sports,Gym Equipment,Gym Equipment Item,5815.25,4,10,Debit Card,4.7
+ORD-10280,11-01-2024,Customer_281,Ahmedabad,Clothing,Dresses,Dresses Item,3090.89,3,5,DC,2.0
+ORD-11690,01-02-2023,Customer_1691,Chennai,Books,Academic,Academic Item,764.99,1,15,Debit Card,4.1
+ORD-10359,08-06-2024,Customer_360,Pune,Books,Fiction,Fiction Item,688.69,1,25,DC,3.3
+ORD-11662,30-01-2023,Customer_1663,Bengaluru,Electronics,Laptops,Laptop Pro,38757.13,1,20%,Debit Card,3.3
+ORD-11582,2023/07/16,Customer_1583,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,6081.04,1,0,Credit Card,2.9
+ORD-10847,08-04-2024,Customer_848,Kolkata,Clothing,Jackets,Jackets Item,5704.62,1,10,Net Banking,1.8
+ORD-11962,09-01-2023,Customer_1963,Bengaluru,Furniture,Beds,Beds Item,37068.69,1,25,Credit Card,2.4
+ORD-10110,21-02-2024,Customer_111,Jaipur,Sports,Balls,Balls Item,8746.42,1,5%,Cash,2.3
+ORD-10042,08-11-2024,Customer_43,Hyderabad,Groceries,Beverages,Beverages Item,236.16,1,0,Cash,3.0
+ORD-10125,07-12-2023,Customer_126,Chennai,Furniture,Tables,Tables Item,14168.23,4,5,Credit Card,4.2
+ORD-10204,19-02-2023,Customer_205,Delhi,Electronics,Cameras,Camera Pro,30053.85,1,0,CC,3.7
+ORD-10052,30-03-2024,,Bangalore,Books,Fiction,Fiction Item,422.47,7,0,UPI,4.5
+ORD-10545,04-10-2023,Customer_546,Delhi,Furniture,Tables,Tables Item,15995.21,3,0,CC,1.7
+ORD-10068,27-01-2023,Customer_69,Ahmedabad,Books,Children,Children Item,,2,0%,UPI,3.0
+ORD-11281,2023/10/05,Customer_1282,Ahmedabad,Furniture,Sofas,Sofas Item,16266.92,3,15,Cash,3.8
+ORD-11586,10-04-2024,Customer_1587,,Books,Children,Children Item,1203.92,6,25,Credit Card,1.3
+ORD-10183,2024/05/09,Customer_184,Mumbai,Sports,Swimwear,Swimwear Item,8458.22,1,0,Cash,2.1
+ORD-10137,21-06-2023,Customer_138,Pune,Clothing,Shirts,Shirts Item,1605.27,0,20,UPI,1.5
+ORD-10899,2024/09/18,Customer_900,Lucknow,Electronics,Phones,Phone Pro,98394.22,3,15,Cash,4.4
+ORD-10796,07-10-2023,,Chennai,Sports,Swimwear,Swimwear Item,5468.97,1,25,CC,2.1
+ORD-10132,01-05-2024,Customer_133,Chennai,Clothing,Shoes,Shoes Item,182863.25,5,0,Credit Card,4.8
+ORD-10080,08-02-2023,Customer_81,Kolkata,Sports,Swimwear,Swimwear Item,9832.23,6,0,Net Banking,4.7
+ORD-11521,11-03-2024,Customer_1522,Delhi,Furniture,Beds,Beds Item,24833.02,9,20,Net Banking,2.7
+ORD-11829,20-12-2024,Customer_1830,Chennai,Furniture,Tables,Tables Item,34965.49,1,30,Net Banking,4.8
+ORD-10541,2023/02/27,Customer_542,,Clothing,Pants,Pants Item,1818.21,2,0,Credit Card,3.7
+ORD-11717,07-01-2024,Customer_1718,Lucknow,Books,Fiction,Fiction Item,363.12,1,20%,UPI,2.3
+ORD-10983,2023/12/31,Customer_984,Ahmedabad,Clothing,Pants,Pants Item,4194.55,1,20,,1.1
+ORD-10165,12-09-2023,Customer_166,Pune,Clothing,Dresses,Dresses Item,2740.99,6,10,UPI,2.6
+ORD-10248,2024/06/12,Customer_249,Hyderabad,Sports,Swimwear,Swimwear Item,4581.82,2,0,Net Banking,4.7
+ORD-10446,28-03-2024,,Bombay,Clothing,Shirts,Shirts Item,4803.26,4,20,UPI,4.0
+ORD-11178,11-03-2024,Customer_1179,,Electronics,Cameras,Camera Pro,24779.34,2,20,UPI,4.8
+ORD-10858,07-06-2024,Customer_859,Delhi,Sports,Bikes,Bikes Item,4067.16,1,10,Cash,4.4
+ORD-11873,12-05-2024,Customer_1874,Bangalore,Sports,Balls,Balls Item,4199.56,1,30,Debit Card,5.0
+ORD-10097,29-05-2024,Customer_98,Bengaluru,Sports,Gym Equipment,Gym Equipment Item,9305.81,9,0,Net Banking,4.0
+ORD-10510,18-07-2024,Customer_511,Ahmedabad,Books,Children,Children Item,617.23,2,25,Cash,4.1
+ORD-10737,20-12-2024,Customer_738,Hyderabad,Clothing,Dresses,Dresses Item,2286.04,1,0,Net Banking,4.6
+ORD-11286,2023/04/05,Customer_1287,Hyderabad,Clothing,Shirts,Shirts Item,2579.53,2,20,Debit Card,3.2
+ORD-10102,27-11-2024,Customer_103,Ahmedabad,Groceries,Beverages,Beverages Item,229.15,1,0,Credit Card,3.5
+ORD-10434,22-09-2023,Customer_435,Pune,Furniture,Sofas,Sofas Item,45249.33,1,0,Credit Card,3.7
+ORD-10074,30-08-2023,Customer_75,Delhi,Books,Non-Fiction,Non-Fiction Item,499.94,1,10,Debit Card,3.2
+ORD-11838,19-04-2024,Customer_1839,Chennai,Furniture,Shelves,Shelves Item,17507.96,2,25%,,
+ORD-11231,17-04-2024,Customer_1232,Bangalore,Furniture,Shelves,Shelves Item,17847.78,3,25,UPI,4.3
+ORD-10918,22-07-2024,Customer_919,Delhi,Groceries,Fruits,Fruits Item,189.82,1,25,Cash,4.1
+ORD-11754,30-07-2023,Customer_1755,Bengaluru,Electronics,Laptops,Laptop Pro,36686.81,4,5,Credit Card,1.6
+ORD-11713,23-12-2023,Customer_1714,Chennai,Electronics,Laptops,Laptop Pro,38893.94,7,25,Net Banking,3.6
+ORD-11660,27-11-2024,Customer_1661,Lucknow,Sports,Gym Equipment,Gym Equipment Item,3853.04,2,25,Cash,2.3
+ORD-10762,10-06-2023,Customer_763,Pune,Groceries,Beverages,Beverages Item,235.57,5,20,Net Banking,2.8
+ORD-10989,16-11-2023,Customer_990,Delhi,Furniture,Shelves,Shelves Item,10156.71,3,15,UPI,1.7
+ORD-10388,30-08-2023,Customer_389,Pune,Books,Academic,Academic Item,1325.38,2,0,DC,1.0
+ORD-10235,26-08-2024,Customer_236,Chennai,Furniture,Tables,Tables Item,15938.14,1,25,Debit Card,
+ORD-11545,03-08-2023,Customer_1546,Mumbai,Clothing,Dresses,Dresses Item,5464.17,2,30,Cash,3.4
+ORD-10267,24-03-2024,Customer_268,Mumbai,Groceries,Vegetables,Vegetables Item,332.08,1,0,Debit Card,2.0
+ORD-11335,08-12-2024,Customer_1336,Jaipur,Groceries,Dairy,Dairy Item,173.85,1,25,Credit Card,2.5
+ORD-10117,12-04-2024,Customer_118,Ahmedabad,Sports,Bikes,Bikes Item,8059.18,1,30,Credit Card,4.7
+ORD-11646,24-08-2023,Customer_1647,Hyderabad,Electronics,Cameras,Camera Pro,18354.21,0,0,Net Banking,4.1
+ORD-10673,03-06-2023,Customer_674,Mumbai,Furniture,Chairs,Chairs Item,65182.33,1,10,UPI,2.9
+ORD-10249,2023/04/03,Customer_250,Lucknow,Books,Fiction,Fiction Item,273.23,1,30,UPI,2.4
+ORD-11489,07-09-2024,Customer_1490,Kolkata,Furniture,Tables,Tables Item,33067.49,1,15,UPI,3.5
+ORD-10697,25-11-2024,Customer_698,Lucknow,Groceries,Dairy,Dairy Item,,2,10,Net Banking,2.4
+ORD-10094,06-01-2024,Customer_95,Lucknow,Books,Non-Fiction,Non-Fiction Item,804.52,1,0,Debit Card,1.7
+ORD-10033,11-02-2024,Customer_34,Hyderabad,Sports,Bikes,Bikes Item,8957.79,6,5,Credit Card,3.2
+ORD-11501,05-07-2024,Customer_1502,Ahmedabad,Books,Children,Children Item,561.13,7,5,Debit Card,1.6
+ORD-11710,27-03-2023,Customer_1711,Pune,Books,Comics,Comics Item,380980.51,1,0,Credit Card,2.4
+ORD-10448,10-07-2023,,Hyderabad,Sports,Bikes,Bikes Item,7050.65,2,0,Debit Card,1.0
+ORD-10716,03-11-2024,Customer_717,Lucknow,Clothing,Dresses,Dresses Item,2014.15,1,0,UPI,3.2
+ORD-11498,27-02-2023,Customer_1499,Lucknow,Books,Children,Children Item,311.02,1,20,Debit Card,1.3
+ORD-11556,13-04-2023,Customer_1557,Ahmedabad,Sports,Swimwear,Swimwear Item,5953.69,1,0,Net Banking,3.0
+ORD-10000,26-01-2023,Customer_1,Chennai,Books,Fiction,Fiction Item,801.2,3,5,DC,3.4
+ORD-11587,2023/01/01,Customer_1588,Chennai,Groceries,Fruits,Fruits Item,232.41,2,10,Net Banking,4.7
+ORD-11101,21-02-2023,Customer_1102,Delhi,Books,Children,Children Item,577.22,1,0,Cash,3.6
+ORD-11108,2024/03/17,Customer_1109,Pune,Clothing,Shirts,Shirts Item,2031.86,3,15,,1.9
+ORD-11811,18-01-2023,Customer_1812,Jaipur,Sports,Yoga Mats,Yoga Mats Item,6004.39,3,20,CC,2.7
+ORD-10082,11-09-2024,Customer_83,Bangalore,Clothing,Pants,Pants Item,3525.44,3,0,UPI,4.2
+ORD-11319,06-08-2023,Customer_1320,Lucknow,Groceries,Vegetables,Vegetables Item,345.7,1,0,Cash,4.5
+ORD-10676,08-06-2024,Customer_677,,Electronics,Headphones,Headphone Pro,64491.29,6,10,UPI,1.7
+ORD-11487,05-08-2023,Customer_1488,Lucknow,Electronics,Cameras,Camera Pro,51170.16,7,0,Net Banking,4.5
+ORD-11046,2023/05/15,Customer_1047,Lucknow,Groceries,Vegetables,Vegetables Item,315.48,2,0,CC,3.5
+ORD-10770,10-12-2023,Customer_771,Kolkata,Groceries,Snacks,Snacks Item,418.74,1,20,Net Banking,1.1
+ORD-11245,27-06-2023,Customer_1246,Hyderabad,Groceries,Snacks,Snacks Item,,2,20,Net Banking,3.4
+ORD-11592,21-01-2024,Customer_1593,Hyderabad,Furniture,Tables,Tables Item,35017.29,4,25,Cash,1.3
+ORD-11619,2023/02/21,Customer_1620,Bengaluru,Books,Non-Fiction,Non-Fiction Item,576.77,8,20,Debit Card,2.4
+ORD-11664,20-08-2024,Customer_1665,Chennai,Clothing,Jackets,Jackets Item,4731.54,2,15,Net Banking,1.4
+ORD-10404,22-01-2023,Customer_405,Hyderabad,Furniture,Chairs,Chairs Item,26498.77,1,20,Debit Card,3.7
+ORD-11771,29-07-2023,Customer_1772,Chennai,Books,Academic,Academic Item,748.32,3,25,UPI,2.6
+ORD-11330,01-10-2024,Customer_1331,Mumbai,Sports,Swimwear,Swimwear Item,23673.72,1,5,Cash,3.5
+ORD-11615,01-09-2024,Customer_1616,Mumbai,Groceries,Vegetables,Vegetables Item,271.18,1,0,DC,2.9
+ORD-10104,06-12-2023,Customer_105,Delhi,Electronics,Tablets,Tablet Pro,82435.24,2,10,Cash,
+ORD-10688,08-05-2023,Customer_689,Delhi,Furniture,Beds,Beds Item,26573.06,3,10,Debit Card,1.3
+ORD-10797,05-05-2024,Customer_798,Hyderabad,Groceries,Dairy,Dairy Item,223.37,5,0,UPI,2.3
+ORD-10826,25-08-2023,Customer_827,Pune,Clothing,Dresses,Dresses Item,2788.46,1,25%,Net Banking,2.5
+ORD-10062,29-05-2023,Customer_63,Bangalore,Electronics,Tablets,Tablet Pro,22103.25,3,10,Net Banking,1.9
+ORD-10852,05-08-2023,Customer_853,Bengaluru,Sports,Balls,Balls Item,9403.59,4,30,UPI,1.6
+ORD-11385,21-07-2024,Customer_1386,Chennai,Electronics,Phones,Phone Pro,63015.78,4,0,Cash,4.7
+ORD-10223,10-02-2023,Customer_224,Bangalore,Furniture,Tables,Tables Item,21201.22,1,0,upi,2.2
+ORD-10145,30-07-2023,Customer_146,Chennai,Electronics,Laptops,Laptop Pro,64780.96,2,0,Credit Card,4.6
+ORD-11088,22-08-2024,Customer_1089,,Groceries,Snacks,Snacks Item,249.73,1,0,Debit Card,4.3
+ORD-10373,03-07-2023,Customer_374,Mumbai,Furniture,Sofas,Sofas Item,29363.91,1,0,Cash,1.1
+ORD-11456,2023/05/26,Customer_1457,Ahmedabad,Clothing,Jackets,Jackets Item,,1,10,UPI,4.9
+ORD-11142,24-02-2024,Customer_1143,Lucknow,Sports,Swimwear,Swimwear Item,7930.79,1,10,UPI,2.9
+ORD-11874,11-12-2023,Customer_1875,Kolkata,Books,Fiction,Fiction Item,838.55,2,0,Net Banking,2.2
+ORD-11788,21-11-2024,Customer_1789,Bangalore,Clothing,Jackets,Jackets Item,1534.94,1,15,,1.1
+ORD-11641,27-09-2023,Customer_1642,Delhi,Sports,Gym Equipment,Gym Equipment Item,3083.97,1,5,Net Banking,
+ORD-11301,03-09-2023,Customer_1302,Bangalore,Clothing,Dresses,Dresses Item,2439.38,1,25,Cash,3.6
+ORD-10009,16-11-2023,Customer_10,Pune,Books,Non-Fiction,Non-Fiction Item,,862,25,UPI,1.7
+ORD-10449,23-08-2024,Customer_450,Bengaluru,Electronics,Cameras,Camera Pro,42698.53,1,5,Credit Card,2.5
+ORD-10708,13-08-2024,Customer_709,Bangalore,Sports,Yoga Mats,Yoga Mats Item,7117.24,1,0,,2.4
+ORD-10255,13-01-2023,Customer_256,Hyderabad,Books,Fiction,Fiction Item,359.42,2,0,Cash,3.4
+ORD-10882,01-03-2024,Customer_883,Delhi,Electronics,Laptops,Laptop Pro,31164.71,1,5,Cash,4.1
+ORD-10389,07-01-2024,,Jaipur,Groceries,Vegetables,Vegetables Item,403.17,1,10,UPI,3.1
+ORD-10908,19-08-2024,Customer_909,Bangalore,Furniture,Sofas,Sofas Item,26091.98,3,20,Cash,4.5
+ORD-10924,28-04-2023,Customer_925,Lucknow,Sports,Balls,Balls Item,4693.92,1,30,,4.9
+ORD-11746,07-10-2024,Customer_1747,,Clothing,Jackets,Jackets Item,895.58,12,10,Net Banking,2.2
+ORD-11262,06-09-2024,Customer_1263,Pune,Books,Fiction,Fiction Item,751.12,1,0,Credit Card,1.0
+ORD-10460,12-06-2024,Customer_461,Ahmedabad,Furniture,Tables,Tables Item,17834.13,1,25,Net Banking,2.0
+ORD-11959,09-02-2023,Customer_1960,Chennai,Furniture,Tables,Tables Item,25715.12,3,0,UPI,4.5
+ORD-11743,21-05-2024,Customer_1744,Kolkata,Groceries,Dairy,Dairy Item,194.75,1,15,Net Banking,3.6
+ORD-11168,10-11-2023,Customer_1169,Hyderabad,Furniture,Sofas,Sofas Item,24810.79,1,0,Cash,2.5
+ORD-10958,05-07-2023,Customer_959,Mumbai,Electronics,Laptops,Laptop Pro,68570.7,1,0,CC,2.5
+ORD-10501,30-10-2024,Customer_502,Pune,Sports,Balls,Balls Item,3906.07,2,25%,CC,2.2
+ORD-10739,06-08-2024,Customer_740,Chennai,Electronics,Tablets,Tablet Pro,48240.43,9,25,Credit Card,2.6
+ORD-11898,14-02-2023,Customer_1899,Mumbai,Books,Academic,Academic Item,414.35,1,0,UPI,1.2
+ORD-10868,19-02-2024,Customer_869,Ahmedabad,Groceries,Vegetables,Vegetables Item,261.86,558,10,Cash,1.2
+ORD-10731,2024/04/01,Customer_732,Mumbai,Clothing,Dresses,Dresses Item,1970.58,3,25,UPI,1.6
+ORD-10539,2024/01/28,Customer_540,Pune,Books,Non-Fiction,Non-Fiction Item,461.69,3,25,Net Banking,3.5
+ORD-11201,29-01-2024,Customer_1202,Ahmedabad,Sports,Gym Equipment,Gym Equipment Item,10156.12,13,30,Cash,1.1
+ORD-10697,25-11-2024,Customer_698,Lucknow,Groceries,Dairy,Dairy Item,,1,10,Net Banking,2.4
+ORD-11427,2023/04/29,Customer_1428,Delhi,Furniture,Beds,Beds Item,48072.19,2,10,Net Banking,3.4
+ORD-11786,12-01-2024,Customer_1787,Delhi,Books,Academic,Academic Item,771.74,6,15,DC,2.6
+ORD-11145,31-07-2023,Customer_1146,Pune,Electronics,Tablets,Tablet Pro,85788.03,4,0,Cash,1.2
+ORD-11031,2023/11/24,Customer_1032,Delhi,Electronics,Phones,Phone Pro,20242.97,5,5,UPI,4.1
+ORD-10372,26-03-2023,Customer_373,Kolkata,Books,Fiction,Fiction Item,610.92,6,0,Cash,1.9
+ORD-10667,2024/02/10,Customer_668,Bangalore,Groceries,Snacks,Snacks Item,248.49,1,0,Cash,4.4
+ORD-11564,25-10-2023,Customer_1565,Delhi,Books,Non-Fiction,Non-Fiction Item,422.92,4,15,Net Banking,4.9
+ORD-10357,2024/10/24,Customer_358,Chennai,Sports,Yoga Mats,Yoga Mats Item,16724.5,3,10,Cash,4.7
+ORD-10967,01-02-2023,Customer_968,Delhi,Clothing,Shoes,Shoes Item,5454.14,1,0,,1.6
+ORD-10783,08-01-2024,Customer_784,,Groceries,Vegetables,Vegetables Item,235.99,1,5,Cash,3.6
+ORD-10735,27-01-2023,Customer_736,Jaipur,Clothing,Dresses,Dresses Item,,4,5,Debit Card,2.8
+ORD-11035,02-03-2023,Customer_1036,Pune,Electronics,Phones,Phone Pro,18337.99,1,0%,Cash,4.6
+ORD-10970,22-08-2024,Customer_971,Delhi,Electronics,Tablets,Tablet Pro,23308.1,2,5,Net Banking,
+ORD-11563,01-11-2024,Customer_1564,Chennai,Clothing,Pants,Pants Item,1300.46,1,0,Cash,1.4
+ORD-11525,2023/08/20,Customer_1526,Lucknow,Books,Non-Fiction,Non-Fiction Item,528.24,11,5,Cash,2.0
+ORD-11562,04-09-2024,Customer_1563,Chennai,Groceries,Snacks,Snacks Item,769.43,2,15,Cash,2.3
+ORD-11810,26-02-2024,Customer_1811,Lucknow,Clothing,Shoes,Shoes Item,1997.25,1,0,Cash,4.7
+ORD-11573,05-12-2024,Customer_1574,Lucknow,Sports,Gym Equipment,Gym Equipment Item,31046.17,9,0,UPI,2.5
+ORD-11697,04-05-2024,,Mumbai,Books,Non-Fiction,Non-Fiction Item,668.76,1,15,Cash,1.4
+ORD-11252,01-02-2024,Customer_1253,Jaipur,Sports,Gym Equipment,Gym Equipment Item,11221.4,1,20,Debit Card,2.9
+ORD-11736,16-11-2023,Customer_1737,Bangalore,Furniture,Chairs,Chairs Item,30559.92,2,0,UPI,4.1
+ORD-11758,26-07-2024,Customer_1759,Pune,Books,Fiction,Fiction Item,312.25,1,5,Debit Card,2.8
+ORD-11236,26-08-2024,Customer_1237,Chennai,Furniture,Tables,Tables Item,40632.71,6,0,Debit Card,2.2
+ORD-10885,04-07-2023,Customer_886,,Electronics,Cameras,Camera Pro,40790.64,1,0,Debit Card,2.2
+ORD-10079,17-11-2024,Customer_80,,Groceries,Vegetables,Vegetables Item,344.15,1,20,Credit Card,2.2
+ORD-11172,05-05-2024,Customer_1173,Lucknow,Furniture,Sofas,Sofas Item,21165.73,1,30,Cash,2.2
+ORD-10814,2024/09/21,Customer_815,Lucknow,Clothing,Jackets,Jackets Item,1462.07,3,0,Cash,1.8
+ORD-11316,02-12-2023,Customer_1317,Kolkata,Furniture,Sofas,Sofas Item,,5,15,Cash,1.3
+ORD-10671,29-11-2024,Customer_672,Lucknow,Clothing,Jackets,Jackets Item,4561.04,6,25%,Credit Card,1.5
+ORD-11881,27-02-2023,Customer_1882,Kolkata,Furniture,Chairs,Chairs Item,33041.92,2,15,UPI,4.8
+ORD-10057,24-04-2024,Customer_58,Delhi,Groceries,Fruits,Fruits Item,384.37,3,5,Debit Card,4.6
+ORD-10133,03-08-2024,Customer_134,Pune,Sports,Balls,Balls Item,3759.99,12,15,Net Banking,4.0
+ORD-11140,26-01-2024,Customer_1141,Jaipur,Groceries,Dairy,Dairy Item,358.14,1,25,CC,1.4
+ORD-10933,30-08-2024,Customer_934,Pune,Furniture,Beds,Beds Item,22697.82,3,0,DC,2.1
+ORD-11727,26-08-2023,Customer_1728,Delhi,Electronics,Tablets,Tablet Pro,42153.59,1,0,Cash,1.8
+ORD-10823,07-08-2024,Customer_824,Ahmedabad,Clothing,Shirts,Shirts Item,-3794.88,1,25,UPI,1.1
+ORD-11214,28-12-2024,Customer_1215,Kolkata,Furniture,Beds,Beds Item,24865.45,2,10,UPI,2.6
+ORD-10504,18-11-2023,Customer_505,Delhi,Sports,Bikes,Bikes Item,7917.4,1,0,CC,4.5
+ORD-11820,06-09-2024,Customer_1821,Kolkata,Sports,Gym Equipment,Gym Equipment Item,3692.66,1,0,Debit Card,4.5
+ORD-10347,26-04-2024,Customer_348,Lucknow,Electronics,Phones,Phone Pro,100960.57,4,20,Credit Card,3.6
+ORD-10386,20-05-2023,Customer_387,Bombay,Clothing,Dresses,Dresses Item,1634.07,1,10,UPI,4.9
+ORD-11024,29-04-2023,Customer_1025,Pune,Groceries,Snacks,Snacks Item,262.04,1,30,Credit Card,1.3
+ORD-10894,05-03-2024,Customer_895,Bengaluru,Electronics,Laptops,Laptop Pro,55512.12,1,30,UPI,3.9
+ORD-10828,2024/12/25,,Bangalore,Clothing,Shirts,Shirts Item,2877.55,5,30,Credit Card,1.1
+ORD-11942,16-03-2023,Customer_1943,Mumbai,Electronics,Tablets,Tablet Pro,27778.43,1,25,Net Banking,4.9
+ORD-10475,15-09-2024,Customer_476,Ahmedabad,Groceries,Fruits,Fruits Item,,2,20,Cash,1.7
+ORD-11993,30-03-2024,Customer_1994,Lucknow,Electronics,Phones,Phone Pro,-61147.93,5,20,Net Banking,4.2
+ORD-11483,24-06-2023,Customer_1484,Bangalore,Sports,Bikes,Bikes Item,7144.08,8,0,Net Banking,1.6
+ORD-11431,01-04-2023,Customer_1432,Ahmedabad,Clothing,Pants,Pants Item,4496.25,3,10,,
+ORD-10652,03-08-2023,Customer_653,Bangalore,Sports,Bikes,Bikes Item,17044.65,3,5,Credit Card,3.5
+ORD-10172,17-01-2024,Customer_173,Delhi,Clothing,Jackets,Jackets Item,1130.74,1,10,Net Banking,4.9
+ORD-11149,05-05-2023,Customer_1150,Hyderabad,Groceries,Dairy,Dairy Item,149.54,1,0,Cash,2.4
+ORD-10038,17-10-2023,Customer_39,Delhi,Sports,Swimwear,Swimwear Item,7011.18,2,10,,3.8
+ORD-10713,2024/09/02,Customer_714,Hyderabad,Electronics,Phones,Phone Pro,46290.58,6,15,UPI,1.3
+ORD-10090,12-03-2024,Customer_91,Bangalore,Furniture,Shelves,Shelves Item,26599.24,2,15,Cash,3.5
+ORD-11988,09-03-2023,,Lucknow,Sports,Balls,Balls Item,6681.47,1,5,Cash,4.1
+ORD-11205,17-07-2024,Customer_1206,Delhi,Clothing,Dresses,Dresses Item,3528.08,1,0,Credit Card,1.6
+ORD-10875,07-12-2024,,Lucknow,Electronics,Tablets,Tablet Pro,63573.8,2,15,Cash,1.8
+ORD-11383,04-01-2023,Customer_1384,Pune,Electronics,Phones,Phone Pro,41149.3,5,30,Cash,3.3
+ORD-11939,09-05-2023,Customer_1940,Bengaluru,Groceries,Fruits,Fruits Item,1232.92,1,20,UPI,1.8
+ORD-11093,01-08-2023,Customer_1094,Kolkata,Electronics,Tablets,Tablet Pro,15295.22,6,0,Credit Card,2.5
+ORD-11155,2024/05/13,Customer_1156,Pune,Groceries,Vegetables,Vegetables Item,274.12,3,20,Debit Card,4.7
+ORD-11324,10-01-2024,Customer_1325,Delhi,Groceries,Beverages,Beverages Item,308792.89,1,0,UPI,1.9
+ORD-11620,19-02-2023,Customer_1621,Bangalore,Electronics,Headphones,Headphone Pro,39914.2,1,0,Debit Card,4.6
+ORD-10426,17-02-2024,Customer_427,Ahmedabad,Books,Children,Children Item,532.15,5,30,Net Banking,4.2
+ORD-10499,27-12-2024,Customer_500,Chennai,Sports,Gym Equipment,Gym Equipment Item,7042.15,1,0,Cash,2.2
+ORD-10338,14-08-2023,Customer_339,Delhi,Sports,Swimwear,Swimwear Item,5594.33,6,20%,Debit Card,4.8
+ORD-11188,04-01-2023,Customer_1189,Lucknow,Furniture,Beds,Beds Item,62524.79,9,20,Cash,1.9
+ORD-10028,04-06-2023,Customer_29,Hyderabad,Electronics,Laptops,Laptop Pro,41883.83,1,0,Cash,3.0
+ORD-11217,2024/08/05,Customer_1218,Lucknow,Clothing,Jackets,Jackets Item,1590.39,1,0,CC,3.2
+ORD-11357,13-09-2023,Customer_1358,Hyderabad,Furniture,Beds,Beds Item,21753.18,14,0,Net Banking,
+ORD-11868,10-07-2023,Customer_1869,Mumbai,Electronics,Laptops,Laptop Pro,37048.34,2,15%,Cash,1.3
+ORD-10945,21-12-2024,Customer_946,Bangalore,Groceries,Beverages,Beverages Item,238.29,7,10,UPI,2.7
+ORD-10169,31-08-2023,Customer_170,Chennai,Furniture,Tables,Tables Item,10791.15,7,15,UPI,2.4
+ORD-11879,22-03-2024,Customer_1880,Pune,Groceries,Fruits,Fruits Item,242.22,1,5,Debit Card,2.4
+ORD-11197,20-03-2023,Customer_1198,Hyderabad,Electronics,Phones,Phone Pro,73763.33,2,15%,Cash,
+ORD-11253,07-08-2024,Customer_1254,,Electronics,Tablets,Tablet Pro,39325.24,1,0,Debit Card,1.3
+ORD-11433,14-08-2023,Customer_1434,Kolkata,Sports,Balls,Balls Item,6799.08,3,30,UPI,3.5
+ORD-10912,2023/12/19,Customer_913,Pune,Groceries,Fruits,Fruits Item,367.76,3,0,Credit Card,
+ORD-10491,13-09-2024,Customer_492,Hyderabad,Furniture,Sofas,Sofas Item,25285.02,1,30,DC,
+ORD-10953,22-11-2024,Customer_954,Delhi,Clothing,Shirts,Shirts Item,5574.39,9,15,Debit Card,4.4
+ORD-11097,04-04-2023,Customer_1098,Jaipur,Sports,Gym Equipment,Gym Equipment Item,6327.43,1,0,Debit Card,4.0
+ORD-11032,29-03-2024,Customer_1033,,Furniture,Chairs,Chairs Item,18351.49,1,25,Debit Card,3.8
+ORD-10587,10-11-2024,Customer_588,Ahmedabad,Groceries,Beverages,Beverages Item,207.28,4,0,Cash,3.1
+ORD-10750,12-04-2023,Customer_751,Jaipur,Electronics,Laptops,Laptop Pro,150437.54,1,5%,DC,4.9
+ORD-10657,15-05-2023,,Delhi,Clothing,Pants,Pants Item,2930.4,1,0,Cash,4.3
+ORD-10234,27-09-2023,Customer_235,Delhi,Sports,Balls,Balls Item,6640.66,4,0,Credit Card,1.6
+ORD-10732,05-07-2024,Customer_733,Hyderabad,Groceries,Beverages,Beverages Item,205.15,2,10,UPI,4.9
+ORD-10752,2024/12/07,Customer_753,Bombay,Groceries,Snacks,Snacks Item,447.45,3,20,Cash,4.2
+ORD-11672,11-07-2024,,Kolkata,Groceries,Dairy,Dairy Item,,3,0,Debit Card,1.9
+ORD-11156,15-02-2023,Customer_1157,Pune,Furniture,Shelves,Shelves Item,29669.11,588,20,Cash,4.6
+ORD-11507,20-03-2023,Customer_1508,Lucknow,Books,Comics,Comics Item,705.75,1,20,Net Banking,1.9
+ORD-11460,26-08-2023,Customer_1461,Kolkata,Electronics,Cameras,Camera Pro,55909.13,1,0,Credit Card,4.3
+ORD-11667,30-08-2023,Customer_1668,Jaipur,Groceries,Snacks,Snacks Item,,0,0,DC,4.4
+ORD-10934,09-08-2024,Customer_935,Delhi,Clothing,Shoes,Shoes Item,3975.93,3,20,UPI,3.4
+ORD-11209,2024/11/11,Customer_1210,Mumbai,Clothing,Jackets,Jackets Item,6063.35,1,0,Debit Card,
+ORD-11065,28-01-2023,Customer_1066,Ahmedabad,Electronics,Headphones,Headphone Pro,88048.36,1,5,UPI,2.7
+ORD-10108,23-11-2024,Customer_109,Lucknow,Electronics,Cameras,Camera Pro,88622.41,1,20,Cash,3.2
+ORD-11581,28-06-2023,Customer_1582,Delhi,Electronics,Laptops,Laptop Pro,,1,0,Cash,1.9
+ORD-10568,01-05-2023,Customer_569,Kolkata,Sports,Gym Equipment,Gym Equipment Item,11076.43,3,25,,4.0
+ORD-11167,26-05-2023,Customer_1168,Bangalore,Furniture,Beds,Beds Item,13334.51,1,0,CC,4.3
+ORD-11174,02-10-2024,Customer_1175,Bangalore,Furniture,Shelves,Shelves Item,28597.19,2,15,Debit Card,1.1
+ORD-10890,09-10-2023,Customer_891,Lucknow,Books,Children,Children Item,463.59,2,20,Debit Card,3.6
+ORD-10947,01-07-2023,Customer_948,Bengaluru,Books,Academic,Academic Item,279.91,2,25,UPI,3.5
+ORD-11048,29-11-2024,Customer_1049,Mumbai,Clothing,Shirts,Shirts Item,2849.1,4,5,UPI,2.8
+ORD-11384,2023/05/24,Customer_1385,Hyderabad,Groceries,Vegetables,Vegetables Item,290.86,4,30,Debit Card,
+ORD-11405,27-03-2023,Customer_1406,Delhi,Clothing,Jackets,Jackets Item,2299.02,2,0,,1.8
+ORD-11202,02-04-2023,Customer_1203,Kolkata,Groceries,Vegetables,Vegetables Item,,6,0,Credit Card,1.5
+ORD-10884,21-04-2024,Customer_885,Delhi,Furniture,Shelves,Shelves Item,18545.78,10,0,Net Banking,1.9
+ORD-11794,22-03-2024,Customer_1795,Pune,Electronics,Headphones,Headphone Pro,71121.53,1,20,Net Banking,2.7
+ORD-10850,2023/05/17,Customer_851,Kolkata,Groceries,Snacks,Snacks Item,116.94,1,15,Cash,3.4
+ORD-10734,15-12-2023,Customer_735,Lucknow,Groceries,Vegetables,Vegetables Item,248.76,1,20,UPI,1.1
+ORD-10717,20-08-2023,Customer_718,Chennai,Electronics,Laptops,Laptop Pro,42005.43,1,10,Debit Card,3.9
+ORD-10454,02-07-2024,Customer_455,Chennai,Sports,Balls,Balls Item,2178.08,1,15,Debit Card,2.4
+ORD-10264,07-11-2023,Customer_265,Mumbai,Groceries,Vegetables,Vegetables Item,,720,30,Credit Card,1.9
+ORD-10075,27-11-2023,,Kolkata,Books,Children,Children Item,959.06,8,25,Debit Card,3.8
+ORD-11699,23-10-2024,Customer_1700,Bangalore,Clothing,Pants,Pants Item,7356.57,6,20,Cash,4.3
+ORD-10444,08-08-2024,Customer_445,Mumbai,Groceries,Fruits,Fruits Item,305.32,2,20,DC,4.0
+ORD-10395,20-11-2024,Customer_396,Jaipur,Furniture,Beds,Beds Item,41281.46,1,5,Credit Card,3.2
+ORD-10176,13-08-2023,Customer_177,Ahmedabad,Sports,Gym Equipment,Gym Equipment Item,9128.92,1,15,Cash,2.4
+ORD-11042,17-03-2024,,Bangalore,Clothing,Pants,Pants Item,1593.95,1,0,CC,2.4
+ORD-11780,2023/11/11,Customer_1781,Pune,Electronics,Headphones,Headphone Pro,44527.7,887,0%,,
+ORD-11436,13-12-2023,Customer_1437,Chennai,Electronics,Cameras,Camera Pro,49571.19,1,0,Debit Card,2.4
+ORD-11549,13-03-2024,Customer_1550,Hyderabad,Sports,Swimwear,Swimwear Item,5159.51,2,0,CC,2.4
+ORD-11414,16-06-2024,Customer_1415,Pune,Clothing,Pants,Pants Item,,1,0,Debit Card,4.4
+ORD-10595,26-02-2023,Customer_596,Chennai,Electronics,Phones,Phone Pro,86747.2,1,15,CC,1.1
+ORD-10061,19-10-2024,Customer_62,Ahmedabad,Electronics,Laptops,Laptop Pro,28055.95,2,0,Credit Card,3.8
+ORD-11296,11-03-2023,Customer_1297,Jaipur,Clothing,Shirts,Shirts Item,1586.25,3,0,Debit Card,2.6
+ORD-10872,18-10-2023,Customer_873,Chennai,Groceries,Vegetables,Vegetables Item,583.64,1,20,Debit Card,2.4
+ORD-11995,04-10-2023,Customer_1996,Kolkata,Clothing,Shoes,Shoes Item,2717.39,11,10,Credit Card,1.6
+ORD-11928,04-10-2024,Customer_1929,Ahmedabad,Clothing,Pants,Pants Item,5691.27,1,15,Debit Card,2.8
+ORD-10278,16-01-2024,Customer_279,Pune,Sports,Yoga Mats,Yoga Mats Item,7458.33,6,15,Cash,4.2
+ORD-11392,17-08-2023,Customer_1393,Pune,Furniture,Chairs,Chairs Item,44357.7,8,0,Net Banking,1.1
+ORD-10036,05-09-2023,Customer_37,Pune,Clothing,Shirts,Shirts Item,2656.78,1,30,Cash,1.9
+ORD-11554,13-02-2023,Customer_1555,Bangalore,Sports,Yoga Mats,Yoga Mats Item,3837.11,1,15,Credit Card,2.7
+ORD-10662,07-02-2023,Customer_663,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,767.13,3,0,Cash,3.2
+ORD-11854,30-01-2024,Customer_1855,Ahmedabad,Books,Academic,Academic Item,361.45,5,10,UPI,4.3
+ORD-11480,10-07-2023,Customer_1481,Chennai,Electronics,Tablets,Tablet Pro,21308.95,1,5,Net Banking,2.1
+ORD-10977,02-10-2024,,Ahmedabad,Sports,Swimwear,Swimwear Item,33810.71,3,30,UPI,4.4
+ORD-11610,10-06-2023,Customer_1611,Ahmedabad,Sports,Gym Equipment,Gym Equipment Item,9228.87,3,0,Net Banking,1.3
+ORD-10738,03-10-2023,Customer_739,Ahmedabad,Clothing,Jackets,Jackets Item,4764.16,12,25,Credit Card,2.2
+ORD-10191,25-11-2023,Customer_192,Chennai,Books,Academic,Academic Item,691.93,1,0,Cash,2.3
+ORD-10919,27-07-2023,Customer_920,Jaipur,Clothing,Pants,Pants Item,5705.46,1,0%,Debit Card,2.7
+ORD-10456,29-08-2023,Customer_457,Pune,Clothing,Jackets,Jackets Item,4418.7,2,10%,DC,4.1
+ORD-10675,17-03-2024,Customer_676,Chennai,Books,Academic,Academic Item,278.55,4,25,UPI,1.2
+ORD-10760,09-05-2023,Customer_761,Kolkata,Clothing,Jackets,Jackets Item,2578.25,5,20,Debit Card,4.1
+ORD-11855,2023/09/05,Customer_1856,,Electronics,Tablets,Tablet Pro,8190.91,1,0,Cash,2.3
+ORD-11642,09-05-2023,Customer_1643,Kolkata,Sports,Swimwear,Swimwear Item,7578.9,2,0,Cash,1.9
+ORD-10728,12-05-2024,Customer_729,Hyderabad,Electronics,Phones,Phone Pro,30274.09,1,25,Net Banking,2.2
+ORD-11399,25-09-2024,Customer_1400,Hyderabad,Clothing,Dresses,Dresses Item,1849.67,2,25,Cash,
+ORD-10412,2024/05/22,Customer_413,,Furniture,Beds,Beds Item,36026.62,7,30,Net Banking,1.8
+ORD-11098,25-11-2023,Customer_1099,Chennai,Furniture,Beds,Beds Item,23020.95,9,0,Cash,1.7
+ORD-10825,22-01-2023,Customer_826,Jaipur,Groceries,Dairy,Dairy Item,349.53,1,20,Net Banking,2.2
+ORD-11627,2024/12/02,Customer_1628,Kolkata,Electronics,Cameras,Camera Pro,45748.17,1,0,Cash,2.6
+ORD-10616,10-08-2023,Customer_617,Mumbai,Groceries,Beverages,Beverages Item,287.43,2,20,UPI,1.5
+ORD-10114,10-12-2024,Customer_115,Hyderabad,Books,Comics,Comics Item,938.41,1,0,Credit Card,1.7
+ORD-10417,24-12-2024,Customer_418,Mumbai,Books,Fiction,Fiction Item,1123.4,1,25,Cash,3.1
+ORD-11960,25-05-2024,Customer_1961,,Books,Fiction,Fiction Item,741.43,1,10,Cash,4.6
+ORD-10969,04-05-2023,Customer_970,Lucknow,Electronics,Laptops,Laptop Pro,47531.94,1,15,Credit Card,2.2
+ORD-10604,24-03-2024,Customer_605,Chennai,Groceries,Snacks,Snacks Item,247.3,1,5%,DC,2.0
+ORD-11970,2023/09/05,Customer_1971,Jaipur,Clothing,Dresses,Dresses Item,3132.34,2,5,upi,1.5
+ORD-10089,14-12-2023,Customer_90,Bangalore,Furniture,Beds,Beds Item,15168.55,2,25,Cash,1.3
+ORD-10848,24-08-2024,Customer_849,Delhi,Electronics,Phones,Phone Pro,32354.53,9,0,Debit Card,1.8
+ORD-11558,26-10-2024,Customer_1559,Hyderabad,Sports,Yoga Mats,Yoga Mats Item,4644.35,1,5,UPI,1.2
+ORD-11968,14-04-2023,Customer_1969,Jaipur,Clothing,Shoes,Shoes Item,3594.2,3,30,Cash,4.8
+ORD-10753,12-06-2023,Customer_754,Jaipur,Electronics,Phones,Phone Pro,42113.48,1,0,Credit Card,4.2
+ORD-10498,15-07-2024,Customer_499,Pune,Clothing,Shirts,Shirts Item,2832.98,4,20,UPI,3.8
+ORD-11276,07-01-2023,Customer_1277,Chennai,Books,Comics,Comics Item,1270.31,6,10,DC,5.0
+ORD-11325,11-10-2023,Customer_1326,Delhi,Books,Children,Children Item,693.43,1,20,Net Banking,1.2
+ORD-10011,20-11-2024,Customer_12,Delhi,Books,Fiction,Fiction Item,540.18,1,20,CC,3.0
+ORD-10396,23-02-2024,Customer_397,Bangalore,Furniture,Tables,Tables Item,36862.99,3,10,CC,4.2
+ORD-10284,22-09-2024,,Lucknow,Clothing,Shoes,Shoes Item,2922.63,1,5%,Debit Card,3.2
+ORD-11066,26-12-2023,Customer_1067,Bangalore,Sports,Yoga Mats,Yoga Mats Item,8378.43,6,20,Net Banking,4.5
+ORD-11191,2023/06/17,,Kolkata,Books,Comics,Comics Item,883.7,4,0,upi,3.1
+ORD-11440,04-01-2023,Customer_1441,Kolkata,Groceries,Snacks,Snacks Item,237.45,3,0,Debit Card,3.4
+ORD-11789,04-02-2023,Customer_1790,Hyderabad,Clothing,Dresses,Dresses Item,2334.32,6,0,Cash,1.9
+ORD-10690,04-08-2024,Customer_691,Chennai,Groceries,Vegetables,Vegetables Item,191.48,1,25,Cash,2.1
+ORD-11671,23-05-2023,Customer_1672,Lucknow,Books,Children,Children Item,291.25,1,5,Cash,2.0
+ORD-11925,25-01-2024,Customer_1926,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,803.76,9,25%,UPI,2.3
+ORD-10689,08-09-2023,Customer_690,Chennai,Furniture,Beds,Beds Item,60680.48,1,10,upi,2.4
+ORD-10851,09-06-2024,Customer_852,Ahmedabad,Clothing,Pants,Pants Item,3338.92,0,10,Cash,3.5
+ORD-10159,21-05-2024,Customer_160,Pune,Electronics,Laptops,Laptop Pro,41053.11,5,5,Credit Card,2.0
+ORD-10895,17-02-2024,Customer_896,Hyderabad,Electronics,Laptops,Laptop Pro,18912.75,4,15,UPI,1.4
+ORD-11614,2024/04/04,Customer_1615,Chennai,Sports,Yoga Mats,Yoga Mats Item,5491.68,10,0,Debit Card,3.1
+ORD-10257,2023/06/30,Customer_258,Pune,Furniture,Chairs,Chairs Item,25688.26,1,0,Cash,1.8
+ORD-10335,03-11-2023,Customer_336,Pune,Furniture,Tables,Tables Item,19545.08,5,15,CC,1.9
+ORD-11929,26-02-2024,Customer_1930,Chennai,Electronics,Phones,Phone Pro,38507.51,1,20,DC,2.5
+ORD-11039,17-09-2023,Customer_1040,Hyderabad,Furniture,Shelves,Shelves Item,458553.89,20,0,Credit Card,2.3
+ORD-10515,26-11-2024,Customer_516,Hyderabad,Electronics,Tablets,Tablet Pro,52259.55,1,0,Net Banking,
+ORD-11348,05-08-2023,Customer_1349,Hyderabad,Sports,Balls,Balls Item,12392.06,1,0,UPI,1.0
+ORD-11015,10-04-2024,Customer_1016,Lucknow,Books,Comics,Comics Item,477443.24,4,30,,3.1
+ORD-10768,28-09-2024,Customer_769,Ahmedabad,Furniture,Chairs,Chairs Item,19005.68,1,0,Cash,4.8
+ORD-11791,17-01-2023,Customer_1792,Pune,Furniture,Shelves,Shelves Item,17092.68,1,15,UPI,4.8
+ORD-10761,08-01-2024,Customer_762,Jaipur,Clothing,Shoes,Shoes Item,3056.7,2,20,Net Banking,4.8
+ORD-11246,05-02-2024,Customer_1247,Chennai,Clothing,Shirts,Shirts Item,3828.11,1,15,Debit Card,
+ORD-11203,05-08-2023,Customer_1204,Delhi,Clothing,Dresses,Dresses Item,4526.12,8,30,Net Banking,1.7
+ORD-11505,2024/03/16,Customer_1506,Jaipur,Sports,Bikes,Bikes Item,3631.65,9,30,,4.0
+ORD-11179,19-06-2024,Customer_1180,Delhi,Electronics,Phones,Phone Pro,36164.24,4,0,UPI,1.3
+ORD-10521,18-12-2024,Customer_522,Lucknow,Books,Fiction,Fiction Item,537.28,2,0%,Net Banking,5.0
+ORD-10022,12-09-2024,Customer_23,Lucknow,Groceries,Snacks,Snacks Item,306.84,1,20,,1.3
+ORD-10356,12-11-2024,Customer_357,Kolkata,Books,Fiction,Fiction Item,708.0,9,0%,UPI,2.4
+ORD-11277,17-03-2023,Customer_1278,Jaipur,Books,Non-Fiction,Non-Fiction Item,180.16,2,0,UPI,4.2
+ORD-11312,26-06-2023,Customer_1313,Bangalore,Furniture,Sofas,Sofas Item,17287.57,2,20,UPI,4.6
+ORD-11937,08-12-2024,Customer_1938,Lucknow,Sports,Gym Equipment,Gym Equipment Item,10089.89,1,25,Debit Card,3.9
+ORD-10340,24-12-2024,Customer_341,Ahmedabad,Clothing,Shirts,Shirts Item,3683.38,1,20,UPI,2.6
+ORD-10431,28-07-2024,Customer_432,Delhi,Books,Comics,Comics Item,600.28,1,0,Net Banking,1.6
+ORD-10473,03-02-2024,,Hyderabad,Groceries,Fruits,Fruits Item,183.87,5,5,Cash,2.7
+ORD-10217,29-01-2024,Customer_218,Pune,Groceries,Beverages,Beverages Item,192.23,1,5,Net Banking,4.0
+ORD-10911,10-08-2023,Customer_912,Chennai,Furniture,Tables,Tables Item,45000.47,1,5,Net Banking,2.2
+ORD-11227,18-05-2023,Customer_1228,Mumbai,Sports,Swimwear,Swimwear Item,3165.26,1,0,CC,2.6
+ORD-11635,31-01-2023,Customer_1636,Ahmedabad,Electronics,Phones,Phone Pro,22836.25,10,10,Credit Card,4.8
+ORD-11011,06-12-2023,Customer_1012,Mumbai,Furniture,Chairs,Chairs Item,49182.31,1,20,Credit Card,3.6
+ORD-11965,14-10-2023,Customer_1966,Delhi,Books,Fiction,Fiction Item,319.65,4,10,CC,3.0
+ORD-10093,06-05-2023,Customer_94,Bangalore,Furniture,Tables,Tables Item,28540.49,1,25,Credit Card,1.3
+ORD-11008,24-01-2024,Customer_1009,Delhi,Furniture,Beds,Beds Item,18923.7,1,0,Credit Card,1.3
+ORD-11070,25-12-2024,Customer_1071,Chennai,Furniture,Beds,Beds Item,29508.52,10,10,Net Banking,2.9
+ORD-11092,03-02-2023,Customer_1093,Lucknow,Sports,Gym Equipment,Gym Equipment Item,9253.92,5,0,UPI,5.0
+ORD-11624,2023/11/20,Customer_1625,Bangalore,Furniture,Tables,Tables Item,20465.02,1,0,Credit Card,3.4
+ORD-11308,14-03-2023,Customer_1309,Chennai,Groceries,Snacks,Snacks Item,112.1,1,25,Net Banking,2.6
+ORD-10696,20-10-2024,Customer_697,Hyderabad,Electronics,Headphones,Headphone Pro,37014.51,1,25,Net Banking,3.5
+ORD-11840,17-05-2023,Customer_1841,Pune,Groceries,Snacks,Snacks Item,260.21,1,5,,4.0
+ORD-10996,03-03-2023,Customer_997,Mumbai,Sports,Bikes,Bikes Item,28178.09,2,0,Net Banking,3.8
+ORD-11458,12-07-2023,Customer_1459,Delhi,Sports,Yoga Mats,Yoga Mats Item,8508.19,5,0,Credit Card,1.4
+ORD-10153,06-03-2023,Customer_154,Lucknow,Books,Comics,Comics Item,1561.62,1,5,Cash,1.1
+ORD-11099,14-12-2023,Customer_1100,Lucknow,Furniture,Tables,Tables Item,22380.22,2,0,Credit Card,3.3
+ORD-11761,12-10-2024,Customer_1762,,Furniture,Shelves,Shelves Item,16757.73,12,5,Debit Card,3.7
+ORD-10779,21-03-2024,Customer_780,Bengaluru,Furniture,Beds,Beds Item,28926.07,5,0,Cash,3.8
+ORD-10789,13-08-2023,Customer_790,Hyderabad,Electronics,Phones,Phone Pro,,2,0%,Debit Card,3.1
+ORD-10580,31-05-2024,Customer_581,Delhi,Furniture,Tables,Tables Item,12124.99,4,5,Debit Card,1.4
+ORD-11470,15-05-2023,Customer_1471,Pune,Clothing,Shirts,Shirts Item,2901.1,1,5,,4.8
+ORD-10703,05-06-2023,Customer_704,Bangalore,Groceries,Snacks,Snacks Item,406.75,5,10,Net Banking,1.0
+ORD-11212,18-11-2024,Customer_1213,Mumbai,Electronics,Headphones,Headphone Pro,15435.94,1,30,UPI,3.3
+ORD-11295,06-03-2024,Customer_1296,Bangalore,Furniture,Chairs,Chairs Item,178696.13,1,30%,UPI,2.3
+ORD-11708,21-09-2023,,Delhi,Books,Academic,Academic Item,797.44,3,0%,Cash,1.5
+ORD-11260,19-02-2023,Customer_1261,,Electronics,Headphones,Headphone Pro,44964.56,3,30,Credit Card,4.6
+ORD-10487,17-12-2023,Customer_488,Bombay,Groceries,Fruits,Fruits Item,119.43,2,5%,Net Banking,2.3
+ORD-10559,27-12-2023,Customer_560,Lucknow,Furniture,Sofas,Sofas Item,22639.36,1,30,Cash,4.3
+ORD-11141,26-09-2023,Customer_1142,Kolkata,Books,Academic,Academic Item,568.22,1,0,Credit Card,3.4
+ORD-11119,26-12-2024,Customer_1120,Mumbai,Furniture,Sofas,Sofas Item,52053.16,1,25,,1.8
+ORD-10801,18-09-2023,Customer_802,Lucknow,Sports,Gym Equipment,Gym Equipment Item,5678.96,3,5,Debit Card,3.8
+ORD-10512,11-10-2024,Customer_513,Delhi,Groceries,Fruits,Fruits Item,152.65,1,5,Credit Card,1.3
+ORD-10633,2024/11/15,Customer_634,Delhi,Clothing,Dresses,Dresses Item,1897.41,4,0,UPI,2.6
+ORD-11517,21-11-2023,,Jaipur,Electronics,Phones,Phone Pro,25030.56,1,5,Debit Card,3.5
+ORD-11834,10-04-2023,Customer_1835,Delhi,Sports,Bikes,Bikes Item,7298.65,1,5,UPI,3.7
+ORD-11589,11-11-2023,Customer_1590,Jaipur,Furniture,Beds,Beds Item,21421.94,4,10,UPI,4.8
+ORD-11150,15-02-2024,Customer_1151,Delhi,Furniture,Tables,Tables Item,47925.04,1,30,UPI,3.9
+ORD-10790,19-08-2024,Customer_791,Jaipur,Clothing,Pants,Pants Item,3224.47,1,15,Credit Card,3.0
+ORD-10116,05-03-2023,Customer_117,Lucknow,Sports,Gym Equipment,Gym Equipment Item,7520.99,1,5,Net Banking,4.1
+ORD-11497,2024/09/19,Customer_1498,Ahmedabad,Groceries,Fruits,Fruits Item,149.47,1,0,UPI,1.2
+ORD-10740,19-11-2023,Customer_741,Mumbai,Sports,Swimwear,Swimwear Item,3464.99,2,0,Net Banking,1.6
+ORD-11763,23-03-2023,Customer_1764,Kolkata,Groceries,Dairy,Dairy Item,189.03,7,0,Cash,2.5
+ORD-11081,03-04-2024,Customer_1082,Ahmedabad,Groceries,Beverages,Beverages Item,218.05,3,10,Cash,1.3
+ORD-10830,06-06-2023,Customer_831,Lucknow,Groceries,Vegetables,Vegetables Item,232.54,1,5,Debit Card,2.2
+ORD-10119,17-05-2023,Customer_120,Kolkata,Books,Children,Children Item,1082.62,1,0,Credit Card,4.6
+ORD-10656,08-10-2023,Customer_657,Mumbai,Electronics,Tablets,Tablet Pro,31787.33,1,0%,Net Banking,4.4
+ORD-11957,14-05-2023,Customer_1958,Delhi,Books,Academic,Academic Item,416.27,14,20,Cash,2.1
+ORD-10635,12-10-2024,,Delhi,Clothing,Pants,Pants Item,4059.04,4,5,Net Banking,2.3
+ORD-10369,09-04-2023,Customer_370,Delhi,Books,Fiction,Fiction Item,471.4,9,5,Net Banking,
+ORD-10268,26-04-2024,Customer_269,Bangalore,Electronics,Cameras,Camera Pro,57217.3,5,10,Debit Card,2.6
+ORD-10655,19-01-2024,Customer_656,Bangalore,Clothing,Jackets,Jackets Item,2618.13,3,5,,2.3
+ORD-10935,15-08-2023,Customer_936,Hyderabad,Furniture,Shelves,Shelves Item,14643.04,1,30,UPI,2.1
+ORD-10822,2023/08/14,Customer_823,Ahmedabad,Clothing,Pants,Pants Item,3789.56,2,10,Net Banking,
+ORD-10866,20-02-2024,Customer_867,Lucknow,Furniture,Sofas,Sofas Item,18463.24,2,10,CC,2.4
+ORD-10046,25-05-2024,Customer_47,Jaipur,Groceries,Beverages,Beverages Item,348.66,1,5%,CC,4.3
+ORD-11373,09-02-2023,Customer_1374,Bangalore,Groceries,Vegetables,Vegetables Item,173.21,4,30,Net Banking,3.3
+ORD-11945,12-01-2024,Customer_1946,Ahmedabad,Sports,Swimwear,Swimwear Item,6748.41,7,0%,Debit Card,4.9
+ORD-10991,24-09-2023,Customer_992,,Sports,Swimwear,Swimwear Item,7612.84,2,0%,,1.5
+ORD-10876,01-01-2024,Customer_877,Delhi,Sports,Swimwear,Swimwear Item,4063.12,1,25,Cash,4.4
+ORD-10773,02-10-2024,Customer_774,Lucknow,Furniture,Sofas,Sofas Item,32267.41,3,25,Debit Card,4.1
+ORD-11219,13-06-2023,Customer_1220,Ahmedabad,Electronics,Headphones,Headphone Pro,29664.94,1,25,upi,1.9
+ORD-11126,13-02-2024,Customer_1127,Bengaluru,Electronics,Laptops,Laptop Pro,32020.29,4,0%,Cash,1.5
+ORD-10004,23-08-2023,Customer_5,Mumbai,Groceries,Fruits,Fruits Item,206.23,1,20,UPI,3.1
+ORD-11003,20-12-2023,Customer_1004,Bangalore,Electronics,Headphones,Headphone Pro,38846.35,6,10,UPI,1.8
+ORD-11767,01-08-2023,Customer_1768,Pune,Electronics,Headphones,Headphone Pro,53706.47,1,5,Net Banking,4.6
+ORD-10263,01-07-2023,Customer_264,Ahmedabad,Books,Children,Children Item,423.62,1,25,Net Banking,1.6
+ORD-11608,13-06-2024,Customer_1609,Lucknow,Sports,Gym Equipment,Gym Equipment Item,10356.26,4,0,Debit Card,4.5
+ORD-11878,12-09-2023,Customer_1879,,Books,Children,Children Item,880.55,3,25,Net Banking,4.2
+ORD-10443,27-11-2023,Customer_444,Pune,Furniture,Chairs,Chairs Item,17831.36,11,10,Cash,2.6
+ORD-11002,30-05-2024,Customer_1003,Bangalore,Books,Children,Children Item,418.94,1,5,UPI,
+ORD-11077,18-04-2024,Customer_1078,Lucknow,Sports,Bikes,Bikes Item,6591.04,10,25,Net Banking,4.0
+ORD-10837,07-05-2023,Customer_838,,Sports,Swimwear,Swimwear Item,6483.7,2,20,Cash,1.6
+ORD-11837,10-07-2023,Customer_1838,,Clothing,Pants,Pants Item,2584.73,6,15,Net Banking,
+ORD-10304,19-05-2024,Customer_305,Bengaluru,Books,Academic,Academic Item,826.87,3,5,,
+ORD-11365,15-03-2024,Customer_1366,Hyderabad,Groceries,Beverages,Beverages Item,85.82,16,0,Net Banking,1.5
+ORD-11596,20-06-2023,Customer_1597,Kolkata,Electronics,Tablets,Tablet Pro,36277.58,8,10%,,1.9
+ORD-10313,22-03-2023,Customer_314,Jaipur,Clothing,Shoes,Shoes Item,2270.44,1,0,Net Banking,3.9
+ORD-10149,09-07-2024,Customer_150,Mumbai,Sports,Yoga Mats,Yoga Mats Item,8193.53,3,30,Cash,3.1
+ORD-11148,13-01-2023,Customer_1149,,Electronics,Headphones,Headphone Pro,483410.38,1,0,Debit Card,1.8
+ORD-11213,24-07-2023,Customer_1214,Ahmedabad,Clothing,Jackets,Jackets Item,176740.82,1,0,Cash,4.1
+ORD-10574,25-05-2024,Customer_575,Bombay,Electronics,Headphones,Headphone Pro,-27083.57,9,20,upi,2.5
+ORD-10050,29-05-2024,Customer_51,Ahmedabad,Electronics,Laptops,Laptop Pro,23575.89,3,0,UPI,2.5
+ORD-11591,12-08-2023,Customer_1592,Lucknow,Furniture,Chairs,Chairs Item,52897.11,1,20,Debit Card,3.8
+ORD-10726,06-10-2023,Customer_727,Mumbai,Electronics,Tablets,Tablet Pro,34376.02,1,10,Cash,1.1
+ORD-10833,17-03-2023,Customer_834,Ahmedabad,Electronics,Laptops,Laptop Pro,,1,10,UPI,4.8
+ORD-11377,06-06-2024,Customer_1378,Kolkata,Furniture,Beds,Beds Item,25538.41,2,20,Cash,3.1
+ORD-11115,08-10-2024,Customer_1116,Mumbai,Electronics,Tablets,Tablet Pro,,1,0,UPI,2.9
+ORD-11166,2023/08/10,Customer_1167,Ahmedabad,Electronics,Headphones,Headphone Pro,52966.14,1,0,Cash,3.3
+ORD-10470,24-11-2024,Customer_471,Chennai,Books,Fiction,Fiction Item,640.46,1,25,,1.8
+ORD-10971,02-04-2024,Customer_972,Ahmedabad,Electronics,Phones,Phone Pro,26540.48,1,25,,2.4
+ORD-10653,04-09-2023,Customer_654,Lucknow,Sports,Gym Equipment,Gym Equipment Item,6468.78,1,20,Cash,4.4
+ORD-10399,05-01-2024,Customer_400,Pune,Furniture,Sofas,Sofas Item,28699.98,2,10,UPI,3.9
+ORD-10511,04-03-2024,Customer_512,Jaipur,Clothing,Shoes,Shoes Item,3988.61,1,25,Debit Card,3.0
+ORD-10320,18-05-2023,Customer_321,Bombay,Books,Non-Fiction,Non-Fiction Item,482.56,1,0,Credit Card,3.5
+ORD-10019,04-08-2023,Customer_20,Hyderabad,Electronics,Tablets,Tablet Pro,33076.9,4,15%,Credit Card,1.8
+ORD-10684,24-03-2023,Customer_685,Ahmedabad,Sports,Swimwear,Swimwear Item,17018.27,2,20,Net Banking,3.8
+ORD-10035,06-04-2024,Customer_36,Hyderabad,Electronics,Tablets,Tablet Pro,34040.3,5,20,Cash,4.4
+ORD-10902,2024/05/03,Customer_903,Kolkata,Furniture,Shelves,Shelves Item,32389.92,3,0,Credit Card,3.2
+ORD-11824,21-04-2023,Customer_1825,,Furniture,Tables,Tables Item,27695.05,1,15,CC,2.5
+ORD-10827,02-04-2023,Customer_828,Pune,Furniture,Beds,Beds Item,56407.75,1,15,UPI,2.2
+ORD-11844,17-04-2023,Customer_1845,Hyderabad,Sports,Balls,Balls Item,6754.37,6,5,Cash,1.5
+ORD-10407,09-06-2024,Customer_408,Delhi,Electronics,Phones,Phone Pro,17410.69,4,20,Net Banking,2.7
+ORD-10920,22-03-2023,Customer_921,Ahmedabad,Clothing,Shirts,Shirts Item,1516.34,1,0,Debit Card,2.5
+ORD-10537,17-04-2023,Customer_538,Chennai,Groceries,Dairy,Dairy Item,,1,15,Cash,4.4
+ORD-10758,12-07-2024,Customer_759,Delhi,Electronics,Cameras,Camera Pro,29771.33,2,25,Credit Card,3.0
+ORD-11954,10-03-2024,Customer_1955,Lucknow,Furniture,Chairs,Chairs Item,77528.37,2,30,Cash,4.0
+ORD-11062,01-10-2023,Customer_1063,Jaipur,Furniture,Sofas,Sofas Item,7339.84,1,0,CC,3.3
+ORD-11199,2023/09/15,Customer_1200,Jaipur,Sports,Bikes,Bikes Item,9374.12,3,0,Cash,4.2
+ORD-10245,24-07-2024,Customer_246,Jaipur,Furniture,Shelves,Shelves Item,20135.59,1,15,Debit Card,1.5
+ORD-11416,17-10-2024,Customer_1417,Chennai,Electronics,Tablets,Tablet Pro,50087.09,8,10,Net Banking,
+ORD-11127,14-07-2023,Customer_1128,Mumbai,Sports,Swimwear,Swimwear Item,14249.51,4,25%,UPI,1.9
+ORD-10784,2024/09/03,Customer_785,Ahmedabad,Books,Non-Fiction,Non-Fiction Item,644.01,1,10,Credit Card,3.6
+ORD-11787,20-05-2023,Customer_1788,Jaipur,Clothing,Pants,Pants Item,5102.12,2,5,Cash,3.5
+ORD-10489,16-12-2024,Customer_490,Pune,Electronics,Headphones,Headphone Pro,21901.52,2,0,Debit Card,3.9
+ORD-10154,2024/10/03,Customer_155,Jaipur,Electronics,Phones,Phone Pro,72319.69,13,0,Credit Card,1.6
+ORD-10961,13-11-2024,Customer_962,Ahmedabad,Electronics,Laptops,Laptop Pro,82930.81,3,15,Net Banking,
+ORD-10853,19-10-2023,Customer_854,Kolkata,Furniture,Chairs,Chairs Item,26250.12,1,20,Credit Card,3.9
+ORD-11311,14-12-2023,,Hyderabad,Groceries,Beverages,Beverages Item,471.52,1,0,UPI,4.2
+ORD-10625,11-09-2024,Customer_626,Hyderabad,Groceries,Snacks,Snacks Item,174.35,4,20,Cash,3.1
+ORD-10685,13-04-2024,Customer_686,Kolkata,Clothing,Pants,Pants Item,5114.18,1,0,DC,3.0
+ORD-11600,27-04-2024,,,Sports,Gym Equipment,Gym Equipment Item,6731.51,1,15%,CC,2.4
+ORD-10569,11-08-2023,Customer_570,Mumbai,Groceries,Fruits,Fruits Item,314.59,1,0,UPI,2.8
+ORD-11958,24-03-2024,Customer_1959,Kolkata,Furniture,Beds,Beds Item,9215.19,1,5,CC,4.4
+ORD-10017,2023/10/06,Customer_18,Chennai,Sports,Balls,Balls Item,5302.75,1,5,Net Banking,3.2
+ORD-10127,16-08-2024,Customer_128,Pune,Sports,Swimwear,Swimwear Item,4852.63,1,0,UPI,4.6
+ORD-11346,2023/05/23,Customer_1347,Kolkata,Electronics,Phones,Phone Pro,28018.59,13,5,Cash,3.7
+ORD-11279,19-11-2023,Customer_1280,Delhi,Clothing,Pants,Pants Item,1547.91,3,25,CC,2.3
+ORD-10990,26-12-2023,,Delhi,Furniture,Chairs,Chairs Item,6960.3,6,25,Credit Card,3.5
+ORD-10927,23-05-2023,Customer_928,Kolkata,Electronics,Cameras,Camera Pro,25260.95,1,20,Net Banking,2.4
+ORD-10980,06-02-2024,Customer_981,Ahmedabad,Clothing,Jackets,Jackets Item,3498.44,1,0,Cash,1.5
+ORD-10288,25-08-2023,Customer_289,Pune,Books,Academic,Academic Item,248.97,2,0,Net Banking,1.2
+ORD-10190,08-12-2024,Customer_191,Hyderabad,Furniture,Sofas,Sofas Item,11644.96,1,25,,2.5
+ORD-11139,06-05-2023,Customer_1140,Jaipur,Groceries,Vegetables,Vegetables Item,213.67,8,20,UPI,1.7
+ORD-10992,24-07-2024,Customer_993,,Furniture,Sofas,Sofas Item,,1,20,Cash,1.6
+ORD-10325,15-01-2023,Customer_326,Delhi,Groceries,Dairy,Dairy Item,164.24,1,0%,Net Banking,1.1
+ORD-11906,2023/11/27,,Chennai,Books,Fiction,Fiction Item,945.12,2,30,,1.7
+ORD-10606,13-06-2024,Customer_607,,Electronics,Laptops,Laptop Pro,63317.94,1,0,Credit Card,
+ORD-10180,2023/02/03,Customer_181,Bengaluru,Furniture,Shelves,Shelves Item,24645.18,1,15,Net Banking,2.5
+ORD-10301,03-02-2023,Customer_302,Ahmedabad,Electronics,Laptops,Laptop Pro,65212.66,1,10,Net Banking,1.4
+ORD-10496,26-05-2024,Customer_497,Jaipur,Groceries,Vegetables,Vegetables Item,476.86,2,10,Debit Card,3.5
+ORD-11738,15-09-2024,Customer_1739,Mumbai,Groceries,Snacks,Snacks Item,206.46,3,10,UPI,2.3
+ORD-11752,27-08-2024,,Mumbai,Books,Children,Children Item,345.25,1,0,Net Banking,2.2
+ORD-11703,29-05-2023,Customer_1704,Lucknow,Sports,Balls,Balls Item,3712.9,5,25,Debit Card,3.8
+ORD-11848,21-12-2024,Customer_1849,Ahmedabad,Groceries,Snacks,Snacks Item,363.82,1,10,Credit Card,4.5
+ORD-10517,09-06-2023,Customer_518,Chennai,Furniture,Chairs,Chairs Item,24192.74,2,25,DC,3.6
+ORD-10714,18-02-2024,,,Clothing,Dresses,Dresses Item,1495.85,3,15,,2.7
+ORD-11069,24-07-2023,,Pune,Sports,Balls,Balls Item,5083.45,17,0,Credit Card,1.1
+ORD-10476,21-05-2023,Customer_477,Kolkata,Electronics,Phones,Phone Pro,55051.26,1,10,Cash,1.4
+ORD-10157,16-09-2024,Customer_158,Bangalore,Sports,Gym Equipment,Gym Equipment Item,14112.44,1,15,Cash,4.5
+ORD-11243,26-09-2024,Customer_1244,Ahmedabad,Electronics,Headphones,Headphone Pro,28584.9,6,5,,1.4
+ORD-11195,20-02-2023,,,Sports,Swimwear,Swimwear Item,8152.53,7,10,Credit Card,2.0
+ORD-10016,19-10-2023,Customer_17,Bangalore,Clothing,Dresses,Dresses Item,,5,30,Cash,2.4
+ORD-11535,26-01-2024,Customer_1536,Bengaluru,Sports,Swimwear,Swimwear Item,4009.37,2,30,Credit Card,3.5
+ORD-11072,28-02-2023,Customer_1073,Pune,Groceries,Snacks,Snacks Item,200.83,11,15,Debit Card,4.3
+ORD-10316,11-12-2024,Customer_317,Hyderabad,Groceries,Beverages,Beverages Item,297.14,1,0,Debit Card,1.1
+ORD-10546,29-03-2023,Customer_547,Ahmedabad,Clothing,Dresses,Dresses Item,242659.66,1,0,,1.1
+ORD-11539,16-08-2024,Customer_1540,Mumbai,Groceries,Fruits,Fruits Item,669.08,7,0,UPI,3.1
+ORD-10658,23-08-2024,Customer_659,Kolkata,Groceries,Vegetables,Vegetables Item,401.95,3,0,Net Banking,3.1
+ORD-11665,21-12-2024,Customer_1666,Lucknow,Books,Academic,Academic Item,1016.68,3,30%,Cash,1.3
+ORD-11019,06-03-2023,Customer_1020,Pune,Electronics,Phones,Phone Pro,50550.29,2,15,Debit Card,3.6
+ORD-11704,18-07-2023,Customer_1705,Bangalore,Electronics,Headphones,Headphone Pro,47160.02,1,30,,3.6
+ORD-11504,16-07-2024,,Lucknow,Furniture,Chairs,Chairs Item,15020.45,4,0,Debit Card,2.4
+ORD-10959,2024/11/07,Customer_960,Bengaluru,Sports,Gym Equipment,Gym Equipment Item,24781.18,6,10,Cash,3.7
+ORD-11931,02-12-2024,,Bombay,Groceries,Snacks,Snacks Item,275.5,3,20,Credit Card,2.1
+ORD-10283,08-02-2024,Customer_284,Bangalore,Furniture,Sofas,Sofas Item,30934.97,1,15,,4.7
+ORD-11632,03-09-2023,Customer_1633,,Groceries,Vegetables,Vegetables Item,274.77,1,25,Cash,1.6
+ORD-10797,05-05-2024,Customer_798,Hyderabad,Groceries,Dairy,Dairy Item,223.37,5,0,UPI,2.3
+ORD-11666,08-12-2023,Customer_1667,Kolkata,Furniture,Chairs,Chairs Item,55293.87,1,0,UPI,4.4
+ORD-10225,28-09-2024,Customer_226,Hyderabad,Clothing,Shoes,Shoes Item,6127.45,1,15,CC,3.2
+ORD-10026,13-08-2023,,Bangalore,Electronics,Headphones,Headphone Pro,48041.93,4,25,Net Banking,3.0
+ORD-11816,19-12-2023,Customer_1817,,Groceries,Fruits,Fruits Item,399.97,1,0%,Credit Card,2.3
+ORD-10437,22-08-2024,Customer_438,Lucknow,Books,Non-Fiction,Non-Fiction Item,1627.45,3,0,UPI,4.4
+ORD-11926,17-01-2023,Customer_1927,Pune,Groceries,Dairy,Dairy Item,187.32,3,10,Net Banking,2.2
+ORD-11388,22-10-2023,Customer_1389,Jaipur,Electronics,Tablets,Tablet Pro,116019.94,1,20%,Net Banking,3.5
+ORD-10229,09-02-2024,Customer_230,Mumbai,Furniture,Beds,Beds Item,21124.9,6,0,Cash,4.2
+ORD-10037,11-03-2024,Customer_38,Lucknow,Sports,Yoga Mats,Yoga Mats Item,6758.86,1,15,UPI,2.4
+ORD-10749,18-10-2024,,Kolkata,Sports,Balls,Balls Item,20233.14,1,30,Credit Card,1.2
+ORD-11045,22-06-2023,,Jaipur,Sports,Balls,Balls Item,3943.38,4,0,Debit Card,3.5
+ORD-11398,30-12-2023,Customer_1399,Mumbai,Clothing,Pants,Pants Item,1755.22,1,0,DC,4.4
+ORD-10469,11-03-2023,Customer_470,Delhi,Furniture,Beds,Beds Item,51427.18,9,5,Net Banking,3.4
+ORD-11735,26-05-2024,Customer_1736,Mumbai,Clothing,Jackets,Jackets Item,3265.46,1,10,Credit Card,1.4
+ORD-11824,21-04-2023,Customer_1825,,Furniture,Tables,Tables Item,27695.05,1,15,CC,2.5
+ORD-10687,04-07-2024,Customer_688,Delhi,Furniture,Sofas,Sofas Item,17055.51,9,30,Net Banking,3.4
+ORD-11891,05-05-2023,Customer_1892,Lucknow,Sports,Gym Equipment,Gym Equipment Item,8538.47,2,0,Debit Card,1.8
+ORD-10639,2024/10/02,Customer_640,Delhi,Sports,Balls,Balls Item,4456.58,4,15,Net Banking,
+ORD-11755,25-12-2024,,Jaipur,Clothing,Dresses,Dresses Item,,1,5,DC,3.6
+ORD-11218,14-02-2024,Customer_1219,Hyderabad,Clothing,Shirts,Shirts Item,2521.9,5,0,Cash,4.2
+ORD-11158,03-05-2023,Customer_1159,Delhi,Sports,Swimwear,Swimwear Item,7147.72,2,10,,2.9
+ORD-11415,28-07-2023,Customer_1416,Hyderabad,Groceries,Beverages,Beverages Item,289.18,5,20,Debit Card,4.1
+ORD-11527,15-10-2024,Customer_1528,Bangalore,Sports,Yoga Mats,Yoga Mats Item,9577.25,3,25,Credit Card,3.4
+ORD-11696,15-09-2023,Customer_1697,Delhi,Electronics,Headphones,Headphone Pro,23227.01,3,20,Debit Card,4.2
+ORD-11300,18-03-2024,Customer_1301,Jaipur,Sports,Yoga Mats,Yoga Mats Item,5647.67,1,5%,Debit Card,3.0
+ORD-11870,03-03-2023,Customer_1871,,Groceries,Dairy,Dairy Item,251.98,0,5,Cash,3.2
+ORD-10800,05-09-2024,Customer_801,Kolkata,Sports,Balls,Balls Item,8678.33,2,0,Net Banking,2.6
+ORD-11603,09-08-2024,Customer_1604,Kolkata,Clothing,Shirts,Shirts Item,119589.75,3,25,Net Banking,2.7
+ORD-10160,24-08-2024,Customer_161,Delhi,Electronics,Phones,Phone Pro,23513.3,9,10,Credit Card,3.4
+ORD-10956,23-12-2023,Customer_957,Mumbai,Books,Children,Children Item,965.19,2,10,Credit Card,1.3
+ORD-11186,16-11-2023,Customer_1187,Pune,Books,Comics,Comics Item,596.49,1,10,Credit Card,4.5
+ORD-10821,13-03-2023,Customer_822,Chennai,Electronics,Phones,Phone Pro,35160.77,3,30,CC,2.2
+ORD-10371,09-07-2023,Customer_372,Jaipur,Groceries,Beverages,Beverages Item,247.42,2,0,Credit Card,2.1
+ORD-10877,2023/05/21,Customer_878,Hyderabad,Electronics,Cameras,Camera Pro,48095.68,1,0,Cash,1.3
+ORD-10913,09-08-2024,Customer_914,Pune,Sports,Bikes,Bikes Item,6247.25,1,20,upi,3.5
+ORD-10152,20-01-2024,Customer_153,Jaipur,Groceries,Snacks,Snacks Item,134.37,8,0,Credit Card,4.5
+ORD-11884,2023/03/12,Customer_1885,Pune,Books,Non-Fiction,Non-Fiction Item,965.96,1,30,Credit Card,4.3
+ORD-11822,08-10-2024,Customer_1823,Pune,Sports,Swimwear,Swimwear Item,12228.89,1,0,Cash,1.6
+ORD-10509,07-05-2023,Customer_510,Bengaluru,Furniture,Chairs,Chairs Item,25881.72,1,10,Net Banking,4.4
+ORD-11135,24-05-2023,Customer_1136,Kolkata,Clothing,Dresses,Dresses Item,2110.22,4,20,CC,2.1
+ORD-11250,23-12-2024,Customer_1251,Hyderabad,Electronics,Laptops,Laptop Pro,46212.57,5,10,Cash,
+ORD-11706,17-04-2024,Customer_1707,Hyderabad,Clothing,Dresses,Dresses Item,1689.15,8,30,Cash,1.1
+ORD-10103,12-04-2024,Customer_104,Bangalore,Furniture,Shelves,Shelves Item,13932.23,3,30,Net Banking,1.2
+ORD-11445,31-10-2023,Customer_1446,Bombay,Furniture,Beds,Beds Item,,2,5,Net Banking,
+ORD-11443,17-10-2024,Customer_1444,Bangalore,Electronics,Headphones,Headphone Pro,379694.79,1,20,Cash,2.8
+ORD-11783,09-02-2024,Customer_1784,Kolkata,Groceries,Dairy,Dairy Item,411.64,3,0,Cash,1.3
+ORD-10586,21-06-2024,Customer_587,Lucknow,Groceries,Vegetables,Vegetables Item,238.79,4,0,Debit Card,3.8
+ORD-11814,15-11-2024,Customer_1815,Hyderabad,Books,Non-Fiction,Non-Fiction Item,794.63,1,5,Net Banking,3.9
+ORD-11143,17-05-2024,Customer_1144,Kolkata,Sports,Yoga Mats,Yoga Mats Item,1703.32,3,15,Net Banking,4.0
+ORD-10053,26-08-2023,Customer_54,,Sports,Balls,Balls Item,6469.62,1,25,UPI,3.6
+ORD-10151,26-11-2024,Customer_152,Delhi,Groceries,Beverages,Beverages Item,194.85,7,20,Debit Card,4.3
+ORD-10403,08-04-2024,Customer_404,,Books,Children,Children Item,469.14,2,0,Net Banking,3.9
+ORD-11994,25-09-2024,Customer_1995,Jaipur,Electronics,Tablets,Tablet Pro,18178.96,5,5,Debit Card,3.9
+ORD-10207,20-04-2024,Customer_208,Bombay,Groceries,Dairy,Dairy Item,341.16,570,0,Credit Card,2.7
+ORD-11944,2024/11/17,Customer_1945,Bengaluru,Furniture,Tables,Tables Item,26114.44,1,30,Cash,3.3
+ORD-11682,15-09-2024,Customer_1683,Hyderabad,Clothing,Pants,Pants Item,3725.65,2,15,upi,4.7
+ORD-11122,18-12-2023,Customer_1123,Kolkata,Sports,Balls,Balls Item,2680.74,5,10,,1.6
+ORD-11956,24-07-2023,Customer_1957,Delhi,Groceries,Fruits,Fruits Item,238.77,4,15,Debit Card,3.8
+ORD-10008,03-08-2024,Customer_9,Delhi,Electronics,Laptops,Laptop Pro,41477.06,2,25,Credit Card,1.2
+ORD-11014,21-09-2024,Customer_1015,Delhi,Books,Academic,Academic Item,785.56,4,0,UPI,4.0
+ORD-11843,16-09-2023,Customer_1844,Lucknow,Clothing,Jackets,Jackets Item,2782.82,5,0,Credit Card,1.4
+ORD-11060,30-04-2023,Customer_1061,Chennai,Clothing,Jackets,Jackets Item,5764.05,5,10,UPI,4.2
+ORD-10452,26-09-2023,Customer_453,Bangalore,Clothing,Pants,Pants Item,6022.89,2,30,UPI,2.9
+ORD-11675,17-10-2024,Customer_1676,Chennai,Books,Non-Fiction,Non-Fiction Item,901.2,1,25,Debit Card,3.0
+ORD-10253,22-03-2023,Customer_254,Jaipur,Electronics,Phones,Phone Pro,39026.03,2,0,,3.5
+ORD-11327,07-07-2024,Customer_1328,Lucknow,Electronics,Headphones,Headphone Pro,49426.13,4,10,Debit Card,3.2
+ORD-10896,24-01-2023,Customer_897,Hyderabad,Sports,Swimwear,Swimwear Item,20614.24,1,15,Credit Card,4.7
+ORD-11778,14-04-2024,Customer_1779,Mumbai,Books,Academic,Academic Item,346.98,1,25,CC,4.9
+ORD-10880,2024/10/04,Customer_881,Ahmedabad,Electronics,Phones,Phone Pro,56344.49,1,10,Credit Card,4.5
+ORD-11595,08-05-2024,Customer_1596,Mumbai,Groceries,Vegetables,Vegetables Item,404.96,4,20,Credit Card,2.7
+ORD-11938,15-07-2023,Customer_1939,Bengaluru,Electronics,Tablets,Tablet Pro,57230.19,1,30,CC,4.0
+ORD-10623,26-01-2024,Customer_624,Delhi,Electronics,Laptops,Laptop Pro,27865.1,1,5,CC,4.1
+ORD-10345,03-03-2023,Customer_346,Chennai,Electronics,Cameras,Camera Pro,72644.16,5,0,Debit Card,2.4
+ORD-11745,18-03-2023,Customer_1746,Pune,Sports,Balls,Balls Item,6042.57,4,0%,UPI,2.2
+ORD-10262,23-08-2023,Customer_263,Hyderabad,Furniture,Sofas,Sofas Item,12862.82,3,25,UPI,
+ORD-11634,23-08-2024,Customer_1635,Lucknow,Books,Children,Children Item,407.21,1,25,DC,2.2
+ORD-11321,03-02-2024,,Ahmedabad,Clothing,Dresses,Dresses Item,747.09,3,30,,2.9
+ORD-11438,21-10-2024,,Hyderabad,Clothing,Shoes,Shoes Item,4396.81,2,10,upi,3.0
+ORD-10150,25-08-2024,Customer_151,Kolkata,Clothing,Pants,Pants Item,4262.14,3,20,Net Banking,1.7
+ORD-10472,21-06-2023,Customer_473,Mumbai,Electronics,Laptops,Laptop Pro,21529.94,4,30,Cash,2.1
+ORD-10640,02-07-2024,Customer_641,Hyderabad,Clothing,Dresses,Dresses Item,2546.55,12,30,Debit Card,3.7
+ORD-11766,10-01-2023,Customer_1767,Hyderabad,Furniture,Chairs,Chairs Item,31286.99,4,0,CC,1.3
+ORD-11932,01-01-2023,Customer_1933,Bangalore,Electronics,Laptops,Laptop Pro,46282.48,3,10,Debit Card,3.3
+ORD-10550,28-12-2023,Customer_551,Delhi,Sports,Yoga Mats,Yoga Mats Item,14764.79,3,0,Credit Card,3.1
+ORD-11825,23-10-2023,Customer_1826,Bangalore,Sports,Balls,Balls Item,6010.95,4,0,Debit Card,4.2
+ORD-10928,08-02-2023,Customer_929,Kolkata,Clothing,Pants,Pants Item,1253.95,1,5,Credit Card,2.9
+ORD-10488,29-04-2024,Customer_489,Kolkata,Groceries,Snacks,Snacks Item,480.35,15,20,Net Banking,3.6
+ORD-11859,2023/02/08,Customer_1860,Hyderabad,Furniture,Beds,Beds Item,21288.3,1,0,Debit Card,2.8
+ORD-11171,07-02-2023,Customer_1172,Bengaluru,Electronics,Headphones,Headphone Pro,9730.82,1,0,Credit Card,4.2
+ORD-10146,24-09-2024,Customer_147,Bengaluru,Groceries,Snacks,Snacks Item,777.11,1,0,UPI,1.8
+ORD-11747,20-10-2023,Customer_1748,Mumbai,Clothing,Dresses,Dresses Item,1458.58,1,5,DC,2.4
+ORD-11980,03-12-2024,Customer_1981,,Clothing,Shirts,Shirts Item,3000.33,3,5,Credit Card,4.7
+ORD-10402,03-12-2023,Customer_403,Bombay,Books,Fiction,Fiction Item,811.73,3,0%,UPI,3.0
+ORD-10954,24-03-2024,Customer_955,Kolkata,Sports,Swimwear,Swimwear Item,9757.06,8,15%,Debit Card,3.2
+ORD-11927,29-09-2024,Customer_1928,Hyderabad,Furniture,Sofas,Sofas Item,23109.43,4,10,UPI,
+ORD-10659,24-02-2024,Customer_660,Bangalore,Clothing,Shoes,Shoes Item,1351.98,1,10,Credit Card,1.9
+ORD-11372,2023/04/01,Customer_1373,Bombay,Sports,Yoga Mats,Yoga Mats Item,10671.98,1,20,CC,2.4
+ORD-10463,02-02-2023,Customer_464,Ahmedabad,Sports,Balls,Balls Item,15243.44,3,0,Cash,2.1
+ORD-11349,21-08-2024,Customer_1350,Kolkata,Electronics,Cameras,Camera Pro,13992.94,3,15%,Cash,3.6
+ORD-10186,08-07-2024,Customer_187,Pune,Books,Comics,Comics Item,293.0,1,5,Net Banking,4.0
+ORD-11147,31-03-2024,Customer_1148,Jaipur,Clothing,Shirts,Shirts Item,6348.64,6,0,Net Banking,4.6
+ORD-11224,07-01-2023,,Bangalore,Clothing,Pants,Pants Item,5149.4,4,15,DC,1.6
+ORD-10608,2023/07/29,Customer_609,Lucknow,Electronics,Laptops,Laptop Pro,11932.39,1,0,UPI,4.6
+ORD-10143,23-12-2023,Customer_144,Chennai,Books,Non-Fiction,Non-Fiction Item,628.95,10,25,UPI,3.1
+ORD-10751,04-02-2024,,Hyderabad,Groceries,Vegetables,Vegetables Item,122.63,7,20,UPI,3.9
+ORD-11534,13-10-2024,Customer_1535,Bangalore,Books,Children,Children Item,543.35,1,10,DC,3.8
+ORD-10981,2024/05/14,Customer_982,Chennai,Clothing,Pants,Pants Item,1674.0,1,30,Net Banking,1.0
+ORD-10197,28-11-2024,Customer_198,Bangalore,Books,Comics,Comics Item,568.26,3,25,Credit Card,3.3
+ORD-11633,13-01-2023,Customer_1634,Delhi,Books,Non-Fiction,Non-Fiction Item,456.96,1,10,DC,3.0
+ORD-10883,31-08-2024,Customer_884,Lucknow,Furniture,Tables,Tables Item,24961.51,1,5%,Net Banking,2.7
+ORD-10279,14-06-2024,Customer_280,Bangalore,Sports,Gym Equipment,Gym Equipment Item,13194.49,1,0%,UPI,
+ORD-10293,25-08-2023,Customer_294,Ahmedabad,Sports,Swimwear,Swimwear Item,12870.9,3,5,Debit Card,4.7
+ORD-11871,24-05-2023,Customer_1872,Bombay,Books,Children,Children Item,705.12,1,30,Cash,3.8
+ORD-10400,02-06-2023,,Mumbai,Electronics,Laptops,Laptop Pro,28952.81,6,0,DC,1.9
+ORD-10122,15-08-2023,,Pune,Clothing,Shoes,Shoes Item,3116.29,9,10,UPI,3.3
+ORD-11207,06-01-2024,Customer_1208,Chennai,Electronics,Tablets,Tablet Pro,21903.31,1,20,Debit Card,2.6
+ORD-10202,20-08-2023,Customer_203,Kolkata,Books,Non-Fiction,Non-Fiction Item,715.5,1,0,UPI,2.6
+ORD-11462,2024/03/10,Customer_1463,Mumbai,Electronics,Laptops,Laptop Pro,27122.8,1,10,Net Banking,1.7
+ORD-10835,30-10-2023,Customer_836,Kolkata,Clothing,Shirts,Shirts Item,2974.01,1,15,Credit Card,1.9
+ORD-10246,04-06-2024,Customer_247,Pune,Electronics,Laptops,Laptop Pro,41233.0,2,30,UPI,2.6
+ORD-11439,08-02-2024,Customer_1440,Bangalore,Clothing,Jackets,Jackets Item,2448.52,1,0,Net Banking,4.9
+ORD-11733,2023/07/10,Customer_1734,Jaipur,Sports,Yoga Mats,Yoga Mats Item,,1,30,,2.4
+ORD-11798,2024/11/03,Customer_1799,Jaipur,Books,Academic,Academic Item,1081.16,1,0,Debit Card,2.0
+ORD-11951,11-11-2023,Customer_1952,Jaipur,Clothing,Dresses,Dresses Item,2669.29,8,0,UPI,4.6
+ORD-11707,30-03-2023,Customer_1708,Bangalore,Electronics,Headphones,Headphone Pro,24761.16,3,30,Net Banking,3.9
+ORD-11930,28-05-2023,,Hyderabad,Books,Non-Fiction,Non-Fiction Item,1245.12,1,10,Net Banking,3.1
+ORD-11153,31-08-2024,,Pune,Clothing,Shoes,Shoes Item,2560.6,1,20%,Cash,1.5
+ORD-11661,21-11-2023,Customer_1662,Pune,Furniture,Sofas,Sofas Item,15153.45,1,0,CC,2.2
+ORD-11426,11-07-2024,Customer_1427,Jaipur,Clothing,Shirts,Shirts Item,2897.67,1,0,Debit Card,3.9
+ORD-10384,02-10-2023,Customer_385,Lucknow,Books,Academic,Academic Item,498.5,2,20,Net Banking,2.2
+ORD-11803,31-08-2023,Customer_1804,Jaipur,Sports,Swimwear,Swimwear Item,1844.09,4,5%,UPI,2.8
+ORD-11759,07-09-2023,Customer_1760,Jaipur,Books,Non-Fiction,Non-Fiction Item,915.69,6,0,UPI,3.3
+ORD-10854,23-08-2023,Customer_855,Ahmedabad,Books,Fiction,Fiction Item,895.72,3,20,,1.7
+ORD-11589,11-11-2023,Customer_1590,Jaipur,Furniture,Beds,Beds Item,21421.94,4,10,UPI,4.8
+ORD-10219,07-08-2024,Customer_220,Pune,Furniture,Shelves,Shelves Item,29527.05,1,10,,1.7
+ORD-10641,2024/05/11,Customer_642,Bombay,Sports,Bikes,Bikes Item,9528.95,3,10,Debit Card,1.7
+ORD-10001,2024/04/04,Customer_2,Ahmedabad,Furniture,Tables,Tables Item,24263.29,1,0,UPI,1.6
+ORD-10112,31-05-2024,Customer_113,Jaipur,Furniture,Tables,Tables Item,19363.97,1,5,upi,3.8
+ORD-10698,17-12-2023,Customer_699,Lucknow,Electronics,Headphones,Headphone Pro,68674.63,2,5,Debit Card,3.8
+ORD-11969,2024/03/12,Customer_1970,Chennai,Electronics,Cameras,Camera Pro,18424.65,6,0,DC,3.1
+ORD-10951,11-09-2023,Customer_952,Mumbai,Furniture,Sofas,Sofas Item,18408.75,1,15,Net Banking,2.8
+ORD-11648,10-02-2024,,Mumbai,Groceries,Vegetables,Vegetables Item,103.52,4,10,Cash,2.0
+ORD-11636,2024/02/01,Customer_1637,Bangalore,Groceries,Snacks,Snacks Item,387.46,0,25,Net Banking,1.0
+ORD-11793,11-08-2023,,Hyderabad,Books,Children,Children Item,483.75,1,15,Credit Card,3.3
+ORD-11410,28-01-2024,Customer_1411,Lucknow,Furniture,Sofas,Sofas Item,32100.43,5,0,UPI,1.7
+ORD-11409,27-03-2024,Customer_1410,Lucknow,Groceries,Beverages,Beverages Item,189.48,7,20,UPI,2.5
+ORD-11533,01-12-2024,,Delhi,Furniture,Sofas,Sofas Item,41051.75,4,0,Net Banking,4.4
+ORD-11291,14-02-2023,,Ahmedabad,Clothing,Shoes,Shoes Item,1973.73,1,0,Credit Card,3.5
+ORD-11856,14-10-2023,Customer_1857,Lucknow,Furniture,Sofas,Sofas Item,103100.62,1,25,Credit Card,4.2
+ORD-10441,07-02-2023,,Chennai,Furniture,Sofas,Sofas Item,47068.86,1,5,Cash,3.6
+ORD-11520,04-08-2024,Customer_1521,Ahmedabad,Sports,Swimwear,Swimwear Item,3591.75,10,15,Cash,3.9
+ORD-11136,03-10-2023,Customer_1137,Jaipur,Furniture,Sofas,Sofas Item,40290.67,13,15,Debit Card,2.2
+ORD-11715,22-09-2023,Customer_1716,Bengaluru,Books,Children,Children Item,235.8,1,10,Credit Card,2.9
+ORD-11256,31-03-2023,Customer_1257,Hyderabad,Sports,Balls,Balls Item,8335.33,2,10,UPI,3.0
+ORD-11912,25-04-2024,Customer_1913,Lucknow,Clothing,Shirts,Shirts Item,2117.61,1,20,UPI,1.7
+ORD-11631,10-01-2024,Customer_1632,Pune,Books,Children,Children Item,362.36,1,10,Debit Card,5.0
+ORD-11695,2024/05/08,Customer_1696,Jaipur,Clothing,Dresses,Dresses Item,2693.29,1,10,Credit Card,2.2
+ORD-11397,2023/11/06,Customer_1398,Delhi,Clothing,Shirts,Shirts Item,4384.72,1,25,Cash,4.6
+ORD-10663,04-08-2023,Customer_664,Chennai,Electronics,Cameras,Camera Pro,35543.15,1,25,Debit Card,2.8
+ORD-11883,23-03-2023,Customer_1884,Jaipur,Groceries,Vegetables,Vegetables Item,839.25,1,15%,Credit Card,1.1
+ORD-11257,14-07-2023,Customer_1258,Mumbai,Sports,Bikes,Bikes Item,12147.29,1,10,UPI,1.4
+ORD-11839,15-06-2023,Customer_1840,Lucknow,Furniture,Tables,Tables Item,26445.89,4,0,Debit Card,4.3
+ORD-11700,30-07-2024,Customer_1701,Bombay,Clothing,Jackets,Jackets Item,,1,0,Debit Card,1.2
+ORD-10317,02-12-2023,Customer_318,Jaipur,Sports,Bikes,Bikes Item,11857.54,6,0,Credit Card,1.1
+ORD-10648,23-11-2024,Customer_649,Chennai,Furniture,Sofas,Sofas Item,8999.5,2,15,Net Banking,4.3
+ORD-11434,18-10-2023,Customer_1435,Hyderabad,Furniture,Beds,Beds Item,16443.6,8,0,Debit Card,2.2
+ORD-11479,12-03-2023,Customer_1480,Chennai,Books,Academic,Academic Item,,2,20,UPI,1.3
+ORD-10709,10-03-2024,Customer_710,,Groceries,Vegetables,Vegetables Item,270.19,8,5%,Debit Card,3.7
+ORD-11382,24-01-2023,Customer_1383,Mumbai,Electronics,Headphones,Headphone Pro,,1,10,Credit Card,1.1
+ORD-11282,16-11-2023,Customer_1283,Delhi,Groceries,Dairy,Dairy Item,339.23,2,10,Net Banking,3.9
+ORD-11768,29-03-2023,Customer_1769,Pune,Sports,Swimwear,Swimwear Item,15252.43,1,0,UPI,3.9
+ORD-10972,10-08-2024,Customer_973,Mumbai,Books,Comics,Comics Item,795.27,1,5,upi,4.7
+ORD-10627,25-01-2023,Customer_628,Bangalore,Electronics,Headphones,Headphone Pro,35346.51,1,0,Credit Card,2.8
+ORD-10632,27-01-2023,Customer_633,Kolkata,Electronics,Headphones,Headphone Pro,63496.88,2,10,Debit Card,3.5
+ORD-11306,07-10-2024,Customer_1307,Chennai,Groceries,Vegetables,Vegetables Item,317.64,1,0,Credit Card,2.9
+ORD-11400,17-12-2024,Customer_1401,Jaipur,Books,Comics,Comics Item,-924.1,4,30,Credit Card,
+ORD-11408,07-03-2023,Customer_1409,Bangalore,Clothing,Dresses,Dresses Item,1225.27,1,0,Cash,4.1
+ORD-11248,2024/11/26,Customer_1249,Pune,Furniture,Tables,Tables Item,15379.36,2,20%,Debit Card,4.0
+ORD-11984,24-03-2023,Customer_1985,Bengaluru,Groceries,Fruits,Fruits Item,,9,20,Net Banking,
+ORD-11254,16-02-2024,Customer_1255,Bangalore,Electronics,Phones,Phone Pro,23475.33,2,0,Net Banking,1.7
+ORD-11496,09-06-2023,Customer_1497,Mumbai,Sports,Yoga Mats,Yoga Mats Item,14529.48,1,10,Debit Card,3.8
+ORD-11371,04-02-2023,Customer_1372,Delhi,Groceries,Beverages,Beverages Item,658.22,2,5,Debit Card,3.3
+ORD-11529,20-07-2023,Customer_1530,Lucknow,Electronics,Phones,Phone Pro,58662.44,1,10,Credit Card,3.6
+ORD-11663,13-11-2024,Customer_1664,Delhi,Clothing,Shoes,Shoes Item,3178.93,12,5,Net Banking,2.0
+ORD-11354,15-07-2024,Customer_1355,Delhi,Electronics,Headphones,Headphone Pro,51391.66,3,25,Net Banking,3.2
+ORD-11821,03-12-2024,Customer_1822,Pune,Electronics,Laptops,Laptop Pro,31497.92,10,25,Debit Card,2.4
+ORD-11977,21-03-2024,Customer_1978,Mumbai,Electronics,Phones,Phone Pro,33730.98,8,30,Cash,2.1
+ORD-11950,29-05-2024,Customer_1951,Jaipur,Books,Academic,Academic Item,1190.1,3,5,CC,2.4
+ORD-11643,24-04-2023,,Lucknow,Sports,Gym Equipment,Gym Equipment Item,13700.12,2,10,Credit Card,3.8
+ORD-11897,28-12-2024,Customer_1898,Hyderabad,Furniture,Beds,Beds Item,58140.17,520,25,,4.8
+ORD-10795,06-11-2023,Customer_796,Bangalore,Electronics,Phones,Phone Pro,43335.48,1,25,UPI,4.0
+ORD-10645,13-09-2023,Customer_646,Delhi,Furniture,Shelves,Shelves Item,30599.84,1,20,Debit Card,4.4
+ORD-11012,02-04-2024,Customer_1013,Lucknow,Groceries,Fruits,Fruits Item,235.08,4,0,upi,4.1
+ORD-11887,18-02-2024,Customer_1888,Hyderabad,Furniture,Beds,Beds Item,13234.39,1,0,UPI,4.9
+ORD-10556,03-02-2024,,Mumbai,Groceries,Beverages,Beverages Item,154.2,1,5,Net Banking,3.5
+ORD-10681,17-05-2024,Customer_682,Hyderabad,Groceries,Beverages,Beverages Item,334.03,2,30,Cash,2.7
+ORD-10577,23-09-2023,Customer_578,Mumbai,Electronics,Phones,Phone Pro,33280.1,1,0,CC,3.9
+ORD-11819,09-11-2023,Customer_1820,Bangalore,Groceries,Fruits,Fruits Item,183.27,1,0,Net Banking,2.1
+ORD-11109,18-08-2023,Customer_1110,Bangalore,Sports,Swimwear,Swimwear Item,9680.24,1,0,Credit Card,4.5
+ORD-11266,17-12-2024,Customer_1267,Lucknow,Sports,Gym Equipment,Gym Equipment Item,10600.03,1,15,,1.5
+ORD-11722,31-01-2024,Customer_1723,Mumbai,Furniture,Sofas,Sofas Item,46750.16,6,0,UPI,2.0
+ORD-11183,09-01-2023,Customer_1184,Chennai,Furniture,Chairs,Chairs Item,18235.61,1,0,CC,3.7
+ORD-10524,26-08-2024,Customer_525,Lucknow,Books,Comics,Comics Item,315.55,1,15,Net Banking,2.7
+ORD-11059,09-04-2024,Customer_1060,Chennai,Clothing,Shirts,Shirts Item,1706.85,5,5,Debit Card,1.7
+ORD-10540,28-07-2023,Customer_541,Mumbai,Groceries,Fruits,Fruits Item,264.19,1,30,UPI,3.9
+ORD-11194,24-06-2024,Customer_1195,Pune,Groceries,Beverages,Beverages Item,473.88,1,5,Credit Card,2.5
+ORD-11678,19-01-2023,Customer_1679,Ahmedabad,Electronics,Tablets,Tablet Pro,43320.38,1,20,Cash,2.6
+ORD-10748,26-11-2023,Customer_749,Lucknow,Furniture,Chairs,Chairs Item,45086.21,2,20,Cash,1.8
+ORD-11900,07-05-2023,,Hyderabad,Books,Comics,Comics Item,268.67,4,20,Credit Card,4.2
+ORD-11430,22-10-2023,Customer_1431,Chennai,Clothing,Pants,Pants Item,4872.74,1,0,CC,4.5
+ORD-10484,19-06-2023,Customer_485,Pune,Clothing,Jackets,Jackets Item,1981.23,1,10,UPI,2.4
+ORD-11757,2024/12/03,Customer_1758,Ahmedabad,Furniture,Beds,Beds Item,44489.94,3,0,Debit Card,3.7
+ORD-10095,22-06-2024,Customer_96,Pune,Books,Academic,Academic Item,963.55,1,0,Cash,2.0
+ORD-11020,01-03-2023,Customer_1021,Delhi,Groceries,Fruits,Fruits Item,286.0,3,30,Cash,1.6
+ORD-10563,24-06-2023,Customer_564,Ahmedabad,Groceries,Dairy,Dairy Item,467.51,12,5,Cash,4.7
+ORD-11264,02-11-2023,Customer_1265,,Books,Non-Fiction,Non-Fiction Item,1131.3,2,5,UPI,1.1
+ORD-10742,2023/04/03,Customer_743,Bengaluru,Groceries,Snacks,Snacks Item,357.7,1,20,UPI,2.2
+ORD-10863,27-06-2024,Customer_864,Kolkata,Furniture,Chairs,Chairs Item,23747.67,4,25,,2.5
+ORD-11598,27-07-2024,Customer_1599,Pune,Books,Comics,Comics Item,1362.59,1,5,Cash,4.0
+ORD-11714,29-04-2024,Customer_1715,Chennai,Sports,Swimwear,Swimwear Item,8664.04,1,15,Cash,4.9
+ORD-11484,17-06-2024,Customer_1485,Chennai,Sports,Swimwear,Swimwear Item,6222.67,11,25,Net Banking,2.5
+ORD-10891,2024/10/02,Customer_892,Jaipur,Sports,Gym Equipment,Gym Equipment Item,349759.26,1,20,Credit Card,3.2
+ORD-11577,12-07-2024,Customer_1578,Lucknow,Electronics,Tablets,Tablet Pro,50183.9,3,20,Net Banking,4.6
+ORD-11038,15-08-2023,,Chennai,Clothing,Pants,Pants Item,3350.78,0,0,,
+ORD-10206,05-12-2023,Customer_207,Hyderabad,Clothing,Jackets,Jackets Item,1150.11,4,0,CC,1.7
+ORD-10392,09-04-2024,Customer_393,Mumbai,Books,Comics,Comics Item,1535.47,4,0,CC,1.8
+ORD-10794,12-01-2023,Customer_795,Chennai,Sports,Gym Equipment,Gym Equipment Item,6450.78,5,10,Credit Card,1.0
+ORD-10870,28-02-2024,Customer_871,Delhi,Books,Fiction,Fiction Item,509.91,9,5,UPI,3.3
+ORD-10397,20-09-2023,,Delhi,Furniture,Shelves,Shelves Item,31653.2,1,30,Credit Card,4.3
+ORD-10766,26-01-2024,Customer_767,,Electronics,Laptops,Laptop Pro,70346.48,3,25,Cash,1.5
+ORD-11889,15-11-2023,Customer_1890,Pune,Sports,Balls,Balls Item,5853.75,2,25,Net Banking,3.1
+ORD-11241,23-09-2023,Customer_1242,Chennai,Electronics,Cameras,Camera Pro,49605.35,4,20,Credit Card,1.1
+ORD-11028,10-01-2023,Customer_1029,Ahmedabad,Sports,Balls,Balls Item,8281.86,1,30,Credit Card,2.1
+ORD-11792,29-05-2023,Customer_1793,Jaipur,Groceries,Vegetables,Vegetables Item,534.67,1,20,Debit Card,1.0
+ORD-10642,21-01-2023,Customer_643,Mumbai,Books,Academic,Academic Item,569.17,1,0,Net Banking,1.1
+ORD-11941,26-04-2024,Customer_1942,Chennai,Books,Academic,Academic Item,529.91,3,30,Credit Card,4.3
+ORD-10612,27-10-2023,Customer_613,Bangalore,Books,Non-Fiction,Non-Fiction Item,929.72,1,20,Net Banking,3.3
+ORD-11762,25-08-2023,,Jaipur,Electronics,Headphones,Headphone Pro,58125.58,1,0,Credit Card,4.1
+ORD-10960,18-05-2023,Customer_961,,Books,Comics,Comics Item,556.86,2,10,Net Banking,2.0
+ORD-11570,07-06-2023,Customer_1571,Pune,Groceries,Beverages,Beverages Item,288.03,2,30,Credit Card,2.0
+ORD-10725,30-07-2023,Customer_726,,Books,Non-Fiction,Non-Fiction Item,1097.84,1,10,Debit Card,1.6
+ORD-10683,05-04-2024,Customer_684,Bangalore,Furniture,Sofas,Sofas Item,10410.14,6,20,Debit Card,2.8
+ORD-10098,24-09-2024,Customer_99,Mumbai,Sports,Bikes,Bikes Item,21960.08,1,30,Cash,2.0
+ORD-10804,04-05-2024,Customer_805,Ahmedabad,Sports,Swimwear,Swimwear Item,5580.75,4,0,Net Banking,3.6
+ORD-11751,05-02-2023,Customer_1752,,Groceries,Beverages,Beverages Item,296.93,1,30,Net Banking,4.8
+ORD-11597,26-06-2024,,Jaipur,Furniture,Shelves,Shelves Item,29195.59,1,20,Net Banking,4.0
+ORD-10406,2024/05/22,Customer_407,Lucknow,Clothing,Pants,Pants Item,2330.01,6,0,Net Banking,3.9
+ORD-10502,08-10-2023,Customer_503,Delhi,Sports,Bikes,Bikes Item,4377.44,2,0,Net Banking,3.1
+ORD-11071,18-01-2023,Customer_1072,Delhi,Books,Children,Children Item,941.92,5,10,Net Banking,1.2
+ORD-11056,23-04-2024,Customer_1057,Pune,Groceries,Dairy,Dairy Item,431.13,1,10,Net Banking,1.6
+ORD-10929,24-10-2024,Customer_930,Delhi,Books,Fiction,Fiction Item,451.57,1,15,UPI,2.1
+ORD-10779,21-03-2024,Customer_780,Bengaluru,Furniture,Beds,Beds Item,28926.07,4,0,Cash,3.8
+ORD-11863,08-04-2023,Customer_1864,Hyderabad,Books,Academic,Academic Item,438.69,4,0,Net Banking,1.8
+ORD-10200,25-07-2023,Customer_201,Kolkata,Clothing,Pants,Pants Item,1970.65,1,25,Cash,4.6
+ORD-10134,2024/02/11,Customer_135,Kolkata,Sports,Swimwear,Swimwear Item,5306.47,4,10,CC,3.2
+ORD-11051,28-08-2023,Customer_1052,Pune,Electronics,Headphones,Headphone Pro,19919.98,1,0,Debit Card,3.1
+ORD-10040,12-09-2023,Customer_41,Delhi,Groceries,Fruits,Fruits Item,99.61,1,20,Net Banking,1.1
+ORD-11017,15-09-2024,Customer_1018,Ahmedabad,Groceries,Fruits,Fruits Item,169.04,1,0,Cash,1.8
+ORD-10230,22-07-2024,,Bangalore,Electronics,Cameras,Camera Pro,31870.98,1,0,Credit Card,4.0
+ORD-11513,2024/11/27,Customer_1514,Chennai,Groceries,Dairy,Dairy Item,100.15,4,10,DC,4.8
+ORD-11796,2024/08/09,Customer_1797,Pune,Groceries,Vegetables,Vegetables Item,166.84,5,10,Debit Card,3.4
+ORD-10378,2024/12/02,Customer_379,Lucknow,Furniture,Shelves,Shelves Item,28684.51,4,25,Net Banking,2.9
+ORD-10288,25-08-2023,Customer_289,Pune,Books,Academic,Academic Item,248.97,2,0,Net Banking,1.2
+ORD-10418,27-10-2023,Customer_419,Jaipur,Groceries,Vegetables,Vegetables Item,461.77,1,25,Net Banking,2.6
+ORD-11698,12-09-2023,Customer_1699,Mumbai,Sports,Yoga Mats,Yoga Mats Item,2321.74,1,15,UPI,3.6
+ORD-10391,04-02-2023,Customer_392,Chennai,Groceries,Snacks,Snacks Item,184.88,1,25,Credit Card,1.5
+ORD-10592,13-02-2024,Customer_593,Delhi,Furniture,Beds,Beds Item,47875.95,1,10,UPI,2.6
+ORD-11522,30-12-2024,Customer_1523,Bengaluru,Electronics,Tablets,Tablet Pro,64468.3,2,20,UPI,3.8
+ORD-11162,22-09-2024,Customer_1163,Chennai,Sports,Bikes,Bikes Item,8645.38,1,0,Credit Card,
+ORD-11086,2023/06/25,Customer_1087,Bengaluru,Books,Children,Children Item,685.17,1,0,Debit Card,3.5
+ORD-11495,21-06-2024,Customer_1496,Hyderabad,Electronics,Cameras,Camera Pro,31814.0,4,20,CC,1.7
+ORD-10647,14-01-2023,Customer_648,Bengaluru,Furniture,Tables,Tables Item,50244.21,1,0,Net Banking,
+ORD-11152,14-05-2024,Customer_1153,Ahmedabad,Clothing,Shoes,Shoes Item,1018.6,2,15,Debit Card,2.7
+ORD-11367,08-04-2023,Customer_1368,Chennai,Clothing,Shirts,Shirts Item,5984.32,8,20,Net Banking,
+ORD-10520,24-10-2023,Customer_521,Chennai,Furniture,Beds,Beds Item,19132.63,3,0,Cash,1.2
+ORD-11862,24-02-2024,,Bombay,Books,Non-Fiction,Non-Fiction Item,311.07,1,25,DC,2.8
+ORD-11880,20-01-2024,Customer_1881,Chennai,Sports,Gym Equipment,Gym Equipment Item,5738.67,2,0,CC,2.9
+ORD-10064,17-05-2024,Customer_65,Jaipur,Furniture,Chairs,Chairs Item,42088.92,3,0,Credit Card,3.3
+ORD-11836,29-04-2023,Customer_1837,Kolkata,Electronics,Laptops,Laptop Pro,22129.13,3,0,Net Banking,1.7
+ORD-10014,01-09-2024,Customer_15,Delhi,Clothing,Shirts,Shirts Item,3833.56,1,20,Debit Card,1.8
+ORD-11180,07-01-2024,Customer_1181,Hyderabad,Electronics,Phones,Phone Pro,57321.81,1,5,UPI,4.3
+ORD-11064,26-01-2023,Customer_1065,,Sports,Gym Equipment,Gym Equipment Item,18281.44,1,30,,1.2
+ORD-10492,04-09-2023,Customer_493,Hyderabad,Furniture,Shelves,Shelves Item,28297.6,1,0,DC,2.8
+ORD-10379,2024/01/11,Customer_380,Kolkata,Electronics,Laptops,Laptop Pro,57161.36,1,0,Net Banking,1.5
+ORD-10187,29-05-2024,Customer_188,Ahmedabad,Books,Fiction,Fiction Item,1237.92,1,0,Net Banking,2.0
+ORD-10763,2024/02/26,Customer_764,Kolkata,Clothing,Pants,Pants Item,2456.96,5,5,Cash,4.6
+ORD-10216,25-05-2024,Customer_217,Mumbai,Sports,Balls,Balls Item,9149.7,8,0,Net Banking,1.7
+ORD-10791,14-09-2024,Customer_792,Chennai,Clothing,Pants,Pants Item,,1,5%,UPI,1.5
+ORD-11076,01-01-2023,Customer_1077,Bangalore,Electronics,Headphones,Headphone Pro,31368.35,1,10,CC,1.6
+ORD-10878,24-08-2024,Customer_879,Pune,Groceries,Fruits,Fruits Item,70.71,4,10,Credit Card,4.3
+ORD-10337,31-10-2024,Customer_338,Mumbai,Clothing,Jackets,Jackets Item,1241.96,1,0,,4.5
+ORD-11772,12-09-2024,,Jaipur,Books,Children,Children Item,399.25,1,0,Credit Card,4.6
+ORD-10719,2023/09/27,Customer_720,Lucknow,Furniture,Shelves,Shelves Item,32191.22,3,0,Cash,2.1
+ORD-11748,2024/08/08,Customer_1749,Kolkata,Groceries,Snacks,Snacks Item,117.79,7,0,Net Banking,2.1
+ORD-10295,14-09-2024,Customer_296,Pune,Furniture,Chairs,Chairs Item,36901.47,2,20,UPI,1.2
+ORD-11725,13-12-2024,Customer_1726,Jaipur,Furniture,Tables,Tables Item,36532.84,1,0,upi,2.4
+ORD-11016,18-11-2023,Customer_1017,Delhi,Groceries,Beverages,Beverages Item,319.12,2,25,Cash,4.0
+ORD-11275,04-02-2023,Customer_1276,,Sports,Swimwear,Swimwear Item,346274.81,1,30,Cash,1.4
+ORD-11750,31-03-2023,Customer_1751,Bangalore,Sports,Bikes,Bikes Item,10733.66,1,5%,Cash,4.9
+ORD-11485,31-12-2023,Customer_1486,Lucknow,Groceries,Snacks,Snacks Item,,4,30,CC,2.4
+ORD-10455,19-01-2024,Customer_456,Jaipur,Furniture,Shelves,Shelves Item,81741.99,1,25,Net Banking,2.6
+ORD-10795,06-11-2023,Customer_796,Bangalore,Electronics,Phones,Phone Pro,43335.48,3,25,UPI,4.0
+ORD-10815,15-10-2023,Customer_816,Jaipur,Groceries,Snacks,Snacks Item,591.12,6,10,UPI,2.1
+ORD-11886,10-07-2024,Customer_1887,Lucknow,Books,Non-Fiction,Non-Fiction Item,443.3,1,30,Cash,3.0
+ORD-10269,28-11-2024,Customer_270,,Furniture,Beds,Beds Item,32467.13,3,0,UPI,1.8
+ORD-10995,04-05-2024,Customer_996,Jaipur,Furniture,Beds,Beds Item,23122.04,1,20,UPI,
+ORD-10201,16-05-2024,Customer_202,Delhi,Sports,Balls,Balls Item,4934.01,1,20,DC,3.1
+ORD-10161,22-03-2023,Customer_162,Lucknow,Electronics,Tablets,Tablet Pro,37344.54,1,0,DC,3.7
+ORD-11579,27-12-2024,Customer_1580,Jaipur,Electronics,Cameras,Camera Pro,47023.0,7,5,Credit Card,4.0
+ORD-10729,21-04-2023,Customer_730,Ahmedabad,Electronics,Cameras,Camera Pro,36117.06,3,0,Credit Card,3.4
+ORD-10401,06-04-2023,Customer_402,Hyderabad,Electronics,Tablets,Tablet Pro,31482.55,892,0,UPI,2.3
+ORD-10702,17-02-2023,Customer_703,Pune,Sports,Bikes,Bikes Item,3447.17,5,5,Cash,4.8
+ORD-11500,15-09-2024,Customer_1501,Bombay,Sports,Balls,Balls Item,7573.28,1,5,Net Banking,2.2
+ORD-11845,13-11-2023,Customer_1846,Delhi,Electronics,Laptops,Laptop Pro,32718.27,3,10,Cash,1.4
+ORD-11795,26-07-2024,Customer_1796,,Clothing,Pants,Pants Item,641.34,3,0,UPI,2.8
+ORD-11129,16-07-2023,Customer_1130,Jaipur,Groceries,Beverages,Beverages Item,147326.06,1,10%,Net Banking,1.1
+ORD-10565,06-06-2023,Customer_566,Mumbai,Electronics,Cameras,Camera Pro,28953.7,2,30,Net Banking,4.4
+ORD-11413,06-09-2023,Customer_1414,Hyderabad,Sports,Balls,Balls Item,6936.96,1,0,Cash,2.3
+ORD-11021,08-05-2024,Customer_1022,Delhi,Groceries,Fruits,Fruits Item,171200.1,1,15,Credit Card,3.9
+ORD-11025,17-02-2024,Customer_1026,Hyderabad,Books,Children,Children Item,981.31,3,0,Debit Card,2.5
+ORD-11411,21-09-2023,Customer_1412,Chennai,Sports,Balls,Balls Item,8684.65,9,0,DC,2.5
+ORD-11895,01-07-2023,Customer_1896,Bombay,Groceries,Dairy,Dairy Item,329.76,1,10,Credit Card,1.3
+ORD-11585,27-08-2024,Customer_1586,Kolkata,Clothing,Shoes,Shoes Item,2274.48,0,5,Debit Card,3.3
+ORD-11955,2024/10/21,Customer_1956,Chennai,Groceries,Vegetables,Vegetables Item,184.44,1,10%,Cash,3.3
+ORD-11104,15-06-2024,,Jaipur,Groceries,Beverages,Beverages Item,197.66,7,15,Net Banking,
+ORD-10205,04-03-2024,Customer_206,Delhi,Sports,Balls,Balls Item,11087.78,7,0,Net Banking,3.2
+ORD-10034,19-04-2023,Customer_35,Pune,Furniture,Beds,Beds Item,18303.09,1,25,UPI,2.7
+ORD-11966,29-02-2024,Customer_1967,Jaipur,Sports,Swimwear,Swimwear Item,,1,0,Credit Card,2.0
+ORD-10775,2024/06/27,Customer_776,Mumbai,Groceries,Vegetables,Vegetables Item,443.97,1,10,UPI,2.6
+ORD-10508,21-03-2023,Customer_509,Chennai,Sports,Balls,Balls Item,7707.85,0,30,Credit Card,4.3
+ORD-11451,10-11-2024,Customer_1452,Ahmedabad,Groceries,Snacks,Snacks Item,237.44,1,20,UPI,3.5
+ORD-11478,21-05-2024,Customer_1479,Hyderabad,Groceries,Dairy,Dairy Item,360.74,3,0,Cash,1.6
+ORD-10148,15-05-2024,Customer_149,Bangalore,Books,Academic,Academic Item,427.6,10,0,,4.9
+ORD-11390,19-07-2024,Customer_1391,Kolkata,Groceries,Dairy,Dairy Item,269.43,1,25,UPI,2.1
+ORD-10091,2023/05/27,Customer_92,Ahmedabad,Clothing,Shirts,Shirts Item,1913.17,3,0,Cash,4.9
+ORD-11363,13-12-2023,Customer_1364,Hyderabad,Books,Non-Fiction,Non-Fiction Item,792.72,3,20,Net Banking,1.6
+ORD-10897,2023/10/26,Customer_898,Hyderabad,Books,Fiction,Fiction Item,2959.31,5,5,Debit Card,3.8
+ORD-10564,2023/06/12,Customer_565,Pune,Groceries,Beverages,Beverages Item,317.52,5,0,Debit Card,1.9
+ORD-11369,16-04-2024,,Bangalore,Sports,Gym Equipment,Gym Equipment Item,4225.8,1,10,Net Banking,2.4
+ORD-10776,15-12-2024,Customer_777,Ahmedabad,Sports,Yoga Mats,Yoga Mats Item,5422.51,1,10,Credit Card,1.4
+ORD-10241,02-09-2024,Customer_242,Ahmedabad,Groceries,Snacks,Snacks Item,277.35,8,5,,3.3
+ORD-10013,2024/11/08,Customer_14,Jaipur,Furniture,Shelves,Shelves Item,14121.16,2,5,DC,1.7
+ORD-10315,27-10-2024,Customer_316,Delhi,Groceries,Beverages,Beverages Item,208.68,1,30,UPI,3.5
+ORD-10600,27-05-2024,Customer_601,Lucknow,Clothing,Dresses,Dresses Item,2613.79,1,15,Debit Card,3.9
+ORD-10387,11-02-2024,Customer_388,Bangalore,Books,Fiction,Fiction Item,610.27,1,0,Debit Card,3.0
+ORD-11297,27-02-2023,Customer_1298,Pune,Sports,Yoga Mats,Yoga Mats Item,14057.39,4,15,UPI,2.8
+ORD-10166,30-03-2023,Customer_167,Lucknow,Groceries,Dairy,Dairy Item,359.02,3,0,Cash,1.9
+ORD-10840,25-07-2024,Customer_841,Lucknow,Groceries,Beverages,Beverages Item,231.29,1,15,UPI,4.6
+ORD-10020,16-11-2024,Customer_21,Hyderabad,Groceries,Snacks,Snacks Item,435.36,4,0%,UPI,1.3
+ORD-10646,02-10-2023,Customer_647,Hyderabad,Furniture,Chairs,Chairs Item,28284.87,3,25,Net Banking,2.3
+ORD-11842,19-03-2024,Customer_1843,Kolkata,Sports,Yoga Mats,Yoga Mats Item,4923.49,1,0,,4.4
+ORD-11508,12-08-2024,Customer_1509,Lucknow,Books,Academic,Academic Item,,1,0,UPI,2.4
+ORD-11154,28-11-2023,Customer_1155,Hyderabad,Books,Academic,Academic Item,985.78,0,30,UPI,3.9
+ORD-11528,15-06-2024,Customer_1529,Delhi,Groceries,Dairy,Dairy Item,405.22,11,25,Cash,3.3
+ORD-10831,10-08-2024,Customer_832,Chennai,Sports,Yoga Mats,Yoga Mats Item,16007.86,1,5,Cash,1.9
+ORD-11267,25-05-2024,Customer_1268,Hyderabad,Sports,Bikes,Bikes Item,20060.59,1,15,Net Banking,4.3
+ORD-11590,16-08-2024,Customer_1591,Mumbai,Electronics,Laptops,Laptop Pro,23151.65,8,30,Net Banking,2.1
+ORD-11899,26-12-2023,Customer_1900,Ahmedabad,Electronics,Laptops,Laptop Pro,21796.17,0,20,Net Banking,1.5
+ORD-10562,03-06-2024,Customer_563,Chennai,Groceries,Vegetables,Vegetables Item,,1,10,UPI,3.2
+ORD-11368,01-11-2023,Customer_1369,Jaipur,Clothing,Shoes,Shoes Item,1981.13,3,0,Cash,2.9
+ORD-10686,18-10-2024,Customer_687,Delhi,Furniture,Shelves,Shelves Item,22990.14,2,15,Net Banking,3.6
+ORD-10957,12-02-2024,Customer_958,Mumbai,Electronics,Laptops,Laptop Pro,62490.95,1,0,Debit Card,4.7
+ORD-10189,19-04-2023,Customer_190,Ahmedabad,Sports,Gym Equipment,Gym Equipment Item,8879.75,1,10,Credit Card,2.8
+ORD-11806,10-10-2023,Customer_1807,Jaipur,Groceries,Snacks,Snacks Item,229.61,9,0,Cash,3.1
+ORD-10975,19-06-2023,Customer_976,,Electronics,Tablets,Tablet Pro,13219.94,1,0,DC,2.6
+ORD-10699,11-06-2023,Customer_700,Ahmedabad,Furniture,Tables,Tables Item,26278.53,14,15,Debit Card,1.5
+ORD-11499,2024/05/06,Customer_1500,Pune,Clothing,Pants,Pants Item,3561.69,1,20,Cash,2.2
+ORD-11705,05-10-2023,Customer_1706,Jaipur,Groceries,Vegetables,Vegetables Item,199.2,1,0,Cash,
+ORD-10510,18-07-2024,Customer_511,Ahmedabad,Books,Children,Children Item,617.23,2,25,Cash,4.1
+ORD-11082,26-04-2024,Customer_1083,Hyderabad,Books,Non-Fiction,Non-Fiction Item,841.57,1,20,CC,2.4
+ORD-10474,15-09-2023,Customer_475,Delhi,Sports,Balls,Balls Item,5427.09,2,15,Net Banking,2.8
+ORD-11584,25-03-2023,,Jaipur,Furniture,Beds,Beds Item,21411.39,1,5,CC,4.1
+ORD-10856,03-12-2023,Customer_857,Hyderabad,Furniture,Chairs,Chairs Item,22232.77,1,0,Cash,2.4
+ORD-10747,23-06-2024,Customer_748,Ahmedabad,Electronics,Tablets,Tablet Pro,45195.6,2,30,Net Banking,2.6
+ORD-10252,12-08-2023,Customer_253,Ahmedabad,Groceries,Dairy,Dairy Item,67.51,7,0,UPI,2.4
+ORD-10021,13-03-2023,Customer_22,Chennai,Groceries,Dairy,Dairy Item,414.19,1,30,UPI,1.5
+ORD-11337,12-11-2023,Customer_1338,Jaipur,Groceries,Fruits,Fruits Item,196.44,1,0,CC,4.4
+ORD-10459,25-09-2023,Customer_460,Mumbai,Books,Children,Children Item,719.35,1,10,UPI,4.7
+ORD-11184,21-10-2023,,Pune,Sports,Gym Equipment,Gym Equipment Item,5756.76,1,0,CC,1.7
+ORD-10276,13-01-2024,Customer_277,Mumbai,Books,Academic,Academic Item,220.7,1,10,Net Banking,4.8
+ORD-10955,22-10-2024,Customer_956,Delhi,Clothing,Jackets,Jackets Item,3355.37,1,15,Net Banking,3.5
+ORD-11215,04-07-2023,Customer_1216,Mumbai,Books,Non-Fiction,Non-Fiction Item,613.37,10,0,Debit Card,3.2
+ORD-10385,2024/02/27,Customer_386,Chennai,Electronics,Laptops,Laptop Pro,11934.54,3,0,UPI,4.4
+ORD-10805,28-01-2023,Customer_806,Pune,Groceries,Snacks,Snacks Item,221.99,1,25,Credit Card,2.4
+ORD-11437,14-01-2023,Customer_1438,Delhi,Sports,Balls,Balls Item,7751.39,1,0,Credit Card,3.1
+ORD-11515,15-05-2024,Customer_1516,Jaipur,Sports,Swimwear,Swimwear Item,10841.95,1,25,UPI,1.2
+ORD-10343,11-06-2023,Customer_344,Mumbai,Sports,Balls,Balls Item,18642.19,3,30,Cash,1.3
+ORD-10769,11-02-2023,Customer_770,,Furniture,Sofas,Sofas Item,,1,0,Cash,5.0
+ORD-11332,29-01-2023,Customer_1333,Kolkata,Books,Children,Children Item,672.17,4,30,Credit Card,3.1
+ORD-11685,08-01-2023,Customer_1686,Lucknow,Furniture,Chairs,Chairs Item,33438.99,2,10,Debit Card,4.6
+ORD-10130,29-05-2024,Customer_131,Pune,Groceries,Fruits,Fruits Item,293.88,1,0,Debit Card,4.3
+ORD-11687,07-07-2024,Customer_1688,Lucknow,Sports,Bikes,Bikes Item,12688.59,1,0,UPI,3.0
+ORD-10871,12-07-2023,Customer_872,Hyderabad,Furniture,Sofas,Sofas Item,36644.22,1,25,Cash,3.3
+ORD-11123,27-08-2024,Customer_1124,Chennai,Furniture,Beds,Beds Item,61586.63,1,25,,
+ORD-11396,01-02-2024,,Hyderabad,Clothing,Shoes,Shoes Item,1628.84,6,10,Credit Card,1.2
+ORD-10087,17-05-2023,Customer_88,Mumbai,Sports,Yoga Mats,Yoga Mats Item,3393.26,5,30,UPI,2.4
+ORD-11482,2023/07/05,Customer_1483,Bengaluru,Groceries,Beverages,Beverages Item,214.71,1,0,Net Banking,2.6
+ORD-10330,30-03-2023,Customer_331,Ahmedabad,Electronics,Phones,Phone Pro,43580.18,2,20,Debit Card,3.1
+ORD-11238,21-02-2023,Customer_1239,Delhi,Sports,Gym Equipment,Gym Equipment Item,3527.64,1,5,Net Banking,3.3
+ORD-10466,18-12-2024,Customer_467,Chennai,Furniture,Sofas,Sofas Item,19248.11,2,0%,Cash,2.0
+ORD-10121,25-03-2024,Customer_122,Hyderabad,Electronics,Headphones,Headphone Pro,40523.35,1,5,Net Banking,1.0
+ORD-11638,13-01-2023,Customer_1639,,Clothing,Shoes,Shoes Item,2710.97,1,20,Credit Card,2.0
+ORD-11044,2024/12/17,Customer_1045,Ahmedabad,Furniture,Shelves,Shelves Item,44655.61,1,0,Debit Card,1.1
+ORD-11724,07-04-2024,Customer_1725,Chennai,Sports,Yoga Mats,Yoga Mats Item,10015.07,1,5,Credit Card,4.4
+ORD-11095,17-11-2024,Customer_1096,,Electronics,Phones,Phone Pro,19861.46,1,15,Cash,4.4
+ORD-11130,17-01-2024,Customer_1131,Delhi,Clothing,Jackets,Jackets Item,2783.18,4,5,Credit Card,1.9
+ORD-11294,2024/06/26,Customer_1295,Hyderabad,Groceries,Dairy,Dairy Item,334.31,1,10,UPI,4.6
+ORD-10860,2024/10/14,Customer_861,Jaipur,Clothing,Shoes,Shoes Item,2130.17,1,0,Net Banking,3.6

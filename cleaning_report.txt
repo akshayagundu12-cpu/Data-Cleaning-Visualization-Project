@@ -1,0 +1,25 @@
+
+DATA CLEANING SUMMARY REPORT
+==================================================
+
+Original Dataset:  2050 rows × 12 columns
+Cleaned Dataset:   2000 rows × 18 columns
+
+Steps Performed:
+  1. Removed 50 duplicate rows (exact + near)
+  2. Parsed mixed date formats → datetime
+  3. Cleaned Discount column (% suffix removed)
+  4. Standardized city names (Bombay→Mumbai, Bengaluru→Bangalore)
+  5. Standardized payment modes (CC→Credit Card, DC→Debit Card, upi→UPI)
+  6. Imputed missing values:
+     - Customer → 'Unknown'
+     - City → mode per Category
+     - Price → median per Category
+     - Payment → overall mode
+     - Rating → median per Category
+  7. Outlier treatment (IQR-based Winsorization for Price & Quantity)
+  8. Fixed negative prices (→ absolute value)
+  9. Fixed zero quantities (→ 1)
+ 10. Feature engineering: Total_Sales, Effective_Price, Month, Quarter, Day_of_Week, Is_Weekend
+
+Final Missing Values: 0
